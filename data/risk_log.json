@@ -75670,5 +75670,307 @@
         "market_positioning": 1
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "overall": {
+      "scores": {
+        "ai_price_cuts": 2,
+        "mgmt_tone_softening": 0,
+        "capex_up_revenue_down": 0,
+        "dc_vacancy": 0,
+        "power_permit_delays": 4,
+        "market_positioning": 1
+      },
+      "score": 25.0,
+      "bucket": "보통",
+      "meta": {
+        "ai_price_cuts": {
+          "recent3_count": 0,
+          "recent14_count": 3,
+          "fresh_sum": 0.0,
+          "decay_sum": 3.09,
+          "raw_score": 1.74,
+          "strong_hits14": 3,
+          "evidence": [
+            {
+              "title": "CoreWeave Default Risk Pricing Rises Above 70%: Will Credit Risk Drag Down Nvidia and AI Stocks? - TradingKey",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVWh4SUdUZHlPd2w3VkhhUXU2RTVURDM1TFFST2lfMDNzNUxYUmtjWklrUE5CNEdvXzRMTE05MEQtaW5QaGFoaTdrdHB2QjFOUHlvN0Qtb082Nk5VZGNDRE1PanVfeVpoanpEdGNtSmZpSWQzeFlwTTNzNUs4eW96TmJIRU9JUWNBMjJpZEtPQVNBdENkZDVBS1RvZG5HQkNpSzFBYV9lV3JKd0lkR0V4TnJkNzVUdWVIRzJIMEVlbDlYR0o1SkE?oc=5",
+              "published": "Thu, 26 Nov 2026 03:48:27 GMT",
+              "strength": 4,
+              "confidence": 85,
+              "reason": "Headline reports CoreWeave default risk pricing rising above 70%, a direct credit/default risk signal for an AI-focused GPU cloud provider; this is directly relevant to AI infrastructure and could affect GPU supply/pricing and hyperscaler dynamics without inferring beyond the text.",
+              "signals": [
+                "CoreWeave default risk pricing >70%",
+                "Credit/default risk for an AI GPU cloud provider",
+                "Headline links credit risk to Nvidia and AI stocks"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Stanley Lee: GPU Rental Rates Are Rising Because Credit Is Tightening, Not Just Because AI Demand Is - BigGo Finance",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aRDFNQXpXeVpGYmVyWlFndVdFdHFWMjh5a29uN09VbW9EbEk4RVFNRC03dUxXUUttaTRXZ29EUlkzTWRmVk5oODlHUlBzYm1qNTdaQjRrOC1KeXM?oc=5",
+              "published": "Thu, 19 Nov 2026 11:08:00 GMT",
+              "strength": 3,
+              "confidence": 80,
+              "reason": "The item explicitly reports GPU rental rates are rising and attributes at least part of the cause to tightening credit conditions rather than only to AI demand. That directly affects AI infrastructure economics and hyperscaler procurement/rental markets, so it is a relevant cost/availability risk signal. Assessment is conservative (single article/opinion), so strength is moderate.",
+              "signals": [
+                "Rising GPU rental rates",
+                "Tightening credit conditions increasing GPU rental costs",
+                "AI demand not sole driver of higher GPU prices"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Has CoreWeave been unfairly punished? With a $132.5 billion backlog of AI computing orders, the credit market appears to be overestimating default risk. - Moomoo",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTRvQ0hKeWNqRkJMVHl6QmhqZVhUYXpmWGtaWkNNUFZiUkJET0EzQXBFT3FfS2Y3bjNPV3RYN0wydVUyMU5JZ21lbDBPNHlJaEVBbVlESHkwck5JOUJhTkE4Qm1YbFhjRXRHbmxrYmFfOXRGSHlDQmRUMGdDUjRGSE5QZnZkbVFoOUUxci0xUXFUcjhmejBsNzJTUVFIR25fNjh3?oc=5",
+              "published": "Thu, 26 Nov 2026 02:34:00 GMT",
+              "strength": 2,
+              "confidence": 70,
+              "reason": "Headline states CoreWeave has a $132.5B backlog and argues the credit market may be overestimating default risk. This is directly relevant to AI infrastructure/company credit/default risk, but it's a single news/opinion-style claim and not definitive evidence of reduced risk, so strength is moderate-low.",
+              "signals": [
+                "$132.5 billion backlog of AI computing orders for CoreWeave",
+                "Claim that the credit market appears to be overestimating CoreWeave default risk"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "mgmt_tone_softening": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "capex_up_revenue_down": {
+          "recent3_count": 0,
+          "recent14_count": 1,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.48,
+          "raw_score": 0.19,
+          "strong_hits14": 1,
+          "evidence": [
+            {
+              "title": "[Tencent Holdings Q3 2026 Earnings Call] Tencent's AI Bet Squeezes Profit: Non-IFRS Operating Profit Falls 6% as CapEx Surges 257% - BigGo Finance",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DN1NLSDVXeUZYQWxJQXBsWmluM1hicktzWmU4QkdpWmpWN2J2bEpSMVEwTDByM3NKRUdvM2c2NTUwZnQyQ0pfM3MzcDEzcHduNVoxWUdqOHJLbVlacTNF?oc=5",
+              "published": "Wed, 18 Nov 2026 14:14:00 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "The headline explicitly links a 257% surge in capex to Tencent's AI investments and reports a 6% fall in non-IFRS operating profit, indicating a clear financial impact from AI-related infrastructure spending.",
+              "signals": [
+                "CapEx surged 257%",
+                "Non-IFRS operating profit fell 6%",
+                "CapEx increase attributed to AI investments"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "dc_vacancy": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "power_permit_delays": {
+          "recent3_count": 6,
+          "recent14_count": 29,
+          "fresh_sum": 17.6,
+          "decay_sum": 29.28,
+          "raw_score": 22.77,
+          "strong_hits14": 29,
+          "evidence": [
+            {
+              "title": "Google Halts Belgian AI Data Center Construction Amid European Grid and Permitting Constraints - CASRAI",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHZsSUxmQ0pYNnZQV0oxblZfN3FNN1pzM1NzQm9pbDhLTllMMWpFZ3pYOG9NdVg2dG5MM0pTcGYwRVpjU0F5cVdyLVE5cXItdXVGVHZhem16RnJoOXJ3Q3pMTTUta3J3a3AxOVA1a0wtcHAyS24ycWRIZFVIZVhfbHBJWkZBc2VDeXZGbEVmcXdsRXowYmRSZlg5ZkFXZEtsRlR3Wm1oTzAzUQ?oc=5",
+              "published": "Mon, 30 Nov 2026 17:58:28 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Article explicitly reports Google halted construction of a Belgian AI data center, citing European grid constraints and permitting issues—a direct example of power/grid and permitting risk to hyperscaler AI infrastructure.",
+              "signals": [
+                "Google halted Belgian AI data center construction",
+                "Cited cause: European grid constraints",
+                "Cited cause: permitting constraints/delays",
+                "Geographic context: Belgium/Europe"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Senate's 62-33 Permitting Bill Would Make Data Centers Pay the Grid Twice, Unlocking Up to $171 Billion - BigGo Finance",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHMXV3WWw2NXN2MXUzN0NwUkNzZmoyUWE1ektnXzNnZDlfc1N0UTFJbWFUSDRoa292UlVXeG4ycDl1UkZEamJkdThWWUpMYUVaZHlIc3hRa3NNRnM?oc=5",
+              "published": "Sun, 29 Nov 2026 20:08:00 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "The item explicitly concerns a Senate permitting bill (62-33) that would change how data centers are charged (\"make data centers pay the grid twice\") and mentions unlocking up to $171B, which directly signals regulatory/permitting and cost risk for data centers and hyperscalers.",
+              "signals": [
+                "regulatory/permitting risk for data centers",
+                "increased grid-related charges for data centers",
+                "potential higher operational/capital costs for hyperscalers",
+                "legislative momentum (Senate 62-33 vote)"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "A ‘mismatch in timing’: Data center power demand is growing 19% a year. The grid is growing 2% - Fortune",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBycFQ0Q19UNEp6RkpyOEdrTmp3QmNOMFlrTHd6WWJKUXNCRzdLRUtweWgzYzBFc01RYjJ4Q0hndWF6dUduNkNmUE9UZXc2dV9YWnA1bjY1d3lpZUZ4UnJVeG1VMm95WnN6TjNpNU1rZ045UGZH?oc=5",
+              "published": "Sun, 22 Nov 2026 16:34:00 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Headline reports data center power demand growing 19% annually while the grid grows 2%, described as 'a mismatch in timing' — a clear signal of power-supply capacity/availability risk for data center development and operations.",
+              "signals": [
+                "Data center power demand growth 19% per year",
+                "Grid power capacity/growth 2% per year",
+                "Headline describes 'a mismatch in timing' between demand and grid growth"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "REV LNG and Next Generation Land Company Partner to Put Data Centers in Service Years Ahead of the Grid - The Columbus Dispatch",
+              "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa1g1al8xRkhaNlU2a2xzZDc0VE9LbVg1WkUxTWFYUVBkeWd1Ul9fVnMxVWwxMGJFZHpLelhpb0YxNTZoWjVfR0NGQVR3Y1U3UzJHZVNFRWdkM3dDRkx3dkVvbFF5ZDF4Si1IV3NTblAtSUFkS3BPSGJZSmpCaE12SWVLZUU3eHEzdFhXZUFvZlI3Qy1iNFVNR1NMYWNqcm1PcVI0UWdXTV9DRm5WNmJiX29pMWpYdC1SRFZLVW5kZ0thbTBXeGtDLVRWQjZneml1ek9sRS1ES2t3UmZNSzBtZS11TzJrVDQ2V0dqYg?oc=5",
+              "published": "Thu, 19 Nov 2026 15:05:17 GMT",
+              "strength": 4,
+              "confidence": 88,
+              "reason": "The title explicitly says REV LNG and Next Generation Land Company partnered to put data centers in service \"years ahead of the grid,\" which directly signals risk around grid availability/permits delaying normal commissioning.",
+              "signals": [
+                "REV LNG and Next Generation Land Company partnership",
+                "\"put data centers in service years ahead of the grid\"",
+                "grid not available when data centers would otherwise be commissioned"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Data centres strain grid amid housing delays and risks to DART+ - RTE.ie",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0NhZTVLWjdXUHRsOWhweXoxZnB4b1RmVFo3Ry1UYmhvMFNGZGtBbXVRUWFNd0FFOXJFcHdTZXR1a3ZlU0JvU3RZeHdGa040UHhScUxzUEp0bVdvVURDX0d5VHlYXzA3RGZoV0NTZy1wOE90WVcyaFB6YzM5UElad1hHRzZqY0V5V3JzX01JdVdYOTFiQXVCOFNKWTZSRVFMTTJaMlhuUFdpZEhLUjljTWJJcE14TEVJd2x0WUluUWlqZHc?oc=5",
+              "published": "Mon, 30 Nov 2026 18:11:41 GMT",
+              "strength": 3,
+              "confidence": 85,
+              "reason": "Headline explicitly reports that data centres are straining the electricity grid and that this is linked to housing delays and risks to the DART+ project, indicating an operational power/grid capacity and permitting risk relevant to large data centre operators/hyperscalers.",
+              "signals": [
+                "Data centres straining local electricity grid",
+                "Power/permit delays impacting housing projects",
+                "Grid strain linked to risks for DART+ transport project"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Post-Election Permitting Risks More Data Center Delays and Financing - Globest",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1ByQmxxSldZUDRQTXc4blMyNzZhS0FFWUZJeHNlWFdiRmZ5Y0NBU2JKM2x6MnhWNGJiM29PTng1X2Q4cWdFSDdXRzI2Y0Q4TC1SenpFdzhOMHJJRlR6MTlqd2dyMHlQZ212SlVqR1Jua2xSRUtyQm52OGd0OHFQTk80SDYyNWNTNGRNd09ZR2R0bU91UVFyZHdRY2d4MXcxM0E?oc=5",
+              "published": "Fri, 20 Nov 2026 12:24:57 GMT",
+              "strength": 3,
+              "confidence": 85,
+              "reason": "Headline explicitly states that post‑election permitting risks are causing additional data center delays and impacting financing, which is a direct signal of permitting-related risk to data center builds. Full article text not provided, so scope, geography, and severity cannot be determined.",
+              "signals": [
+                "post-election permitting risks",
+                "permit delays affecting data center projects",
+                "data center project delays",
+                "financing challenges for data center development"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "PJM plan could cut data center and power plant grid connection times to 12 months - Data Center Dynamics",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdm1XZngzYnZwdnlGQ2V5Z253VGR0d0QwZnBTTkN4NnF3QkVZNmtiOU5NZVFSQTBPWU9zZlJ3TGo5SnFTdnQ1aGJpYmtGeFhJc0s5NnBnOG1VZk5QeWRtMjM4UHZvZTRRSWR0aVNmX2JlRXZURVhZdG9pLXduMVZ2QjlCSmlReTc0SlB3QmZzSFhNVGE0a3JteDdJQnZiM2JjNkhfSFNMeEhEWUpCZS13SDNKQmFtTU9Nbkk3SngzUjdUZnc?oc=5",
+              "published": "Fri, 20 Nov 2026 12:52:26 GMT",
+              "strength": 3,
+              "confidence": 85,
+              "reason": "The headline explicitly states PJM has a plan that could cut data center and power plant grid connection times to 12 months, which directly pertains to interconnection/permit delays. The use of 'could' makes this conditional, so it's a moderate-strength signal and not definitive; no further implementation or scope details are provided in the summary text.",
+              "signals": [
+                "PJM plan to cut grid connection/interconnection times to 12 months",
+                "Potential reduction in data center and power plant grid connection delays"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Big US Grid Proposes Overhaul to Speed Data Center Connections - Bloomberg.com",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnN1YmNhUFRFdU5IUEdvNU1NT2xfSU9ISkoyOEQtSV9tMWJLeDJEZkROLUVURU9CNzFfcUdUXzl6alFVRnVKbG5ROWtSeW9zM0N3ZC1KNGNqaGcwWkhmVXdsWEd0SDRZdkFQcXE1eFFicGpIWDF3Y3pmZ28xMXh5djZpeF9iYUJFZTZqZnI1cHNfb2xuY0U3OUNjajhCTjFVcGktUG9OYWFzS3BWQXNKNGxtVQ?oc=5",
+              "published": "Tue, 17 Nov 2026 19:11:56 GMT",
+              "strength": 3,
+              "confidence": 85,
+              "reason": "The article title states a major US grid is proposing an overhaul to speed data center connections, which directly signals issues with current grid connection speed/processes affecting data centers (i.e., delays).",
+              "signals": [
+                "Grid proposes overhaul to speed data center connections (Bloomberg)",
+                "Implied existing slow/lengthy data center connection processes causing need for overhaul"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "market_positioning": {
+          "recent3_count": 0,
+          "recent14_count": 3,
+          "fresh_sum": 0.0,
+          "decay_sum": 1.06,
+          "raw_score": 0.92,
+          "strong_hits14": 3,
+          "evidence": [
+            {
+              "title": "AI Bubble Alarm Sounds for US Stocks as Lamont Says Four Signals Now Flashing, 70% Probability - BigGo Finance",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3UmRzbjBIWVBSTmJQQjg5c0d4eUJNYzFuOVE4LWJudnRIaHFKbWFnLWpsM2ZpWVVhanA3QlJsWWx6NFlKTFQwSUF1N2JBSlZ6S1hmV0FLb09KUmpQbEVSU21Vb2ZmTEpKcDRYd0pFTFpNUkhvNXc?oc=5",
+              "published": "Thu, 19 Nov 2026 13:05:00 GMT",
+              "strength": 3,
+              "confidence": 75,
+              "reason": "Headline explicitly warns of an \"AI bubble\" in US stocks and states \"four signals now flashing\" with a 70% probability, indicating a market-positioning risk for AI-related equities. No specific infrastructure or hyperscaler details are provided, so classification is limited to market positioning risk.",
+              "signals": [
+                "AI_stock_bubble_warning",
+                "overvaluation_risk",
+                "market_sentiment_shift",
+                "elevated_probability_estimate"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Semiconductor Stocks Remain Investors’ Most Crowded Trade as Bank of America Survey Signals Growing AI Concerns - Yahoo Finance",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGE3UkJTY0tGLUZ1WnJQNzdLTmFGRlE5WjZxRjFvQ2RXbFZyeEJ6bnhPbjBSdVFkUEZWaFhkM3ppOXNCdzFmWXFPcDJxSXp1cVoxcHh0OHAyeXdfZzBnTW9xdmc5ZFRqUk41b3NMaml2UC1oQmY3UWdHZ21UUjdMZG1mNFlPaTh3WjdoWnVMQUI0ZDZlX0FneTBjNzVQS2xoaG9pU2Z3?oc=5",
+              "published": "Sat, 21 Nov 2026 14:47:00 GMT",
+              "strength": 2,
+              "confidence": 80,
+              "reason": "The headline explicitly reports that semiconductor stocks are the most crowded trade and that a Bank of America survey signals growing AI concerns. This directly indicates market-positioning risk in semiconductor/AI-related hardware investments. Classification limited to claims made in the headline; no further inferences were drawn.",
+              "signals": [
+                "Crowded long positions in semiconductor stocks (investor market positioning)",
+                "Growing AI-related concerns reported by Bank of America survey"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Bank of America survey: 52% of fund managers expect an AI hyperscaler to cut spending - Crypto Briefing",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mcnUybVI0WUk3eklNdjJfQU5fWnFhZ1RiVjUtQ0lWNzNxbC1VQklKcFNCX3FjZXRCOFI5NWwtOENQd0lzSDBhNm4zRk51RGdOOS1oa2hCOVl5eUxEZUw1dTNnWmFCa1E2c2ZMSk5SRE5yeFozOXNmeldTY1o?oc=5",
+              "published": "Tue, 17 Nov 2026 17:53:48 GMT",
+              "strength": 2,
+              "confidence": 75,
+              "reason": "A Bank of America survey finding that 52% of fund managers expect an AI hyperscaler to cut spending is a direct market sentiment signal about potential hyperscaler spending reductions. It reflects expectations (not confirmed actions), so it indicates risk but is not definitive.",
+              "signals": [
+                "52% of fund managers expect an AI hyperscaler to cut spending (Bank of America survey)"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        }
+      }
+    },
+    "run_stats": {
+      "store_pruned_removed": 35,
+      "new_articles": 40,
+      "dedup_skips": 188,
+      "prefilter_skips": 25,
+      "llm_calls": 15,
+      "llm_errors": 0,
+      "urls_total": 13,
+      "urls_ok": 13,
+      "urls_fail": 0,
+      "per_item_llm_calls": {
+        "power_permit_delays": 14,
+        "dc_vacancy": 0,
+        "ai_price_cuts": 0,
+        "capex_up_revenue_down": 1,
+        "mgmt_tone_softening": 0,
+        "market_positioning": 0
+      }
+    }
   }
 ]
