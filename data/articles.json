@@ -1,68 +1,4 @@
 {
-  "bdb179c04ff6a7c2": {
-    "id": "bdb179c04ff6a7c2",
-    "group": "OVERALL",
-    "item": "power_permit_delays",
-    "title": "Permitting Reform Could Impact Consumers on Their Power Bills - Energy News Beat",
-    "title_norm": "permitting reform could impact consumers on their power bills energy news beat",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1hpNENKcVRya2xaZS1Jb0d2WGN2YmdRQ3lqcE5leGFzN3BzWENmVGVmM0tRRDRja2Flc20xWS1kamxjQ0JGbXhLREtPNEZZYzZoZzNTZUo4YzVHeTQ0NFJ0cUJoTmx5M0FvRHQ5Nmx3T3JSXzllRzgyVFV4VGpCU1hhMTRyaWlTQ2F5aEZLcFhmQUI4c3hhSGNPdHRTN1pDbzhsNFNUaTRuUWs1?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1hpNENKcVRya2xaZS1Jb0d2WGN2YmdRQ3lqcE5leGFzN3BzWENmVGVmM0tRRDRja2Flc20xWS1kamxjQ0JGbXhLREtPNEZZYzZoZzNTZUo4YzVHeTQ0NFJ0cUJoTmx5M0FvRHQ5Nmx3T3JSXzllRzgyVFV4VGpCU1hhMTRyaWlTQ2F5aEZLcFhmQUI4c3hhSGNPdHRTN1pDbzhsNFNUaTRuUWs1",
-    "published": "Sat, 17 Oct 2026 16:39:54 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxON1hpNENKcVRya2xaZS1Jb0d2WGN2YmdRQ3lqcE5leGFzN3BzWENmVGVmM0tRRDRja2Flc20xWS1kamxjQ0JGbXhLREtPNEZZYzZoZzNTZUo4YzVHeTQ0NFJ0cUJoTmx5M0FvRHQ5Nmx3T3JSXzllRzgyVFV4VGpCU1hhMTRyaWlTQ2F5aEZLcFhmQUI4c3hhSGNPdHRTN1pDbzhsNFNUaTRuUWs1?oc=5\" target=\"_blank\">Permitting Reform Could Impact Consumers on Their Power Bills</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy News Beat</font>",
-    "fetched_at": "2026-10-18T21:24:32.471512+09:00",
-    "llm": {
-      "relevant": false,
-      "strength": 0,
-      "confidence": 92,
-      "reason": "Headline discusses permitting reform and consumer power bills with no mention of data centers, cloud providers, hyperscalers, or impacts on AI infrastructure. No explicit link in the provided text; cannot infer beyond the headline, so this is tangential to hyperscaler/AI-infrastructure risk.",
-      "signals": [
-        "Permitting reform",
-        "power bills",
-        "consumers",
-        "Energy News Beat"
-      ]
-    },
-    "llm_model": "gpt-5-mini",
-    "llm_classified_at": "2026-10-18T21:24:54.415138+09:00"
-  },
-  "664834e3b777a70a": {
-    "id": "664834e3b777a70a",
-    "group": "OVERALL",
-    "item": "power_permit_delays",
-    "title": "Swiss Re's Victorsson: Data centres – Europe's next infrastructure growth story - theinsurer.com",
-    "title_norm": "swiss re s victorsson data centres europe s next infrastructure growth story theinsurer com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmpsTHFkazZCUHZkYm9CYkRKaDJ3aUZGWEF1eURZakJsX2ZrTkFvMVRfU3hXN0ZpcnpOQ3UzQWFZTFNud2RjT3FLVy1ac3FPUFIwenNPT2ZlR0N6Nng1NjRyOHlQekNDLVNBUktHYUlvY1otR1dUa1poWG54dnNxLWNtR1lVRHFDTlRyTVQ2NWRLWDJtVkxTTW9PRnpsSUpqWm8wbkFRTTVsSjEtaXhzaVRhRDlRTmZlLWgwMF83R1BKamRE?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmpsTHFkazZCUHZkYm9CYkRKaDJ3aUZGWEF1eURZakJsX2ZrTkFvMVRfU3hXN0ZpcnpOQ3UzQWFZTFNud2RjT3FLVy1ac3FPUFIwenNPT2ZlR0N6Nng1NjRyOHlQekNDLVNBUktHYUlvY1otR1dUa1poWG54dnNxLWNtR1lVRHFDTlRyTVQ2NWRLWDJtVkxTTW9PRnpsSUpqWm8wbkFRTTVsSjEtaXhzaVRhRDlRTmZlLWgwMF83R1BKamRE",
-    "published": "Sun, 18 Oct 2026 06:00:47 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmpsTHFkazZCUHZkYm9CYkRKaDJ3aUZGWEF1eURZakJsX2ZrTkFvMVRfU3hXN0ZpcnpOQ3UzQWFZTFNud2RjT3FLVy1ac3FPUFIwenNPT2ZlR0N6Nng1NjRyOHlQekNDLVNBUktHYUlvY1otR1dUa1poWG54dnNxLWNtR1lVRHFDTlRyTVQ2NWRLWDJtVkxTTW9PRnpsSUpqWm8wbkFRTTVsSjEtaXhzaVRhRDlRTmZlLWgwMF83R1BKamRE?oc=5\" target=\"_blank\">Swiss Re's Victorsson: Data centres – Europe's next infrastructure growth story</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">theinsurer.com</font>",
-    "fetched_at": "2026-10-18T21:24:32.471512+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "def4960e35462d58": {
-    "id": "def4960e35462d58",
-    "group": "OVERALL",
-    "item": "capex_up_revenue_down",
-    "title": "Oracle Stock Forecast: ORCL Faces Layoffs, $70B Capex and Rising Debt - TradingKey",
-    "title_norm": "oracle stock forecast orcl faces layoffs 70b capex and rising debt tradingkey",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeHNuY25XOEVoWjNvUGh4bEh1YkxKNFQ1STZwdExBWWFVd3dTeENlMzJtNmNPc1lqYmZJRTRDdkY1Ry1SQ0xzVF9JeERLU2VnajFLZHRLd0F2MHNjQWdhcHV4ci12cnJsQkZSa0hvOWJ6bVRJaHo0RjhueFk3T0tqQkk3aldKTXZCdDItQlJGeDNISEJ2Q0Q5blVWLVNLUERFYXY1cWFMenNwc3kyR3dBcWp6WGhzSEpZ?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeHNuY25XOEVoWjNvUGh4bEh1YkxKNFQ1STZwdExBWWFVd3dTeENlMzJtNmNPc1lqYmZJRTRDdkY1Ry1SQ0xzVF9JeERLU2VnajFLZHRLd0F2MHNjQWdhcHV4ci12cnJsQkZSa0hvOWJ6bVRJaHo0RjhueFk3T0tqQkk3aldKTXZCdDItQlJGeDNISEJ2Q0Q5blVWLVNLUERFYXY1cWFMenNwc3kyR3dBcWp6WGhzSEpZ",
-    "published": "Sat, 17 Oct 2026 15:55:35 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeHNuY25XOEVoWjNvUGh4bEh1YkxKNFQ1STZwdExBWWFVd3dTeENlMzJtNmNPc1lqYmZJRTRDdkY1Ry1SQ0xzVF9JeERLU2VnajFLZHRLd0F2MHNjQWdhcHV4ci12cnJsQkZSa0hvOWJ6bVRJaHo0RjhueFk3T0tqQkk3aldKTXZCdDItQlJGeDNISEJ2Q0Q5blVWLVNLUERFYXY1cWFMenNwc3kyR3dBcWp6WGhzSEpZ?oc=5\" target=\"_blank\">Oracle Stock Forecast: ORCL Faces Layoffs, $70B Capex and Rising Debt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingKey</font>",
-    "fetched_at": "2026-10-18T21:24:32.471512+09:00",
-    "llm": {
-      "relevant": false,
-      "strength": 0,
-      "confidence": 90,
-      "reason": "Headline cites higher capex ($70B), rising debt and layoffs but does not state or provide evidence that revenue is declining. Under conservatism and 'no inference beyond text' rules, the specific combined signal 'capex up AND revenue down' is not supported.",
-      "signals": [
-        "$70B capex",
-        "Rising debt",
-        "Layoffs"
-      ]
-    },
-    "llm_model": "gpt-5-mini",
-    "llm_classified_at": "2026-10-18T21:25:10.857106+09:00"
-  },
   "2f2f1f0c2c1b8d4c": {
     "id": "2f2f1f0c2c1b8d4c",
     "group": "OVERALL",
@@ -86,19 +22,6 @@
     "link_norm": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZlozdVg3UkwtOURqWGxSSXY1TTlyODlKLWZRTG9ONDZEMlNJdURyN0JZb1Z5dXVLSHdPemJQV2pwSzBQNFdJY0VTbk1kTVhBdlFaOWJqNUkzMmJkMXg0WldPQkhiVTBjek9mNzZLNnFMRDVNOUpvTGV5OTNOa01LbnlyZy14ZzNQYWhGakhyV2Rud2lCT015TVlLVWMxZ1dyUWlYREhIeEhSTHpMWEl6ekM2Tk1RUlpnZHdOTm5lQVlxUXdDNWdVcURvN1BJVlRwYktB",
     "published": "Mon, 19 Oct 2026 15:03:26 GMT",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZlozdVg3UkwtOURqWGxSSXY1TTlyODlKLWZRTG9ONDZEMlNJdURyN0JZb1Z5dXVLSHdPemJQV2pwSzBQNFdJY0VTbk1kTVhBdlFaOWJqNUkzMmJkMXg0WldPQkhiVTBjek9mNzZLNnFMRDVNOUpvTGV5OTNOa01LbnlyZy14ZzNQYWhGakhyV2Rud2lCT015TVlLVWMxZ1dyUWlYREhIeEhSTHpMWEl6ekM2Tk1RUlpnZHdOTm5lQVlxUXdDNWdVcURvN1BJVlRwYktB?oc=5\" target=\"_blank\">Data center siting in the AI era: A smarter approach to environmental and community impact</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Data Center Dynamics</font>",
-    "fetched_at": "2026-10-20T00:13:37.166923+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "d1c96721f8a99b90": {
-    "id": "d1c96721f8a99b90",
-    "group": "OVERALL",
-    "item": "power_permit_delays",
-    "title": "Funding strains, construction delays test America’s $10T AI buildout: FT (NVDA:NASDAQ) - Seeking Alpha",
-    "title_norm": "funding strains construction delays test america s 10t ai buildout ft seeking alpha",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmVJYXgwWnpzOU1XN1pZN3dmNkpoM1VyZ3YzbG5mSS1ablNHUEx2Skh2ZDBNRGxMVUtjUVhaQXlnTmx0eFZiMGF4QUd1SUdXUVpHWWZZNHJRYUt3UzB1V2gzcHV4VldTdjhITnd1WnpXSjE5ZVUxNjRzOTd3bGlfU24yenZyMWo5SER5QmotU2tadFVybWNHZ3VKMUd6OHhUOXpTREthdDNwcjQ?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmVJYXgwWnpzOU1XN1pZN3dmNkpoM1VyZ3YzbG5mSS1ablNHUEx2Skh2ZDBNRGxMVUtjUVhaQXlnTmx0eFZiMGF4QUd1SUdXUVpHWWZZNHJRYUt3UzB1V2gzcHV4VldTdjhITnd1WnpXSjE5ZVUxNjRzOTd3bGlfU24yenZyMWo5SER5QmotU2tadFVybWNHZ3VKMUd6OHhUOXpTREthdDNwcjQ",
-    "published": "Sun, 18 Oct 2026 12:46:01 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmVJYXgwWnpzOU1XN1pZN3dmNkpoM1VyZ3YzbG5mSS1ablNHUEx2Skh2ZDBNRGxMVUtjUVhaQXlnTmx0eFZiMGF4QUd1SUdXUVpHWWZZNHJRYUt3UzB1V2gzcHV4VldTdjhITnd1WnpXSjE5ZVUxNjRzOTd3bGlfU24yenZyMWo5SER5QmotU2tadFVybWNHZ3VKMUd6OHhUOXpTREthdDNwcjQ?oc=5\" target=\"_blank\">Funding strains, construction delays test America’s $10T AI buildout: FT (NVDA:NASDAQ)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
     "fetched_at": "2026-10-20T00:13:37.166923+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
@@ -245,19 +168,6 @@
     "fetched_at": "2026-10-20T00:13:37.166923+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
-  "06d7225d21b46cdb": {
-    "id": "06d7225d21b46cdb",
-    "group": "OVERALL",
-    "item": "ai_price_cuts",
-    "title": "Level up your comms with 60% off the Acer Wireless Gaming Headset - Mashable",
-    "title_norm": "level up your comms with 60 off the acer wireless gaming headset mashable",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aaGlfb3NwNjhrTUx5SmM5YVQ1RERTcHViXy1NTlozaTRvNWRpUHZ3V0tBZno5UUlTNG1qb1BjLWVrckl2am0yNkphVGdWaTIxbFBfSjJNRExpV21hZXk2Q0FLN0lEV00xVnB5QVF0ZlN3Z0p3WHc?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aaGlfb3NwNjhrTUx5SmM5YVQ1RERTcHViXy1NTlozaTRvNWRpUHZ3V0tBZno5UUlTNG1qb1BjLWVrckl2am0yNkphVGdWaTIxbFBfSjJNRExpV21hZXk2Q0FLN0lEV00xVnB5QVF0ZlN3Z0p3WHc",
-    "published": "Sun, 18 Oct 2026 09:00:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1aaGlfb3NwNjhrTUx5SmM5YVQ1RERTcHViXy1NTlozaTRvNWRpUHZ3V0tBZno5UUlTNG1qb1BjLWVrckl2am0yNkphVGdWaTIxbFBfSjJNRExpV21hZXk2Q0FLN0lEV00xVnB5QVF0ZlN3Z0p3WHc?oc=5\" target=\"_blank\">Level up your comms with 60% off the Acer Wireless Gaming Headset</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
-    "fetched_at": "2026-10-20T00:13:37.166923+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
   "3cdf1699a01d4ab5": {
     "id": "3cdf1699a01d4ab5",
     "group": "OVERALL",
@@ -271,31 +181,6 @@
     "fetched_at": "2026-10-20T00:13:37.166923+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
-  "50d6c36d630ebcd3": {
-    "id": "50d6c36d630ebcd3",
-    "group": "OVERALL",
-    "item": "capex_up_revenue_down",
-    "title": "Gene Munster Expects Google, AWS Cloud To Beat Q2 Estimates — Sees Higher AI Capex Growth in 2027 - Stocktwits",
-    "title_norm": "gene munster expects google aws cloud to beat q2 estimates sees higher ai capex growth in 2027 stocktwits",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmNHMGFITHYxSGRIWDRBTDEwMVJiYlpQOHpQdU5VVER5TldPM3hGZFM5c1UwU0pQUmhvaDZTek03Q0ZPTU1FWS11OFNZczQ3eW9rTW5fVHlmLUJyQXRyUUtha211MUd1TnJvV2I4Zi0xOHhlNVNST1dPaFUxb25XNW9Zb3dpanMtT19xV3lUSUdnZlkzajBRWm4wTUs5T0MtbWFLZFVwTlFrblNjQUtXUjF1bHBYOEhzdnh5M1UtckRORlZIQTBhUHRDVmtJNnRQOER5c3FmbWY1emVYcGxTMlh6MmVfTUFpbEo5NU1WUQ?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmNHMGFITHYxSGRIWDRBTDEwMVJiYlpQOHpQdU5VVER5TldPM3hGZFM5c1UwU0pQUmhvaDZTek03Q0ZPTU1FWS11OFNZczQ3eW9rTW5fVHlmLUJyQXRyUUtha211MUd1TnJvV2I4Zi0xOHhlNVNST1dPaFUxb25XNW9Zb3dpanMtT19xV3lUSUdnZlkzajBRWm4wTUs5T0MtbWFLZFVwTlFrblNjQUtXUjF1bHBYOEhzdnh5M1UtckRORlZIQTBhUHRDVmtJNnRQOER5c3FmbWY1emVYcGxTMlh6MmVfTUFpbEo5NU1WUQ",
-    "published": "Sat, 17 Oct 2026 20:42:25 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmNHMGFITHYxSGRIWDRBTDEwMVJiYlpQOHpQdU5VVER5TldPM3hGZFM5c1UwU0pQUmhvaDZTek03Q0ZPTU1FWS11OFNZczQ3eW9rTW5fVHlmLUJyQXRyUUtha211MUd1TnJvV2I4Zi0xOHhlNVNST1dPaFUxb25XNW9Zb3dpanMtT19xV3lUSUdnZlkzajBRWm4wTUs5T0MtbWFLZFVwTlFrblNjQUtXUjF1bHBYOEhzdnh5M1UtckRORlZIQTBhUHRDVmtJNnRQOER5c3FmbWY1emVYcGxTMlh6MmVfTUFpbEo5NU1WUQ?oc=5\" target=\"_blank\">Gene Munster Expects Google, AWS Cloud To Beat Q2 Estimates — Sees Higher AI Capex Growth in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocktwits</font>",
-    "fetched_at": "2026-10-20T00:13:37.166923+09:00",
-    "llm": {
-      "relevant": true,
-      "strength": 1,
-      "confidence": 90,
-      "reason": "Title explicitly forecasts higher AI capex growth for Google and AWS in 2027 and expects cloud to beat Q2 estimates. The piece signals increased hyperscaler AI capex but does not indicate any revenue decline; the capex-up / revenue-down risk combination is not clearly supported by the text.",
-      "signals": [
-        "Higher AI capex growth forecast for 2027 (Google, AWS)",
-        "Google and AWS cloud expected to beat Q2 estimates",
-        "No mention of revenue decline in the summary"
-      ]
-    },
-    "llm_model": "gpt-5-mini",
-    "llm_classified_at": "2026-10-20T00:14:03.252300+09:00"
-  },
   "c79eed98458d1cf8": {
     "id": "c79eed98458d1cf8",
     "group": "OVERALL",
@@ -306,19 +191,6 @@
     "link_norm": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzZNVXRGU0pHQnVjOEdNTkFVSHluNkNsa0l0bG02TnZBVFZydE16RDVGdC1DZ09jLXdCRTV3YS10cTFMUWJRR0ZlU0hVbW5IU3hpM2hYSmJSY0FDRllkSzdsZlhyQ0I2TGR1cWNiYTRRTnNwVTloLXRMakdyVm8wTEExT3RCQWxUd1NGTUJGdEdnWlZ1RUJLcm9ING8xZUpR",
     "published": "Mon, 19 Oct 2026 09:19:22 GMT",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzZNVXRGU0pHQnVjOEdNTkFVSHluNkNsa0l0bG02TnZBVFZydE16RDVGdC1DZ09jLXdCRTV3YS10cTFMUWJRR0ZlU0hVbW5IU3hpM2hYSmJSY0FDRllkSzdsZlhyQ0I2TGR1cWNiYTRRTnNwVTloLXRMakdyVm8wTEExT3RCQWxUd1NGTUJGdEdnWlZ1RUJLcm9ING8xZUpR?oc=5\" target=\"_blank\">ASML: No AI Slowdown In Sight As Orders And Margins Surge (NASDAQ:ASML)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-    "fetched_at": "2026-10-20T00:13:37.166923+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "5389316928dc761d": {
-    "id": "5389316928dc761d",
-    "group": "OVERALL",
-    "item": "mgmt_tone_softening",
-    "title": "Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom - Yahoo Finance",
-    "title_norm": "broadcom s ceo sees years of ai demand but warns of a bigger threat to the boom yahoo finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0FUUVBmc0p2N2lLYzlBUHJHVUtqTWl4dnBQRV9JVU10Z1hsYXRkd2tkTnI4dWxFdzVQTUE3NktNOU00MlpBZXBqemdQODA0ZHQ1N2R5MnFpMm1EMXRYWmN5QVl3YmhFdzlPMklQMGRPaUp4MmZVeEpPUGkxQXoyWDVTZzcweVJJYmRWX2prQXltM1IwcUE?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0FUUVBmc0p2N2lLYzlBUHJHVUtqTWl4dnBQRV9JVU10Z1hsYXRkd2tkTnI4dWxFdzVQTUE3NktNOU00MlpBZXBqemdQODA0ZHQ1N2R5MnFpMm1EMXRYWmN5QVl3YmhFdzlPMklQMGRPaUp4MmZVeEpPUGkxQXoyWDVTZzcweVJJYmRWX2prQXltM1IwcUE",
-    "published": "Sun, 18 Oct 2026 14:10:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0FUUVBmc0p2N2lLYzlBUHJHVUtqTWl4dnBQRV9JVU10Z1hsYXRkd2tkTnI4dWxFdzVQTUE3NktNOU00MlpBZXBqemdQODA0ZHQ1N2R5MnFpMm1EMXRYWmN5QVl3YmhFdzlPMklQMGRPaUp4MmZVeEpPUGkxQXoyWDVTZzcweVJJYmRWX2prQXltM1IwcUE?oc=5\" target=\"_blank\">Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
     "fetched_at": "2026-10-20T00:13:37.166923+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
@@ -345,19 +217,6 @@
     "link_norm": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXY4QW5TNlBxd216cHFad3BTX1RwOE1sMlA0WkJjQnNwbEc2YVZRUlpFTHFzc0ctWG5yX182LUR1ajNjcXluZWRUYXlRZW52T0F5OXBackxnbUlLQ1RVUHdkNEtNcHZITmJDcVlyc1NuSkd6RXNmUHRNQVBuM3Z3YU00S1lsQUFSVVlFVEZVVWE1THkyUnl2bjF2S2ZSSmlLQ25TWjhub0F2N2c",
     "published": "Mon, 19 Oct 2026 17:26:05 GMT",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXY4QW5TNlBxd216cHFad3BTX1RwOE1sMlA0WkJjQnNwbEc2YVZRUlpFTHFzc0ctWG5yX182LUR1ajNjcXluZWRUYXlRZW52T0F5OXBackxnbUlLQ1RVUHdkNEtNcHZITmJDcVlyc1NuSkd6RXNmUHRNQVBuM3Z3YU00S1lsQUFSVVlFVEZVVWE1THkyUnl2bjF2S2ZSSmlLQ25TWjhub0F2N2c?oc=5\" target=\"_blank\">Mr. Wonderful’s Test for AI Data Center Stocks: Power, Permits, and Tenants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketBeat</font>",
-    "fetched_at": "2026-10-20T22:15:19.148108+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "cec2cfa7fec14f0c": {
-    "id": "cec2cfa7fec14f0c",
-    "group": "OVERALL",
-    "item": "power_permit_delays",
-    "title": "The Data Center Doomsday Scenario - Seeking Alpha",
-    "title_norm": "the data center doomsday scenario seeking alpha",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdkJFMTFGMmF5a0FzWDhmYWhvcmcyUkRlMnlZclhIRHlIV2lRaGNDR0xkVGlVZEduN1hJMmNQb016RnJIak9BREcwT3hrdy1ucGh2cVlQVWlUeFJQd1ZtTnF5czhKbktsQnltODEwdkVSN2Q3bzg2RUk3a2hBQ0E?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdkJFMTFGMmF5a0FzWDhmYWhvcmcyUkRlMnlZclhIRHlIV2lRaGNDR0xkVGlVZEduN1hJMmNQb016RnJIak9BREcwT3hrdy1ucGh2cVlQVWlUeFJQd1ZtTnF5czhKbktsQnltODEwdkVSN2Q3bzg2RUk3a2hBQ0E",
-    "published": "Sun, 18 Oct 2026 12:00:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdkJFMTFGMmF5a0FzWDhmYWhvcmcyUkRlMnlZclhIRHlIV2lRaGNDR0xkVGlVZEduN1hJMmNQb016RnJIak9BREcwT3hrdy1ucGh2cVlQVWlUeFJQd1ZtTnF5czhKbktsQnltODEwdkVSN2Q3bzg2RUk3a2hBQ0E?oc=5\" target=\"_blank\">The Data Center Doomsday Scenario</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
     "fetched_at": "2026-10-20T22:15:19.148108+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
@@ -555,19 +414,6 @@
     "fetched_at": "2026-10-20T22:15:19.148108+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
-  "f26d5b6426b18ee9": {
-    "id": "f26d5b6426b18ee9",
-    "group": "OVERALL",
-    "item": "ai_price_cuts",
-    "title": "ECS vs EKS: $0 vs $438/Mo Control Plane [2026] - shattered.io",
-    "title_norm": "ecs vs eks 0 vs 438 mo control plane shattered io",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tVFR5bmduLWxlMjZyWkw1WXJuUlE2U0l5YVNfZ2xNLVBGaHNhN3N5c0NEZm9TOFhuTF9STkFNc2pfX2NrOHVvMFEweldaZw?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tVFR5bmduLWxlMjZyWkw1WXJuUlE2U0l5YVNfZ2xNLVBGaHNhN3N5c0NEZm9TOFhuTF9STkFNc2pfX2NrOHVvMFEweldaZw",
-    "published": "Sun, 18 Oct 2026 07:00:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tVFR5bmduLWxlMjZyWkw1WXJuUlE2U0l5YVNfZ2xNLVBGaHNhN3N5c0NEZm9TOFhuTF9STkFNc2pfX2NrOHVvMFEweldaZw?oc=5\" target=\"_blank\">ECS vs EKS: $0 vs $438/Mo Control Plane [2026]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
-    "fetched_at": "2026-10-20T22:15:19.148108+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
   "239b29e088ac1332": {
     "id": "239b29e088ac1332",
     "group": "OVERALL",
@@ -578,19 +424,6 @@
     "link_norm": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QZ1Y4T0x6X2Q0NzJOek1PLUJRMWFsSGNRb2VBc1ZVT09WZ2VMcG5jQ0lmX2U0NTZoYjlLRTVyZGI4YkZNdzNuZzJkaG9fNjZpTEw1X2E0VFBpS2F4RkdyMEdlYkpNcUc3d09MTGV3",
     "published": "Mon, 19 Oct 2026 22:41:07 GMT",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9QZ1Y4T0x6X2Q0NzJOek1PLUJRMWFsSGNRb2VBc1ZVT09WZ2VMcG5jQ0lmX2U0NTZoYjlLRTVyZGI4YkZNdzNuZzJkaG9fNjZpTEw1X2E0VFBpS2F4RkdyMEdlYkpNcUc3d09MTGV3?oc=5\" target=\"_blank\">Deploy Autoscaling Game Servers: 12 Steps, $1/User [2026]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
-    "fetched_at": "2026-10-20T22:15:19.148108+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "f072bc08c7cd5c6e": {
-    "id": "f072bc08c7cd5c6e",
-    "group": "OVERALL",
-    "item": "ai_price_cuts",
-    "title": "Claude Opus 5.5: Free Plan Excluded, Pro Gets It [2026] - shattered.io",
-    "title_norm": "claude opus 5 5 free plan excluded pro gets it shattered io",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KVzFFeHpwWHI4NkljdnA1OEI0VmZCZUFPZnVxR2loVk5SdDUzTWx2YzlPZ1YzNzROLWEtYkwxZUxuemgtcG5Tc3ktU05WWFlkTXRUU205TW1vX2hTU0xwSnJtbDI5SHNFVnBfWUFn?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KVzFFeHpwWHI4NkljdnA1OEI0VmZCZUFPZnVxR2loVk5SdDUzTWx2YzlPZ1YzNzROLWEtYkwxZUxuemgtcG5Tc3ktU05WWFlkTXRUU205TW1vX2hTU0xwSnJtbDI5SHNFVnBfWUFn",
-    "published": "Sun, 18 Oct 2026 12:18:06 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1KVzFFeHpwWHI4NkljdnA1OEI0VmZCZUFPZnVxR2loVk5SdDUzTWx2YzlPZ1YzNzROLWEtYkwxZUxuemgtcG5Tc3ktU05WWFlkTXRUU205TW1vX2hTU0xwSnJtbDI5SHNFVnBfWUFn?oc=5\" target=\"_blank\">Claude Opus 5.5: Free Plan Excluded, Pro Gets It [2026]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
     "fetched_at": "2026-10-20T22:15:19.148108+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
@@ -823,19 +656,6 @@
     "link_norm": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWJ5T05Nd3k2bW9JNkFoXzVlbjlIdldfaVRJbWxxM1BYdjlCVHFaWWFCcVAzMnF2WXRtWVdPc19ndnJDdmRJTmtHRVltNHdDdGFwQzNidUk1bl9WWTE5WkFhbHp0a1lpZjd6b3I4ZVE5UHZoYjdWR0hjNzRQcll5aVh2TUU3MFI4Mms1RUdNb1MyT0VSWG9jUWlQUHl3U2lMQldMLVI1ZmphZjVabUtjOGlBZG9md1FkM282WVJpMW1NX3ZMVE9TS3RNdWszQWZ5WVHSAdIBQVVfeXFMUGFieU9OTXd5Nm1vSTZBaF81ZW45SHZXX2lUSW1scTNQWHY5QlRxWllhQnFQMzJxdll0bVlXT3NfZ3ZyQ3ZkSU5rR0VZbTR3Q3RhcEMzYnVJNW5fVlkxOVpBYWx6dGtZaWY3em9yOGVROVB2aGI3VkdIYzc0UHJZeWlYdk1FNzBSODJrNUVHTW9TMk9FUlhvY1FpUFB5d1NpTEJXTC1SNWZqYWY1Wm1LYzhpQWRvZndRZDNvNllSaTFtTV92TFRPU0t0TXVrM0FmeVlR",
     "published": "Wed, 21 Oct 2026 06:07:51 GMT",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWJ5T05Nd3k2bW9JNkFoXzVlbjlIdldfaVRJbWxxM1BYdjlCVHFaWWFCcVAzMnF2WXRtWVdPc19ndnJDdmRJTmtHRVltNHdDdGFwQzNidUk1bl9WWTE5WkFhbHp0a1lpZjd6b3I4ZVE5UHZoYjdWR0hjNzRQcll5aVh2TUU3MFI4Mms1RUdNb1MyT0VSWG9jUWlQUHl3U2lMQldMLVI1ZmphZjVabUtjOGlBZG9md1FkM282WVJpMW1NX3ZMVE9TS3RNdWszQWZ5WVHSAdIBQVVfeXFMUGFieU9OTXd5Nm1vSTZBaF81ZW45SHZXX2lUSW1scTNQWHY5QlRxWllhQnFQMzJxdll0bVlXT3NfZ3ZyQ3ZkSU5rR0VZbTR3Q3RhcEMzYnVJNW5fVlkxOVpBYWx6dGtZaWY3em9yOGVROVB2aGI3VkdIYzc0UHJZeWlYdk1FNzBSODJrNUVHTW9TMk9FUlhvY1FpUFB5d1NpTEJXTC1SNWZqYWY1Wm1LYzhpQWRvZndRZDNvNllSaTFtTV92TFRPU0t0TXVrM0FmeVlR?oc=5\" target=\"_blank\">Nvidia CEO to deliver keynote speech as his firm faces investor scrutiny over AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
-    "fetched_at": "2026-10-21T22:22:46.010428+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "509a279896210035": {
-    "id": "509a279896210035",
-    "group": "OVERALL",
-    "item": "power_permit_delays",
-    "title": "Funding strains, construction delays test America’s $10T AI buildout: FT - TradingView",
-    "title_norm": "funding strains construction delays test america s 10t ai buildout ft tradingview",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbFdTOFBGb1dLLXRvVTFINW9aU0xDMmNURUZYZEdyaG5nN2MtZGxteFdVa0hTTFdCOHE1SkE2MU5aelRwbnRGWnNSRHZhcjZ4QjF5S0NtMnNqSjZWNkl3ZmNTeC1VMjRUeXlTTEFMUlVIVE9sWVA1aGxMOE5aMjRGcmdOVkEweWJ2LXJOUEhySDRMYnpkUUNtR2x3MkZQQmxpQmFETmpRQzJCR1NMZ1VDRzY0OXQ1a1ZpSFNSWU1ubk1hNHhlUVZ6WmZOTQ?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbFdTOFBGb1dLLXRvVTFINW9aU0xDMmNURUZYZEdyaG5nN2MtZGxteFdVa0hTTFdCOHE1SkE2MU5aelRwbnRGWnNSRHZhcjZ4QjF5S0NtMnNqSjZWNkl3ZmNTeC1VMjRUeXlTTEFMUlVIVE9sWVA1aGxMOE5aMjRGcmdOVkEweWJ2LXJOUEhySDRMYnpkUUNtR2x3MkZQQmxpQmFETmpRQzJCR1NMZ1VDRzY0OXQ1a1ZpSFNSWU1ubk1hNHhlUVZ6WmZOTQ",
-    "published": "Sun, 18 Oct 2026 12:46:01 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNbFdTOFBGb1dLLXRvVTFINW9aU0xDMmNURUZYZEdyaG5nN2MtZGxteFdVa0hTTFdCOHE1SkE2MU5aelRwbnRGWnNSRHZhcjZ4QjF5S0NtMnNqSjZWNkl3ZmNTeC1VMjRUeXlTTEFMUlVIVE9sWVA1aGxMOE5aMjRGcmdOVkEweWJ2LXJOUEhySDRMYnpkUUNtR2x3MkZQQmxpQmFETmpRQzJCR1NMZ1VDRzY0OXQ1a1ZpSFNSWU1ubk1hNHhlUVZ6WmZOTQ?oc=5\" target=\"_blank\">Funding strains, construction delays test America’s $10T AI buildout: FT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
     "fetched_at": "2026-10-21T22:22:46.010428+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
@@ -1897,32 +1717,6 @@
     "llm_model": "gpt-5-mini",
     "llm_classified_at": "2026-10-22T22:24:20.562071+09:00"
   },
-  "47bf6d8aeadfb762": {
-    "id": "47bf6d8aeadfb762",
-    "group": "OVERALL",
-    "item": "mgmt_tone_softening",
-    "title": "Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom - The Globe and Mail",
-    "title_norm": "broadcom s ceo sees years of ai demand but warns of a bigger threat to the boom the globe and mail",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLVBKWXhmeEkwTDdyUkUyN2RFT2pFVHZWMWFsVHA2V2dpTVlrZGlRTUZVTnJjS3VQUFp6dDhiZHFYRUlmaWRyalkzd2ZqT3I0YUJqUVVDaGQtNGhsdWFWb0J4anZlcTA2d285OWdEYWVsOUlGWElSdWhTSkROcF9YX3R5TmhNSmNrZmloYUwzcmxXeUxBTmpiNHhkbDU4UHlWNk42enNYRkdOVjVXaGpfZmwwc2RmZ2U2TUszclN4NGt4SFk2SERMS01NWlFMUHphVTBnRE44akxCNnhnemljZVpIVlU2bGdFT01aZlRNbVN6SG9fNkxhSzhB?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLVBKWXhmeEkwTDdyUkUyN2RFT2pFVHZWMWFsVHA2V2dpTVlrZGlRTUZVTnJjS3VQUFp6dDhiZHFYRUlmaWRyalkzd2ZqT3I0YUJqUVVDaGQtNGhsdWFWb0J4anZlcTA2d285OWdEYWVsOUlGWElSdWhTSkROcF9YX3R5TmhNSmNrZmloYUwzcmxXeUxBTmpiNHhkbDU4UHlWNk42enNYRkdOVjVXaGpfZmwwc2RmZ2U2TUszclN4NGt4SFk2SERMS01NWlFMUHphVTBnRE44akxCNnhnemljZVpIVlU2bGdFT01aZlRNbVN6SG9fNkxhSzhB",
-    "published": "Sun, 18 Oct 2026 14:10:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLVBKWXhmeEkwTDdyUkUyN2RFT2pFVHZWMWFsVHA2V2dpTVlrZGlRTUZVTnJjS3VQUFp6dDhiZHFYRUlmaWRyalkzd2ZqT3I0YUJqUVVDaGQtNGhsdWFWb0J4anZlcTA2d285OWdEYWVsOUlGWElSdWhTSkROcF9YX3R5TmhNSmNrZmloYUwzcmxXeUxBTmpiNHhkbDU4UHlWNk42enNYRkdOVjVXaGpfZmwwc2RmZ2U2TUszclN4NGt4SFk2SERMS01NWlFMUHphVTBnRE44akxCNnhnemljZVpIVlU2bGdFT01aZlRNbVN6SG9fNkxhSzhB?oc=5\" target=\"_blank\">Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
-    "fetched_at": "2026-10-22T22:23:15.450647+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "4bff652d03ad2a53": {
-    "id": "4bff652d03ad2a53",
-    "group": "OVERALL",
-    "item": "mgmt_tone_softening",
-    "title": "Intel earnings call: AI business surges by 70%; supply shortages expected to persist, with capital expenditures next year significantly exceeding this year's levels - Moomoo",
-    "title_norm": "intel earnings call ai business surges by 70 supply shortages expected to persist with capital expenditures next year significantly exceeding this year s levels moomoo",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzBlTGdWVXBPSWg3RVdUWm1IVWwzWVNKOUZwQTVuYzVyczNkUXJTRXlkNm1SYU9PNmE4anJzNXdHTDlEWjk1aWFCbDhFTFp6bFZ6SEdpdlBISWNqdXNLX09TXzhLdVZYVElWVWxwdjhtZFhIWk9HX2xDMDFCRzZPWHJiU3h5Vm1nUW9fNWVEbHBkZ29oclozRW1mb0dhSGpxQUxJVE1n?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzBlTGdWVXBPSWg3RVdUWm1IVWwzWVNKOUZwQTVuYzVyczNkUXJTRXlkNm1SYU9PNmE4anJzNXdHTDlEWjk1aWFCbDhFTFp6bFZ6SEdpdlBISWNqdXNLX09TXzhLdVZYVElWVWxwdjhtZFhIWk9HX2xDMDFCRzZPWHJiU3h5Vm1nUW9fNWVEbHBkZ29oclozRW1mb0dhSGpxQUxJVE1n",
-    "published": "Sun, 18 Oct 2026 07:00:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzBlTGdWVXBPSWg3RVdUWm1IVWwzWVNKOUZwQTVuYzVyczNkUXJTRXlkNm1SYU9PNmE4anJzNXdHTDlEWjk1aWFCbDhFTFp6bFZ6SEdpdlBISWNqdXNLX09TXzhLdVZYVElWVWxwdjhtZFhIWk9HX2xDMDFCRzZPWHJiU3h5Vm1nUW9fNWVEbHBkZ29oclozRW1mb0dhSGpxQUxJVE1n?oc=5\" target=\"_blank\">Intel earnings call: AI business surges by 70%; supply shortages expected to persist, with capital expenditures next year significantly exceeding this year's levels</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
-    "fetched_at": "2026-10-22T22:23:15.450647+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
   "f493f5becac96254": {
     "id": "f493f5becac96254",
     "group": "OVERALL",
@@ -2331,19 +2125,6 @@
     "fetched_at": "2026-10-23T22:02:01.287820+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
-  "baadd0456a0ba705": {
-    "id": "baadd0456a0ba705",
-    "group": "OVERALL",
-    "item": "mgmt_tone_softening",
-    "title": "Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom - Barchart.com",
-    "title_norm": "broadcom s ceo sees years of ai demand but warns of a bigger threat to the boom barchart com",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGFrVERINTBXTE5qSThQTXd1eGpmNGQ0ckp3MWw1NGc1RW5qZFVTaXhmYU4xdnFpS2JqUXhMZVNadExZakhrS0hWUFhLTWR3T0pOTmI5QXM3d1VxSmhwbHc1eVlWbmNfZFNwekpCc0ZPQVQzVmRydWItXzgwV1F6WlBySzNRZHBaMWNYLTVtSUZ5cHJkUGFjbUNYemdRek5mSUd4TTdoVmdIaWhwVFQ0SjRXdlRjQnRsaktHM2dEUEU?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGFrVERINTBXTE5qSThQTXd1eGpmNGQ0ckp3MWw1NGc1RW5qZFVTaXhmYU4xdnFpS2JqUXhMZVNadExZakhrS0hWUFhLTWR3T0pOTmI5QXM3d1VxSmhwbHc1eVlWbmNfZFNwekpCc0ZPQVQzVmRydWItXzgwV1F6WlBySzNRZHBaMWNYLTVtSUZ5cHJkUGFjbUNYemdRek5mSUd4TTdoVmdIaWhwVFQ0SjRXdlRjQnRsaktHM2dEUEU",
-    "published": "Sun, 18 Oct 2026 14:10:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGFrVERINTBXTE5qSThQTXd1eGpmNGQ0ckp3MWw1NGc1RW5qZFVTaXhmYU4xdnFpS2JqUXhMZVNadExZakhrS0hWUFhLTWR3T0pOTmI5QXM3d1VxSmhwbHc1eVlWbmNfZFNwekpCc0ZPQVQzVmRydWItXzgwV1F6WlBySzNRZHBaMWNYLTVtSUZ5cHJkUGFjbUNYemdRek5mSUd4TTdoVmdIaWhwVFQ0SjRXdlRjQnRsaktHM2dEUEU?oc=5\" target=\"_blank\">Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barchart.com</font>",
-    "fetched_at": "2026-10-23T22:02:01.287820+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
   "8870ab36f80b8ade": {
     "id": "8870ab36f80b8ade",
     "group": "OVERALL",
@@ -2545,19 +2326,6 @@
     "llm_model": "gpt-5-mini",
     "llm_classified_at": "2026-10-24T21:25:35.135451+09:00"
   },
-  "7a74d1cec495a828": {
-    "id": "7a74d1cec495a828",
-    "group": "OVERALL",
-    "item": "power_permit_delays",
-    "title": "Microsoft Walks Away From One UK AI Data Center Site - Finimize",
-    "title_norm": "microsoft walks away from one uk ai data center site finimize",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdWVmtfSWJBWFFBcnF4eks5aWNNNUJNTEpTU253MFpwSjlxdHNrMUIyeXp5b3piRkhQdWFVcGdqZVZMZElCSTd3ckN2UmRfc2R4b0xiVHBNcW13Zkx1YUdIbXd0QXNIcFBXT2gzYjBuV2tnREhtV3ppOW9OYl83R3AwQzlNZ0hXdVE?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdWVmtfSWJBWFFBcnF4eks5aWNNNUJNTEpTU253MFpwSjlxdHNrMUIyeXp5b3piRkhQdWFVcGdqZVZMZElCSTd3ckN2UmRfc2R4b0xiVHBNcW13Zkx1YUdIbXd0QXNIcFBXT2gzYjBuV2tnREhtV3ppOW9OYl83R3AwQzlNZ0hXdVE",
-    "published": "Sun, 18 Oct 2026 10:57:31 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdWVmtfSWJBWFFBcnF4eks5aWNNNUJNTEpTU253MFpwSjlxdHNrMUIyeXp5b3piRkhQdWFVcGdqZVZMZElCSTd3ckN2UmRfc2R4b0xiVHBNcW13Zkx1YUdIbXd0QXNIcFBXT2gzYjBuV2tnREhtV3ppOW9OYl83R3AwQzlNZ0hXdVE?oc=5\" target=\"_blank\">Microsoft Walks Away From One UK AI Data Center Site</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finimize</font>",
-    "fetched_at": "2026-10-24T21:25:09.101421+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
   "f5257c4f87a68e53": {
     "id": "f5257c4f87a68e53",
     "group": "OVERALL",
@@ -2622,19 +2390,6 @@
     },
     "llm_model": "gpt-5-mini",
     "llm_classified_at": "2026-10-24T21:25:44.636978+09:00"
-  },
-  "c48f2fb797493279": {
-    "id": "c48f2fb797493279",
-    "group": "OVERALL",
-    "item": "mgmt_tone_softening",
-    "title": "Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom - MarketBeat",
-    "title_norm": "broadcom s ceo sees years of ai demand but warns of a bigger threat to the boom marketbeat",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUxEdXZ5TE1uQnpJUjZobUI2VGdHRTBUTXBVZ0o5dnNPbllYT1JJZDBJaW9PcFMtczEtSTRNc3U5T05iVi1nck8tUS1qM3EtR29zVlFtNzZKcFlFWTUwWjVQbF9obTlEczdPVlBJSmhIdnlucTdXRW1tR3JVRVl5ZGdrU0RMQVFYT0ZfS0doUDUyUDhqOHUxYXR2VnZDOFNPV2tIbmNMXzhybld2WFF0Qm0yMlpvdw?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUxEdXZ5TE1uQnpJUjZobUI2VGdHRTBUTXBVZ0o5dnNPbllYT1JJZDBJaW9PcFMtczEtSTRNc3U5T05iVi1nck8tUS1qM3EtR29zVlFtNzZKcFlFWTUwWjVQbF9obTlEczdPVlBJSmhIdnlucTdXRW1tR3JVRVl5ZGdrU0RMQVFYT0ZfS0doUDUyUDhqOHUxYXR2VnZDOFNPV2tIbmNMXzhybld2WFF0Qm0yMlpvdw",
-    "published": "Sun, 18 Oct 2026 14:14:44 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUxEdXZ5TE1uQnpJUjZobUI2VGdHRTBUTXBVZ0o5dnNPbllYT1JJZDBJaW9PcFMtczEtSTRNc3U5T05iVi1nck8tUS1qM3EtR29zVlFtNzZKcFlFWTUwWjVQbF9obTlEczdPVlBJSmhIdnlucTdXRW1tR3JVRVl5ZGdrU0RMQVFYT0ZfS0doUDUyUDhqOHUxYXR2VnZDOFNPV2tIbmNMXzhybld2WFF0Qm0yMlpvdw?oc=5\" target=\"_blank\">Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketBeat</font>",
-    "fetched_at": "2026-10-24T21:25:09.101421+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
   },
   "fc95fbd537583f2b": {
     "id": "fc95fbd537583f2b",
@@ -5730,32 +5485,6 @@
     "llm_model": "gpt-5-mini",
     "llm_classified_at": "2026-10-30T23:47:13.970605+09:00"
   },
-  "fc2820617019effe": {
-    "id": "fc2820617019effe",
-    "group": "OVERALL",
-    "item": "capex_up_revenue_down",
-    "title": "CoreWeave: 3Q Capex At 3.5x Revenue; High Leverage Without Profit Is The Red Flag In An AI Downturn - Seeking Alpha",
-    "title_norm": "coreweave 3q capex at 3 5x revenue high leverage without profit is the red flag in an ai downturn seeking alpha",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUphYnh5NWlJSC1BeVJmZzVDMlFmUjBaRGRoQldEYjJVY3hNaVpGenNTR3pBNmJyUkh0TmlMRnpYZF9BNE01dms0RXJjZ2JBNUx4LUpYaEMyNkhFbzFBMXQ3Y0EyY3VSLTM4N0Q1Q2FTTkI2MzJMY1BiSG9JbUo3anh6cGxraDRlb1JBYV9yYlpnZDh1SlZkakdWeXE3REw3WmplUTBXV1FIZWt1clFnTGlnMlcyQ3ZiQnZrX3dBM1VpbU52bHRCS21UOFlIUXZjV2Rabw?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUphYnh5NWlJSC1BeVJmZzVDMlFmUjBaRGRoQldEYjJVY3hNaVpGenNTR3pBNmJyUkh0TmlMRnpYZF9BNE01dms0RXJjZ2JBNUx4LUpYaEMyNkhFbzFBMXQ3Y0EyY3VSLTM4N0Q1Q2FTTkI2MzJMY1BiSG9JbUo3anh6cGxraDRlb1JBYV9yYlpnZDh1SlZkakdWeXE3REw3WmplUTBXV1FIZWt1clFnTGlnMlcyQ3ZiQnZrX3dBM1VpbU52bHRCS21UOFlIUXZjV2Rabw",
-    "published": "Sun, 18 Oct 2026 07:00:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUphYnh5NWlJSC1BeVJmZzVDMlFmUjBaRGRoQldEYjJVY3hNaVpGenNTR3pBNmJyUkh0TmlMRnpYZF9BNE01dms0RXJjZ2JBNUx4LUpYaEMyNkhFbzFBMXQ3Y0EyY3VSLTM4N0Q1Q2FTTkI2MzJMY1BiSG9JbUo3anh6cGxraDRlb1JBYV9yYlpnZDh1SlZkakdWeXE3REw3WmplUTBXV1FIZWt1clFnTGlnMlcyQ3ZiQnZrX3dBM1VpbU52bHRCS21UOFlIUXZjV2Rabw?oc=5\" target=\"_blank\">CoreWeave: 3Q Capex At 3.5x Revenue; High Leverage Without Profit Is The Red Flag In An AI Downturn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-    "fetched_at": "2026-10-30T23:46:13.615981+09:00",
-    "llm": {
-      "relevant": true,
-      "strength": 4,
-      "confidence": 90,
-      "reason": "The headline explicitly reports CoreWeave's 3Q capex at 3.5x revenue and warns that high leverage without profit is a red flag in an AI downturn, directly indicating financial risk for an AI infrastructure provider/hyperscaler.",
-      "signals": [
-        "3Q capex = 3.5x revenue",
-        "High leverage",
-        "Lack of profitability",
-        "Vulnerability to an AI market downturn"
-      ]
-    },
-    "llm_model": "gpt-5-mini",
-    "llm_classified_at": "2026-10-30T23:47:19.933073+09:00"
-  },
   "6c49cf1630ac86a0": {
     "id": "6c49cf1630ac86a0",
     "group": "OVERALL",
@@ -5856,19 +5585,6 @@
     "link_norm": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaW1IWC1aQWFOa2tNNnZaLUtzWlVfT216d1ExQzJYQW03dERONDdpcFNoMG9nTjhGNkhkV3l5UXFjdWhfWE9nOWlsY0lIZGJqdzJYbE1kRFJuUDlXTnFnajBra1BrSzlrMUpRd2tLb2lfZi01enQ2d3BBUDdVVGZvbnNoUDdLYmIyV3dEc09HN2xRZVd0OE9md1c2TmkyUWVKUTZhcVh2M1hyOEZiSzg5bDVLVUtBTVFEX0ttZWFNT003V3FRc1BmRG9WV1FoRmN4bWRveU5wNm9rVG1ORFV2V2VlcHN6cGtJVm9YakQyX05ZY1RfQjk2U3FETTB5dw",
     "published": "Thu, 29 Oct 2026 10:23:14 GMT",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaW1IWC1aQWFOa2tNNnZaLUtzWlVfT216d1ExQzJYQW03dERONDdpcFNoMG9nTjhGNkhkV3l5UXFjdWhfWE9nOWlsY0lIZGJqdzJYbE1kRFJuUDlXTnFnajBra1BrSzlrMUpRd2tLb2lfZi01enQ2d3BBUDdVVGZvbnNoUDdLYmIyV3dEc09HN2xRZVd0OE9md1c2TmkyUWVKUTZhcVh2M1hyOEZiSzg5bDVLVUtBTVFEX0ttZWFNT003V3FRc1BmRG9WV1FoRmN4bWRveU5wNm9rVG1ORFV2V2VlcHN6cGtJVm9YakQyX05ZY1RfQjk2U3FETTB5dw?oc=5\" target=\"_blank\">| China Sportswear Q3: Anta, Xtep ease as Saucony and 361° gain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fibre2Fashion</font>",
-    "fetched_at": "2026-10-30T23:46:13.615981+09:00",
-    "llm_skipped": "prefilter_no_strong_keywords"
-  },
-  "fcfa5420d2ed92f7": {
-    "id": "fcfa5420d2ed92f7",
-    "group": "OVERALL",
-    "item": "mgmt_tone_softening",
-    "title": "Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom - The Globe and Mail",
-    "title_norm": "broadcom s ceo sees years of ai demand but warns of a bigger threat to the boom the globe and mail",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcG1IbUpMWkl1THpjb1kxSWx4NjdQUzBzTWJaOUJNZ2VkUGJRTzhkc3ZQN1p6ZUt5SXBHOTJMNmk5WFY4SW4wVHBGZXVRZTl0VE9ocWVsNkk2T1Ezc2VZTzRJb0w4MUd6LXNKM3FpWlJHQlVQR1ctcVliYkJwNk5zWFVGWXRXV0xwWm1VZ3RILWsxRmVzNWF0RFJvbGJjOUFnZEw0aHdnbkRFUEczeExuN0E5ODNQdUpZSmNHWGlvSlJEcnZ2OHFzWXlLZDBhMURwb1RHT196TXVTMzNpTDRvSTExN2RuS1NvcUhsb1VveU9jVjVjaFE?oc=5",
-    "link_norm": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcG1IbUpMWkl1THpjb1kxSWx4NjdQUzBzTWJaOUJNZ2VkUGJRTzhkc3ZQN1p6ZUt5SXBHOTJMNmk5WFY4SW4wVHBGZXVRZTl0VE9ocWVsNkk2T1Ezc2VZTzRJb0w4MUd6LXNKM3FpWlJHQlVQR1ctcVliYkJwNk5zWFVGWXRXV0xwWm1VZ3RILWsxRmVzNWF0RFJvbGJjOUFnZEw0aHdnbkRFUEczeExuN0E5ODNQdUpZSmNHWGlvSlJEcnZ2OHFzWXlLZDBhMURwb1RHT196TXVTMzNpTDRvSTExN2RuS1NvcUhsb1VveU9jVjVjaFE",
-    "published": "Sun, 18 Oct 2026 07:00:00 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcG1IbUpMWkl1THpjb1kxSWx4NjdQUzBzTWJaOUJNZ2VkUGJRTzhkc3ZQN1p6ZUt5SXBHOTJMNmk5WFY4SW4wVHBGZXVRZTl0VE9ocWVsNkk2T1Ezc2VZTzRJb0w4MUd6LXNKM3FpWlJHQlVQR1ctcVliYkJwNk5zWFVGWXRXV0xwWm1VZ3RILWsxRmVzNWF0RFJvbGJjOUFnZEw0aHdnbkRFUEczeExuN0E5ODNQdUpZSmNHWGlvSlJEcnZ2OHFzWXlLZDBhMURwb1RHT196TXVTMzNpTDRvSTExN2RuS1NvcUhsb1VveU9jVjVjaFE?oc=5\" target=\"_blank\">Broadcom's CEO Sees Years of AI Demand But Warns of a Bigger Threat to the Boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
     "fetched_at": "2026-10-30T23:46:13.615981+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   },
@@ -20816,6 +20532,768 @@
     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5weFpON1ZST2hfRnpyZlRyNzBsSm5oTEpQM0tnNFZjR09SaFFvN0pHUTdLd2Q0dXFFNVJkdUtRbjQxYVZCRHNkUHQtYy1KRjAw?oc=5\" target=\"_blank\">Investors slashed tech exposure allocations by most since 2006</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Edge Malaysia</font>",
     "fetched_at": "2026-12-02T14:19:43.442405+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "2d2d5fb683ff2f1b": {
+    "id": "2d2d5fb683ff2f1b",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Advancing electricity abundance for US AI leadership - Atlantic Council",
+    "title_norm": "advancing electricity abundance for us ai leadership atlantic council",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEg0OHpaWDB0MHBWOFF3UEJqcmtmd1pVZ3N1NGFFWW1hcmNIeEwyZWN6a0hJRmVzd3VZTVdpY1UwbmxMeU1UUmFibjVDT0tfbEs3a2ZzRW1ERjJkWHF6WFEtT212bnJxNnNsdnFCZHZKMmhhYmp4bk9ubUxhZ0c5OXRBQklxWDFQMDdEMm9NbDdPWVVvYUlqVnI2QURnZWJTbFgzUlpDTVZKdVZTQXVZTWhINVFjZnhnalE?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEg0OHpaWDB0MHBWOFF3UEJqcmtmd1pVZ3N1NGFFWW1hcmNIeEwyZWN6a0hJRmVzd3VZTVdpY1UwbmxMeU1UUmFibjVDT0tfbEs3a2ZzRW1ERjJkWHF6WFEtT212bnJxNnNsdnFCZHZKMmhhYmp4bk9ubUxhZ0c5OXRBQklxWDFQMDdEMm9NbDdPWVVvYUlqVnI2QURnZWJTbFgzUlpDTVZKdVZTQXVZTWhINVFjZnhnalE",
+    "published": "Wed, 02 Dec 2026 16:00:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEg0OHpaWDB0MHBWOFF3UEJqcmtmd1pVZ3N1NGFFWW1hcmNIeEwyZWN6a0hJRmVzd3VZTVdpY1UwbmxMeU1UUmFibjVDT0tfbEs3a2ZzRW1ERjJkWHF6WFEtT212bnJxNnNsdnFCZHZKMmhhYmp4bk9ubUxhZ0c5OXRBQklxWDFQMDdEMm9NbDdPWVVvYUlqVnI2QURnZWJTbFgzUlpDTVZKdVZTQXVZTWhINVFjZnhnalE?oc=5\" target=\"_blank\">Advancing electricity abundance for US AI leadership</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Atlantic Council</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "2043b7d36be35621": {
+    "id": "2043b7d36be35621",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "The Bipartisan American Affordability And Jobs Act Of 2026: A Comprehensive Overhaul Of Federal Permitting Infrastructure - JD Supra",
+    "title_norm": "the bipartisan american affordability and jobs act of 2026 a comprehensive overhaul of federal permitting infrastructure jd supra",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFZHVXdIdFc2cnVKNGJnTjR5ME9ZS1VXR01qQjBKRGhNblE1RkF2TE1yeG9tdk1KU2hBdGFlWXJYWURUSlNaT2VmeER2OW5LVDZuU1Z5LThQN0dTU2JjMUExYUFYcVg5enlKT0RmSGFyX0JodmhQUmtLOXBPMS1CSE1IMnFPWTQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFZHVXdIdFc2cnVKNGJnTjR5ME9ZS1VXR01qQjBKRGhNblE1RkF2TE1yeG9tdk1KU2hBdGFlWXJYWURUSlNaT2VmeER2OW5LVDZuU1Z5LThQN0dTU2JjMUExYUFYcVg5enlKT0RmSGFyX0JodmhQUmtLOXBPMS1CSE1IMnFPWTQ",
+    "published": "Wed, 02 Dec 2026 18:49:14 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFZHVXdIdFc2cnVKNGJnTjR5ME9ZS1VXR01qQjBKRGhNblE1RkF2TE1yeG9tdk1KU2hBdGFlWXJYWURUSlNaT2VmeER2OW5LVDZuU1Z5LThQN0dTU2JjMUExYUFYcVg5enlKT0RmSGFyX0JodmhQUmtLOXBPMS1CSE1IMnFPWTQ?oc=5\" target=\"_blank\">The Bipartisan American Affordability And Jobs Act Of 2026: A Comprehensive Overhaul Of Federal Permitting Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JD Supra</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 85,
+      "reason": "Title indicates a federal permitting infrastructure overhaul but provides no text linking it to power-sector permits or to actual permit delays. Cannot infer impact on power permit timelines from the title alone.",
+      "signals": [
+        "federal_permitting_infrastructure_overhaul"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:45:20.893617+09:00"
+  },
+  "080a8193e5be3d33": {
+    "id": "080a8193e5be3d33",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Data centers in a changing policy landscape - UBS",
+    "title_norm": "data centers in a changing policy landscape ubs",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHdUSjQwNzAyNWtWZjhLZkpBTF9JdU9hMGMzZ3RPYTFSekh4bkhxZFRpYzRaT2lnT0F1ZV9vZmNScUdHX3NPM2FkM1BvZGVHT21ObWhqU05fZUJaOHBneXd1cXFjZzAzM3Frclk0ZW13d1Q0SWdVNXBMZjRJamJ5UzM5SmJrMEFPS1dEa3NwVjdNajljUEhpN3dhNWtDdkdockpvNkVUNnFyeHc2enFINUg4QWJVQVA4TV9lTk95RUp3aEJFRG0zNU1SRDQ2cWhNR3c?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHdUSjQwNzAyNWtWZjhLZkpBTF9JdU9hMGMzZ3RPYTFSekh4bkhxZFRpYzRaT2lnT0F1ZV9vZmNScUdHX3NPM2FkM1BvZGVHT21ObWhqU05fZUJaOHBneXd1cXFjZzAzM3Frclk0ZW13d1Q0SWdVNXBMZjRJamJ5UzM5SmJrMEFPS1dEa3NwVjdNajljUEhpN3dhNWtDdkdockpvNkVUNnFyeHc2enFINUg4QWJVQVA4TV9lTk95RUp3aEJFRG0zNU1SRDQ2cWhNR3c",
+    "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHdUSjQwNzAyNWtWZjhLZkpBTF9JdU9hMGMzZ3RPYTFSekh4bkhxZFRpYzRaT2lnT0F1ZV9vZmNScUdHX3NPM2FkM1BvZGVHT21ObWhqU05fZUJaOHBneXd1cXFjZzAzM3Frclk0ZW13d1Q0SWdVNXBMZjRJamJ5UzM5SmJrMEFPS1dEa3NwVjdNajljUEhpN3dhNWtDdkdockpvNkVUNnFyeHc2enFINUg4QWJVQVA4TV9lTk95RUp3aEJFRG0zNU1SRDQ2cWhNR3c?oc=5\" target=\"_blank\">Data centers in a changing policy landscape</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UBS</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "5b5a7609f80285f4": {
+    "id": "5b5a7609f80285f4",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "The capital impact of data center roadblocks - PERE",
+    "title_norm": "the capital impact of data center roadblocks pere",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSjFHVG83ZFYzRmZVNklwLUJ3QVZ3djhkd1daeF9MNkZNOVBMeTdYcm53VG0yTDVaTVhLUW9ORF9wTUZnOGtzUmw3aHlhRUxROHdzU1ktZTFuVEl5M2VZZWk0WWpxc3NnQW51M2JUYjZMVW42N2tvSlBEWDJhTzlZVlV6MUZaU3ppTTJCbm5DbmZxNWJj?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSjFHVG83ZFYzRmZVNklwLUJ3QVZ3djhkd1daeF9MNkZNOVBMeTdYcm53VG0yTDVaTVhLUW9ORF9wTUZnOGtzUmw3aHlhRUxROHdzU1ktZTFuVEl5M2VZZWk0WWpxc3NnQW51M2JUYjZMVW42N2tvSlBEWDJhTzlZVlV6MUZaU3ppTTJCbm5DbmZxNWJj",
+    "published": "Wed, 02 Dec 2026 02:24:50 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQSjFHVG83ZFYzRmZVNklwLUJ3QVZ3djhkd1daeF9MNkZNOVBMeTdYcm53VG0yTDVaTVhLUW9ORF9wTUZnOGtzUmw3aHlhRUxROHdzU1ktZTFuVEl5M2VZZWk0WWpxc3NnQW51M2JUYjZMVW42N2tvSlBEWDJhTzlZVlV6MUZaU3ppTTJCbm5DbmZxNWJj?oc=5\" target=\"_blank\">The capital impact of data center roadblocks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PERE</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "9eeb730bbdedbfef": {
+    "id": "9eeb730bbdedbfef",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "COMMENTARY: Five US energy reforms to track as BAAJA bill heads to the House - Reuters",
+    "title_norm": "commentary five us energy reforms to track as baaja bill heads to the house reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTJJLVJyZmJLaUJYY19ENHFseHdXbjFrWlZhc3lTRndzOUM3Smo1UmlWMjl5SjdrX3V5WU41MUlIVDRILTZ6bTRjX3ZBX0lVZkg4ZGxtS1IyQlZIUk15VE9pM0ZQR0JNbTZwb0hVdjE1NjRTajdWNkV2SWFiUHZKRk4xMklWdVpEc1ZqREgxV196aVZUaksxTDBOT1pzcVNST0FwaktLUzhGSHdVUDBkdFhSdFlUTm1TSlRVdQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTJJLVJyZmJLaUJYY19ENHFseHdXbjFrWlZhc3lTRndzOUM3Smo1UmlWMjl5SjdrX3V5WU41MUlIVDRILTZ6bTRjX3ZBX0lVZkg4ZGxtS1IyQlZIUk15VE9pM0ZQR0JNbTZwb0hVdjE1NjRTajdWNkV2SWFiUHZKRk4xMklWdVpEc1ZqREgxV196aVZUaksxTDBOT1pzcVNST0FwaktLUzhGSHdVUDBkdFhSdFlUTm1TSlRVdQ",
+    "published": "Tue, 01 Dec 2026 11:26:52 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTJJLVJyZmJLaUJYY19ENHFseHdXbjFrWlZhc3lTRndzOUM3Smo1UmlWMjl5SjdrX3V5WU41MUlIVDRILTZ6bTRjX3ZBX0lVZkg4ZGxtS1IyQlZIUk15VE9pM0ZQR0JNbTZwb0hVdjE1NjRTajdWNkV2SWFiUHZKRk4xMklWdVpEc1ZqREgxV196aVZUaksxTDBOT1pzcVNST0FwaktLUzhGSHdVUDBkdFhSdFlUTm1TSlRVdQ?oc=5\" target=\"_blank\">COMMENTARY: Five US energy reforms to track as BAAJA bill heads to the House</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "12ed3d7e72dd4f85": {
+    "id": "12ed3d7e72dd4f85",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "America Can Build Again: What Bipartisan Permitting Reform Means for Small Businesses and Entrepreneurs - Small Business & Entrepreneurship Council",
+    "title_norm": "america can build again what bipartisan permitting reform means for small businesses and entrepreneurs small business entrepreneurship council",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcktVUGY1VHdlcTUtX1Y3aWt4cTlxb01TOV91dEM0YjdzMWxEWW55YmlFUUFuYk5nNUwzVURXNFlrdVhySDk2aWljR2dHMjIxaUduTDdjUlN1ZExzcVZEeHNfQzBSdGw2ZXBjSTlKZDlOenk0ekNSbGlCYlBDdnlDRENGcGxGZExiOVVtOENGX1lnbHhvTzRhYXVHOW9hSHdoLXJLSVYydk9vdGZlZ1RfMmRjcHZfZmZjREdvQzNzTnl6cHJsSmFqOGlOYzRBTHpSQkNj?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcktVUGY1VHdlcTUtX1Y3aWt4cTlxb01TOV91dEM0YjdzMWxEWW55YmlFUUFuYk5nNUwzVURXNFlrdVhySDk2aWljR2dHMjIxaUduTDdjUlN1ZExzcVZEeHNfQzBSdGw2ZXBjSTlKZDlOenk0ekNSbGlCYlBDdnlDRENGcGxGZExiOVVtOENGX1lnbHhvTzRhYXVHOW9hSHdoLXJLSVYydk9vdGZlZ1RfMmRjcHZfZmZjREdvQzNzTnl6cHJsSmFqOGlOYzRBTHpSQkNj",
+    "published": "Wed, 02 Dec 2026 14:59:52 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcktVUGY1VHdlcTUtX1Y3aWt4cTlxb01TOV91dEM0YjdzMWxEWW55YmlFUUFuYk5nNUwzVURXNFlrdVhySDk2aWljR2dHMjIxaUduTDdjUlN1ZExzcVZEeHNfQzBSdGw2ZXBjSTlKZDlOenk0ekNSbGlCYlBDdnlDRENGcGxGZExiOVVtOENGX1lnbHhvTzRhYXVHOW9hSHdoLXJLSVYydk9vdGZlZ1RfMmRjcHZfZmZjREdvQzNzTnl6cHJsSmFqOGlOYzRBTHpSQkNj?oc=5\" target=\"_blank\">America Can Build Again: What Bipartisan Permitting Reform Means for Small Businesses and Entrepreneurs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Small Business & Entrepreneurship Council</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 90,
+      "reason": "Title and source indicate discussion of bipartisan permitting reform for small businesses and entrepreneurs. The provided text contains no mention of AI infrastructure, hyperscalers, data centers, cloud providers, or power permitting delays affecting AI/infra. Under a conservative interpretation and without further content, this is not a clear signal for AI infrastructure/hyperscaler risk.",
+      "signals": [
+        "bipartisan permitting reform",
+        "small business",
+        "entrepreneurs",
+        "Small Business & Entrepreneurship Council"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:45:30.697731+09:00"
+  },
+  "76a325517892e222": {
+    "id": "76a325517892e222",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Congress Passed Permitting Reform. Here’s What Is Set to Get Built First - Bloomberg.com",
+    "title_norm": "congress passed permitting reform here s what is set to get built first bloomberg com",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW9URkdNTXUzMHNlRDVlV3F3Y095ak80czBicHl5YmdHcW84azlNUFRFUWZkMk5zSUY3amtfQlQ3a1Ywd1F0ODV6MmVDcUQxVVRJRHdmdVYycjQ5NnN0cWptS2VCeDNhUW9ZNzNRVFc4ekdDRVUzS2tCTHFnM3FPMFVhc2dDamZLS0VsMEtHbWpCZXFEUElaQ2JnaDk0UlFmOWF1Yk0tbVQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW9URkdNTXUzMHNlRDVlV3F3Y095ak80czBicHl5YmdHcW84azlNUFRFUWZkMk5zSUY3amtfQlQ3a1Ywd1F0ODV6MmVDcUQxVVRJRHdmdVYycjQ5NnN0cWptS2VCeDNhUW9ZNzNRVFc4ekdDRVUzS2tCTHFnM3FPMFVhc2dDamZLS0VsMEtHbWpCZXFEUElaQ2JnaDk0UlFmOWF1Yk0tbVQ",
+    "published": "Wed, 02 Dec 2026 16:45:14 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW9URkdNTXUzMHNlRDVlV3F3Y095ak80czBicHl5YmdHcW84azlNUFRFUWZkMk5zSUY3amtfQlQ3a1Ywd1F0ODV6MmVDcUQxVVRJRHdmdVYycjQ5NnN0cWptS2VCeDNhUW9ZNzNRVFc4ekdDRVUzS2tCTHFnM3FPMFVhc2dDamZLS0VsMEtHbWpCZXFEUElaQ2JnaDk0UlFmOWF1Yk0tbVQ?oc=5\" target=\"_blank\">Congress Passed Permitting Reform. Here’s What Is Set to Get Built First</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": true,
+      "strength": 3,
+      "confidence": 60,
+      "reason": "The headline explicitly reports that Congress passed permitting reform and discusses which projects are prioritized for construction; that directly pertains to permitting processes relevant to power infrastructure. However, no article details are provided here, so impact on permit delays or scope cannot be determined with certainty.",
+      "signals": [
+        "Congress passed permitting reform",
+        "Article identifies which projects are set to get built first (priority of projects)"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:45:41.077736+09:00"
+  },
+  "4e0a5e370c5792b3": {
+    "id": "4e0a5e370c5792b3",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Experts react: How the just-passed BAAJA permitting bill will change US energy - Atlantic Council",
+    "title_norm": "experts react how the just passed baaja permitting bill will change us energy atlantic council",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNTRtVXc3eDB6cHdkbHppSkZmV0h5VVF4c2d1YXNZdXBlbHVoekw0ZUlfeF9aWExkblRNTDlQY0pEYk85STNjT2hONmV5MXhzUWpUUVRPM1BweXVPYjA0dFJ0cEhOYm1jMVBxOGpEajNUenNuOGdyQWlPUVRZaE1ETE8xclF3cFdCUzVvUGZ3N0ZQV2RaNGdjbWVrWUN4X3VqdzExQzJvR2ZJaC10OVZIQlRXcXJvTjRFQ3MtUzZR?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNTRtVXc3eDB6cHdkbHppSkZmV0h5VVF4c2d1YXNZdXBlbHVoekw0ZUlfeF9aWExkblRNTDlQY0pEYk85STNjT2hONmV5MXhzUWpUUVRPM1BweXVPYjA0dFJ0cEhOYm1jMVBxOGpEajNUenNuOGdyQWlPUVRZaE1ETE8xclF3cFdCUzVvUGZ3N0ZQV2RaNGdjbWVrWUN4X3VqdzExQzJvR2ZJaC10OVZIQlRXcXJvTjRFQ3MtUzZR",
+    "published": "Wed, 02 Dec 2026 22:53:40 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNNTRtVXc3eDB6cHdkbHppSkZmV0h5VVF4c2d1YXNZdXBlbHVoekw0ZUlfeF9aWExkblRNTDlQY0pEYk85STNjT2hONmV5MXhzUWpUUVRPM1BweXVPYjA0dFJ0cEhOYm1jMVBxOGpEajNUenNuOGdyQWlPUVRZaE1ETE8xclF3cFdCUzVvUGZ3N0ZQV2RaNGdjbWVrWUN4X3VqdzExQzJvR2ZJaC10OVZIQlRXcXJvTjRFQ3MtUzZR?oc=5\" target=\"_blank\">Experts react: How the just-passed BAAJA permitting bill will change US energy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Atlantic Council</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": true,
+      "strength": 2,
+      "confidence": 60,
+      "reason": "The title explicitly references a just-passed BAAJA permitting bill and how it will change US energy, which is directly relevant to permitting risk for power projects. No article content provided, so direction, magnitude, or specific effects on permit delays are unspecified.",
+      "signals": [
+        "BAAJA permitting bill just passed",
+        "Article discusses how the bill will change US energy",
+        "Experts reacting to permitting changes",
+        "Implication of impact on permitting timelines (unspecified)"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:45:50.371396+09:00"
+  },
+  "7898e2731bef15f2": {
+    "id": "7898e2731bef15f2",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "The arguments for and against BAAJA - Yale Climate Connections",
+    "title_norm": "the arguments for and against baaja yale climate connections",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2J6d0dfdmd2MDhOU0tKVG94bGdyWGRVQkw0cDJLZEh3X3ZKSmFCeXlORkFqZHdMVHV4Z2Y2MVdJSDFmdmNDTzNYZUxSX3JMWWw4cE9GZFlGSm9aZ3V5Y0xzYS15WkR0bWUtWHFSczdHN29QZHU3SV9TMEZ2b2F2T0RlalhxZw?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2J6d0dfdmd2MDhOU0tKVG94bGdyWGRVQkw0cDJLZEh3X3ZKSmFCeXlORkFqZHdMVHV4Z2Y2MVdJSDFmdmNDTzNYZUxSX3JMWWw4cE9GZFlGSm9aZ3V5Y0xzYS15WkR0bWUtWHFSczdHN29QZHU3SV9TMEZ2b2F2T0RlalhxZw",
+    "published": "Mon, 30 Nov 2026 20:45:38 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2J6d0dfdmd2MDhOU0tKVG94bGdyWGRVQkw0cDJLZEh3X3ZKSmFCeXlORkFqZHdMVHV4Z2Y2MVdJSDFmdmNDTzNYZUxSX3JMWWw4cE9GZFlGSm9aZ3V5Y0xzYS15WkR0bWUtWHFSczdHN29QZHU3SV9TMEZ2b2F2T0RlalhxZw?oc=5\" target=\"_blank\">The arguments for and against BAAJA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yale Climate Connections</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "913d00dc325b95e0": {
+    "id": "913d00dc325b95e0",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "U.S. Congress passes permitting reform law overhauling federal energy approvals - pv magazine USA",
+    "title_norm": "u s congress passes permitting reform law overhauling federal energy approvals pv magazine usa",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTi1pbnN4UGlqaG5YMXdDVG1yVW5ZdGdqQng1T2I2YlRzREU5TlNwSExDOUhrb0pPV3J0R2QybFZ2cnlPcFVmOGY0WE1odFpUOWtfNkFPdF9SemRvQ3RmbmwxTExuMm9rTGRXb2hSd0sxeDZIOVVidWhQR0l4cURRdTMwRFB2dVh2UVhsLUluZTMyZ2lYdHpJNnlWRk9KNGwyMkdnd1RBYWZYN29fbzBiWkZ5M280ekFZbUE?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTi1pbnN4UGlqaG5YMXdDVG1yVW5ZdGdqQng1T2I2YlRzREU5TlNwSExDOUhrb0pPV3J0R2QybFZ2cnlPcFVmOGY0WE1odFpUOWtfNkFPdF9SemRvQ3RmbmwxTExuMm9rTGRXb2hSd0sxeDZIOVVidWhQR0l4cURRdTMwRFB2dVh2UVhsLUluZTMyZ2lYdHpJNnlWRk9KNGwyMkdnd1RBYWZYN29fbzBiWkZ5M280ekFZbUE",
+    "published": "Wed, 02 Dec 2026 19:04:41 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQTi1pbnN4UGlqaG5YMXdDVG1yVW5ZdGdqQng1T2I2YlRzREU5TlNwSExDOUhrb0pPV3J0R2QybFZ2cnlPcFVmOGY0WE1odFpUOWtfNkFPdF9SemRvQ3RmbmwxTExuMm9rTGRXb2hSd0sxeDZIOVVidWhQR0l4cURRdTMwRFB2dVh2UVhsLUluZTMyZ2lYdHpJNnlWRk9KNGwyMkdnd1RBYWZYN29fbzBiWkZ5M280ekFZbUE?oc=5\" target=\"_blank\">U.S. Congress passes permitting reform law overhauling federal energy approvals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">pv magazine USA</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": true,
+      "strength": 2,
+      "confidence": 75,
+      "reason": "Congress passed a permitting reform law that overhauls federal energy approvals, which is directly relevant to power permitting timelines for energy projects. The summary does not specify whether the reform will accelerate or further delay approvals, so direction and magnitude of risk are unclear.",
+      "signals": [
+        "Congress passed permitting reform law",
+        "Law overhauls federal energy approvals",
+        "Potential to change federal permitting timelines"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:46:03.176438+09:00"
+  },
+  "3910e77d2a46283b": {
+    "id": "3910e77d2a46283b",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Google Infrastructure Chief Defends Selling TPU AI Chips to Rivals, Citing Frontier Research Focus - CASRAI",
+    "title_norm": "google infrastructure chief defends selling tpu ai chips to rivals citing frontier research focus casrai",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZndDZFVvV2hzblZBSGhtS0pxSTA1MVhEeUN3cFdWaExDUDNnN0VheVZjdy1oX2FIUGpUc21TZGlWOGNMTlhURktCSmIyTXZXN3JxRlg3dnQzUlphSFU2Q2UzaXRSZ0kzMkVOMVdMWHF5OWk3Vm8yc0xHWFphbHJNY0lhMEtYUnFHX0p2cXN4OUpIOFdqVFE?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZndDZFVvV2hzblZBSGhtS0pxSTA1MVhEeUN3cFdWaExDUDNnN0VheVZjdy1oX2FIUGpUc21TZGlWOGNMTlhURktCSmIyTXZXN3JxRlg3dnQzUlphSFU2Q2UzaXRSZ0kzMkVOMVdMWHF5OWk3Vm8yc0xHWFphbHJNY0lhMEtYUnFHX0p2cXN4OUpIOFdqVFE",
+    "published": "Wed, 02 Dec 2026 13:10:34 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPZndDZFVvV2hzblZBSGhtS0pxSTA1MVhEeUN3cFdWaExDUDNnN0VheVZjdy1oX2FIUGpUc21TZGlWOGNMTlhURktCSmIyTXZXN3JxRlg3dnQzUlphSFU2Q2UzaXRSZ0kzMkVOMVdMWHF5OWk3Vm8yc0xHWFphbHJNY0lhMEtYUnFHX0p2cXN4OUpIOFdqVFE?oc=5\" target=\"_blank\">Google Infrastructure Chief Defends Selling TPU AI Chips to Rivals, Citing Frontier Research Focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CASRAI</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "c84011b793d48ee0": {
+    "id": "c84011b793d48ee0",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts - Laredo Morning Times",
+    "title_norm": "energy developers lawmakers find common ground on permitting changes after years of failed efforts laredo morning times",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2wxcnRWTWRIakFJSlQzendfWGhveEhCbi1VZHlYY2FHQVM3SHBzNENXUTFQd2IyQ1ZuN19mYU8wR1k5MXhDTTZ5dlBiSUwzLTdQTlNDVExWdFJKeEhxU1dZMDBjdE8wS3J5cWo0RVhrTjEydk9OWGp1TWdOb05RXy1WbklEVldjQks2cE5BSTdabnFwNEJtbk5lYWdTeTdqX3ZVYQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2wxcnRWTWRIakFJSlQzendfWGhveEhCbi1VZHlYY2FHQVM3SHBzNENXUTFQd2IyQ1ZuN19mYU8wR1k5MXhDTTZ5dlBiSUwzLTdQTlNDVExWdFJKeEhxU1dZMDBjdE8wS3J5cWo0RVhrTjEydk9OWGp1TWdOb05RXy1WbklEVldjQks2cE5BSTdabnFwNEJtbk5lYWdTeTdqX3ZVYQ",
+    "published": "Thu, 03 Dec 2026 05:11:23 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2wxcnRWTWRIakFJSlQzendfWGhveEhCbi1VZHlYY2FHQVM3SHBzNENXUTFQd2IyQ1ZuN19mYU8wR1k5MXhDTTZ5dlBiSUwzLTdQTlNDVExWdFJKeEhxU1dZMDBjdE8wS3J5cWo0RVhrTjEydk9OWGp1TWdOb05RXy1WbklEVldjQks2cE5BSTdabnFwNEJtbk5lYWdTeTdqX3ZVYQ?oc=5\" target=\"_blank\">Energy developers, lawmakers find common ground on permitting changes after years of failed efforts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Laredo Morning Times</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 90,
+      "reason": "Article title/summary refer to permitting changes for energy developers and lawmakers but contains no specific mention of AI infrastructure, hyperscalers, data centers, or concrete power risks to cloud providers. Connection is tangential and would be an inference beyond the text.",
+      "signals": []
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:46:10.253785+09:00"
+  },
+  "56180afbccdc2d89": {
+    "id": "56180afbccdc2d89",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Caterpillar’s 2-Gigawatt Data Center Order Brings a 2027 Execution Test - Yahoo Finance",
+    "title_norm": "caterpillar s 2 gigawatt data center order brings a 2027 execution test yahoo finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVN2aW8wbldaRXJNNEZNVHlNWHFqU0VNRXVzV1I5YmZJNUxQckVhY19XazdDaUN5MXhTY2NGclhhd0R4SHAtdjJtRk5rdEQ3OHBRU3VadTg5WWxRZGVBVlg0ZzlfY3FRN0JOU3JaOGlTSXlpbTVMc2VhSUF4eUpVWXBtU1dKOFpLRWVDcGJpUWZfRnh6czdEdnhVc2gxWUk?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVN2aW8wbldaRXJNNEZNVHlNWHFqU0VNRXVzV1I5YmZJNUxQckVhY19XazdDaUN5MXhTY2NGclhhd0R4SHAtdjJtRk5rdEQ3OHBRU3VadTg5WWxRZGVBVlg0ZzlfY3FRN0JOU3JaOGlTSXlpbTVMc2VhSUF4eUpVWXBtU1dKOFpLRWVDcGJpUWZfRnh6czdEdnhVc2gxWUk",
+    "published": "Wed, 02 Dec 2026 00:26:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVN2aW8wbldaRXJNNEZNVHlNWHFqU0VNRXVzV1I5YmZJNUxQckVhY19XazdDaUN5MXhTY2NGclhhd0R4SHAtdjJtRk5rdEQ3OHBRU3VadTg5WWxRZGVBVlg0ZzlfY3FRN0JOU3JaOGlTSXlpbTVMc2VhSUF4eUpVWXBtU1dKOFpLRWVDcGJpUWZfRnh6czdEdnhVc2gxWUk?oc=5\" target=\"_blank\">Caterpillar’s 2-Gigawatt Data Center Order Brings a 2027 Execution Test</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "ec5484aceba5a79d": {
+    "id": "ec5484aceba5a79d",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "KB Securities: US House Passage of BAAJA Bill to Break AI Power Bottleneck — Samsung Electronics, SK Hynix Top Picks - BigGo Finance",
+    "title_norm": "kb securities us house passage of baaja bill to break ai power bottleneck samsung electronics sk hynix top picks biggo finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VbFhDWlJqZnBRem05bzBaT2RXOHZZcVd6SnBJQkZnTjZ2QUE5QXVvcmJDcS1zcExzR05xQmVzYlhNaXVKTlBnZkw5RWR4VHgtLUEwbjdQRFUtYTRJTU9jSVhEUVlvNmU4Xzh6RVBoOHF6US0tRGc?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VbFhDWlJqZnBRem05bzBaT2RXOHZZcVd6SnBJQkZnTjZ2QUE5QXVvcmJDcS1zcExzR05xQmVzYlhNaXVKTlBnZkw5RWR4VHgtLUEwbjdQRFUtYTRJTU9jSVhEUVlvNmU4Xzh6RVBoOHF6US0tRGc",
+    "published": "Thu, 03 Dec 2026 00:26:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5VbFhDWlJqZnBRem05bzBaT2RXOHZZcVd6SnBJQkZnTjZ2QUE5QXVvcmJDcS1zcExzR05xQmVzYlhNaXVKTlBnZkw5RWR4VHgtLUEwbjdQRFUtYTRJTU9jSVhEUVlvNmU4Xzh6RVBoOHF6US0tRGc?oc=5\" target=\"_blank\">KB Securities: US House Passage of BAAJA Bill to Break AI Power Bottleneck — Samsung Electronics, SK Hynix Top Picks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "d76d6fd1322290a0": {
+    "id": "d76d6fd1322290a0",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Texas Restarts Data Center Permits Before New Governor Takes Office - kalkine.com",
+    "title_norm": "texas restarts data center permits before new governor takes office kalkine com",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTZlSlBDc0ZVUG0yOXdRUVp4d1dyM3VucTNrME1DZHNENDVsdVZkZzM4WkpEaFlXdTV5TTN3bDk2YWxNWl81bllUaXU3QmswQjBFbnlFMlpLVEJBdlo4UkNQWHZMbWVQdzUyS1lVZi1PWG83eTBhQXBEUThoMFA5eGQ3d3R0MWtzV0pSUE9OU1QwZlVwNTdyYnhwaDg0eGgxdnhTckZBZW4?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTZlSlBDc0ZVUG0yOXdRUVp4d1dyM3VucTNrME1DZHNENDVsdVZkZzM4WkpEaFlXdTV5TTN3bDk2YWxNWl81bllUaXU3QmswQjBFbnlFMlpLVEJBdlo4UkNQWHZMbWVQdzUyS1lVZi1PWG83eTBhQXBEUThoMFA5eGQ3d3R0MWtzV0pSUE9OU1QwZlVwNTdyYnhwaDg0eGgxdnhTckZBZW4",
+    "published": "Sun, 29 Nov 2026 17:04:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTZlSlBDc0ZVUG0yOXdRUVp4d1dyM3VucTNrME1DZHNENDVsdVZkZzM4WkpEaFlXdTV5TTN3bDk2YWxNWl81bllUaXU3QmswQjBFbnlFMlpLVEJBdlo4UkNQWHZMbWVQdzUyS1lVZi1PWG83eTBhQXBEUThoMFA5eGQ3d3R0MWtzV0pSUE9OU1QwZlVwNTdyYnhwaDg0eGgxdnhTckZBZW4?oc=5\" target=\"_blank\">Texas Restarts Data Center Permits Before New Governor Takes Office</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kalkine.com</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "ccbfa05970f410ae": {
+    "id": "ccbfa05970f410ae",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out - TradingView",
+    "title_norm": "hut 8 signs 18 year 7 2 billion lease with a developer of frontier ai models and launches its first in house ai data center build out tradingview",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPd0J0bTViR1RuUUFUWDItNmM0clhwbVIzN002N2xWTXh5ZmVjbHV0ZmlhdEhTMGV5bFU4NzMtS2JqTDFnXzVxT3cxcWZFa20yN0xJYkJUNVhNRmwtYWtJQ21aODFDNFdROFc3Y2NMMXczVXk3VlpwSjFjRkhkcXBwZHh3OGNHN2J5bjR6YXZVLUJpTG9mU3VVZ2RWcTZYRVQ3N3VlVUpGV1ZVVlBEMkFTeUk3cm5pdHU0dzlLelk0aEVvb1N0WkRwdm5LeE5xSW1PcUQ1WUxGY2V4UW1BOVVHUTQ4aVd5cERES0FGand2TjBJNjVOM0JKQ0x4bW95SUpVZ1NkWUFkVUZtRXdrQk1Da2tzNDlna2c5X2NvTmt5QQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPd0J0bTViR1RuUUFUWDItNmM0clhwbVIzN002N2xWTXh5ZmVjbHV0ZmlhdEhTMGV5bFU4NzMtS2JqTDFnXzVxT3cxcWZFa20yN0xJYkJUNVhNRmwtYWtJQ21aODFDNFdROFc3Y2NMMXczVXk3VlpwSjFjRkhkcXBwZHh3OGNHN2J5bjR6YXZVLUJpTG9mU3VVZ2RWcTZYRVQ3N3VlVUpGV1ZVVlBEMkFTeUk3cm5pdHU0dzlLelk0aEVvb1N0WkRwdm5LeE5xSW1PcUQ1WUxGY2V4UW1BOVVHUTQ4aVd5cERES0FGand2TjBJNjVOM0JKQ0x4bW95SUpVZ1NkWUFkVUZtRXdrQk1Da2tzNDlna2c5X2NvTmt5QQ",
+    "published": "Tue, 01 Dec 2026 11:30:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxPd0J0bTViR1RuUUFUWDItNmM0clhwbVIzN002N2xWTXh5ZmVjbHV0ZmlhdEhTMGV5bFU4NzMtS2JqTDFnXzVxT3cxcWZFa20yN0xJYkJUNVhNRmwtYWtJQ21aODFDNFdROFc3Y2NMMXczVXk3VlpwSjFjRkhkcXBwZHh3OGNHN2J5bjR6YXZVLUJpTG9mU3VVZ2RWcTZYRVQ3N3VlVUpGV1ZVVlBEMkFTeUk3cm5pdHU0dzlLelk0aEVvb1N0WkRwdm5LeE5xSW1PcUQ1WUxGY2V4UW1BOVVHUTQ4aVd5cERES0FGand2TjBJNjVOM0JKQ0x4bW95SUpVZ1NkWUFkVUZtRXdrQk1Da2tzNDlna2c5X2NvTmt5QQ?oc=5\" target=\"_blank\">Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "9d2debaa6438052b": {
+    "id": "9d2debaa6438052b",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Did Earnings Beat Just Shift Equinix (EQIX) Investment Narrative? - Webull",
+    "title_norm": "did earnings beat just shift equinix investment narrative webull",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UMVlVdGdaTW5nRk9BUnFUUVNiOElJM3dPLU50cnBLdlQ3eTlXUVRqZFNCdl83RUNRVkVWb0JkNEY3eVN2Y1Y3c25SRzhqc2JkelI1ZWdCTnM?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UMVlVdGdaTW5nRk9BUnFUUVNiOElJM3dPLU50cnBLdlQ3eTlXUVRqZFNCdl83RUNRVkVWb0JkNEY3eVN2Y1Y3c25SRzhqc2JkelI1ZWdCTnM",
+    "published": "Fri, 27 Nov 2026 21:28:26 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UMVlVdGdaTW5nRk9BUnFUUVNiOElJM3dPLU50cnBLdlQ3eTlXUVRqZFNCdl83RUNRVkVWb0JkNEY3eVN2Y1Y3c25SRzhqc2JkelI1ZWdCTnM?oc=5\" target=\"_blank\">Did Earnings Beat Just Shift Equinix (EQIX) Investment Narrative?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webull</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "83f300e5438d8e42": {
+    "id": "83f300e5438d8e42",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "KB Securities Says US Power Permitting Reform May Lift AI Memory Demand; Samsung, SK Hynix Top Picks - bloomingbit",
+    "title_norm": "kb securities says us power permitting reform may lift ai memory demand samsung sk hynix top picks bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrYjJJNFJsOGJRaFp4WEU2TmNCWmk1R1hiNWxpbkh5dGJYWGdFa2xZTFdrdDhqRWxUUVF2V1kyc2lwNVJ6LU5nMGt5QmJIX1h6OU94ZQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrYjJJNFJsOGJRaFp4WEU2TmNCWmk1R1hiNWxpbkh5dGJYWGdFa2xZTFdrdDhqRWxUUVF2V1kyc2lwNVJ6LU5nMGt5QmJIX1h6OU94ZQ",
+    "published": "Wed, 02 Dec 2026 22:35:28 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrYjJJNFJsOGJRaFp4WEU2TmNCWmk1R1hiNWxpbkh5dGJYWGdFa2xZTFdrdDhqRWxUUVF2V1kyc2lwNVJ6LU5nMGt5QmJIX1h6OU94ZQ?oc=5\" target=\"_blank\">KB Securities Says US Power Permitting Reform May Lift AI Memory Demand; Samsung, SK Hynix Top Picks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">bloomingbit</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 90,
+      "reason": "Article discusses US power permitting reform potentially increasing AI memory demand (i.e., easing permitting), not reporting or signaling power permit delays. This is tangential and does not indicate a risk of permitting delays, so marked not relevant under conservative criteria.",
+      "signals": []
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:46:18.143823+09:00"
+  },
+  "f0468c8f6937a67a": {
+    "id": "f0468c8f6937a67a",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "AMD: The Sell-Off Is Getting Interesting (NASDAQ:AMD) - Seeking Alpha",
+    "title_norm": "amd the sell off is getting interesting seeking alpha",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2x2emVWVnhaNTJJZkd5SEMtakRlRENHZk43NWp4akNDOXhVdUVhelFhVENCUm1COWc5RDFCa2pHSmJvR0diM0dyaEtiUWxaY3I0TUxSUWVtd1FEa2x3Rkx3SnMxRlpKMnYxMExzSHlkRjIxaUphb1VrS0ZkczJ2Wk45WkVmWlE?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2x2emVWVnhaNTJJZkd5SEMtakRlRENHZk43NWp4akNDOXhVdUVhelFhVENCUm1COWc5RDFCa2pHSmJvR0diM0dyaEtiUWxaY3I0TUxSUWVtd1FEa2x3Rkx3SnMxRlpKMnYxMExzSHlkRjIxaUphb1VrS0ZkczJ2Wk45WkVmWlE",
+    "published": "Wed, 25 Nov 2026 22:03:56 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2x2emVWVnhaNTJJZkd5SEMtakRlRENHZk43NWp4akNDOXhVdUVhelFhVENCUm1COWc5RDFCa2pHSmJvR0diM0dyaEtiUWxaY3I0TUxSUWVtd1FEa2x3Rkx3SnMxRlpKMnYxMExzSHlkRjIxaUphb1VrS0ZkczJ2Wk45WkVmWlE?oc=5\" target=\"_blank\">AMD: The Sell-Off Is Getting Interesting (NASDAQ:AMD)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "b812d73f92a68dab": {
+    "id": "b812d73f92a68dab",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Israel Is Getting 200,000 Nvidia GPUs by 2030 - Gadget Review",
+    "title_norm": "israel is getting 200 000 nvidia gpus by 2030 gadget review",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nQWhKT055X0dlR3Q2MWlJNmxLbHNFQnN0Q0hmMk94dlpQV3UtQnVMdG5ieDYtajBzSGlqUEV1b29peWtwYlRaYzBhbTBUYkNINTRGZFlyYmRoTDJNLUx3WHk4U3VScU1WNHY2dnEyWUdONEl0VXpkU0swdF8zUQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nQWhKT055X0dlR3Q2MWlJNmxLbHNFQnN0Q0hmMk94dlpQV3UtQnVMdG5ieDYtajBzSGlqUEV1b29peWtwYlRaYzBhbTBUYkNINTRGZFlyYmRoTDJNLUx3WHk4U3VScU1WNHY2dnEyWUdONEl0VXpkU0swdF8zUQ",
+    "published": "Wed, 02 Dec 2026 15:13:54 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5nQWhKT055X0dlR3Q2MWlJNmxLbHNFQnN0Q0hmMk94dlpQV3UtQnVMdG5ieDYtajBzSGlqUEV1b29peWtwYlRaYzBhbTBUYkNINTRGZFlyYmRoTDJNLUx3WHk4U3VScU1WNHY2dnEyWUdONEl0VXpkU0swdF8zUQ?oc=5\" target=\"_blank\">Israel Is Getting 200,000 Nvidia GPUs by 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gadget Review</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "4a2de005c074cccb": {
+    "id": "4a2de005c074cccb",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Johnson predicts Democratic support for controversial infrastructure bill - Newsweek",
+    "title_norm": "johnson predicts democratic support for controversial infrastructure bill newsweek",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFVYWkNKSF9JZ0ZRTk8tUXJTaU9BdW9wUTN3LUZ0MUZhM0ptVktMSTR5NU11QW9PajJsSlFwWXBTaFFhMzhnLUMxTnAzdmo3TGZtdDF6enNlMThTQlcwRUlXLTBCa0o3QTBiMjl0S3VYTFBEUjhsLUhOeEJVeGV0TUxsYzhJTlRyNXV3SXJVQVhSNmFwTEFWdWI1ak0zcllGUXhZbnVlMGk?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFVYWkNKSF9JZ0ZRTk8tUXJTaU9BdW9wUTN3LUZ0MUZhM0ptVktMSTR5NU11QW9PajJsSlFwWXBTaFFhMzhnLUMxTnAzdmo3TGZtdDF6enNlMThTQlcwRUlXLTBCa0o3QTBiMjl0S3VYTFBEUjhsLUhOeEJVeGV0TUxsYzhJTlRyNXV3SXJVQVhSNmFwTEFWdWI1ak0zcllGUXhZbnVlMGk",
+    "published": "Tue, 01 Dec 2026 16:48:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFVYWkNKSF9JZ0ZRTk8tUXJTaU9BdW9wUTN3LUZ0MUZhM0ptVktMSTR5NU11QW9PajJsSlFwWXBTaFFhMzhnLUMxTnAzdmo3TGZtdDF6enNlMThTQlcwRUlXLTBCa0o3QTBiMjl0S3VYTFBEUjhsLUhOeEJVeGV0TUxsYzhJTlRyNXV3SXJVQVhSNmFwTEFWdWI1ak0zcllGUXhZbnVlMGk?oc=5\" target=\"_blank\">Johnson predicts Democratic support for controversial infrastructure bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "6df42041de09db06": {
+    "id": "6df42041de09db06",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Bloom Energy’s SpaceX Rally Puts Contract Questions Behind a Surging Stock - finchannel",
+    "title_norm": "bloom energy s spacex rally puts contract questions behind a surging stock finchannel",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUW54YUtvSFZvWUtJUWZZb1dUTHhPdWdseDI3T21nTmdTdUZmVVRTN1BSQ1FHWHVEUHJBQVd1Vlc1T1NQR1NDbHFkT1NNWWlrMlUzeXV4S1RsbW1aazU3bExNSk5FeUhPdHh0OGhpR0dTQjh4Zm5RMG1ZUEJpQzBLazlfSWNOYS15eHBVZmFjNFJXTWVfaWpYUTV1aHk3aURDMjdlR1lUZjlGSXdVRVJ4aWdtbEsySktmS004Y3VpaUdFYlAtdFVadFJGNVhfbloybDVF?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUW54YUtvSFZvWUtJUWZZb1dUTHhPdWdseDI3T21nTmdTdUZmVVRTN1BSQ1FHWHVEUHJBQVd1Vlc1T1NQR1NDbHFkT1NNWWlrMlUzeXV4S1RsbW1aazU3bExNSk5FeUhPdHh0OGhpR0dTQjh4Zm5RMG1ZUEJpQzBLazlfSWNOYS15eHBVZmFjNFJXTWVfaWpYUTV1aHk3aURDMjdlR1lUZjlGSXdVRVJ4aWdtbEsySktmS004Y3VpaUdFYlAtdFVadFJGNVhfbloybDVF",
+    "published": "Tue, 01 Dec 2026 13:41:42 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUW54YUtvSFZvWUtJUWZZb1dUTHhPdWdseDI3T21nTmdTdUZmVVRTN1BSQ1FHWHVEUHJBQVd1Vlc1T1NQR1NDbHFkT1NNWWlrMlUzeXV4S1RsbW1aazU3bExNSk5FeUhPdHh0OGhpR0dTQjh4Zm5RMG1ZUEJpQzBLazlfSWNOYS15eHBVZmFjNFJXTWVfaWpYUTV1aHk3aURDMjdlR1lUZjlGSXdVRVJ4aWdtbEsySktmS004Y3VpaUdFYlAtdFVadFJGNVhfbloybDVF?oc=5\" target=\"_blank\">Bloom Energy’s SpaceX Rally Puts Contract Questions Behind a Surging Stock</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">finchannel</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "c29ddfca8024d721": {
+    "id": "c29ddfca8024d721",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "AI Data Center Supply Lags Token Boom, Opening Door for Korea - Seoul Economic Daily",
+    "title_norm": "ai data center supply lags token boom opening door for korea seoul economic daily",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkhlcktwblFOYTluU21FT3NiSEcwVW53TUoxcnZNNzFuYUJVUXB0d3hiVnA0MWYwRFlPcHBPQ0xPOEFiRF94RWJ0b2x1UzJkN1FXTGhvNjlNYkItOHFLZTdPVElBbzdHQTYyeDlmM3NnaDVZOGpnUTZfc0daY2loV1ViaFJKaWkyN0hUR3RSQkFrNmYtajVLcHpIcWk0ZEhMVzcyY0FB?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkhlcktwblFOYTluU21FT3NiSEcwVW53TUoxcnZNNzFuYUJVUXB0d3hiVnA0MWYwRFlPcHBPQ0xPOEFiRF94RWJ0b2x1UzJkN1FXTGhvNjlNYkItOHFLZTdPVElBbzdHQTYyeDlmM3NnaDVZOGpnUTZfc0daY2loV1ViaFJKaWkyN0hUR3RSQkFrNmYtajVLcHpIcWk0ZEhMVzcyY0FB",
+    "published": "Wed, 25 Nov 2026 23:02:08 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkhlcktwblFOYTluU21FT3NiSEcwVW53TUoxcnZNNzFuYUJVUXB0d3hiVnA0MWYwRFlPcHBPQ0xPOEFiRF94RWJ0b2x1UzJkN1FXTGhvNjlNYkItOHFLZTdPVElBbzdHQTYyeDlmM3NnaDVZOGpnUTZfc0daY2loV1ViaFJKaWkyN0hUR3RSQkFrNmYtajVLcHpIcWk0ZEhMVzcyY0FB?oc=5\" target=\"_blank\">AI Data Center Supply Lags Token Boom, Opening Door for Korea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seoul Economic Daily</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "36ba24d38a7d6573": {
+    "id": "36ba24d38a7d6573",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Most countries set to miss wind targets despite record growth, says GlobalData - Cyprus Shipping News",
+    "title_norm": "most countries set to miss wind targets despite record growth says globaldata cyprus shipping news",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTUtR0kwa1dTOGVmUi1YaHBTNkNjNnJRWG91MFJmY0JfSXFuZ2hKbGZpNHp3bi0zdDlXWVZjSnlpN0dnMUUwVmluVFh1QzMwNm5IV3pmNkdrUm5MejlqSmxWNl9IOVU2LVY5WWVyekhYZDZPc0RnVFFWa0paT1JiMDlWX2poSUVHa2ZwQnVQRXF5SDY4dVlyWUZhdWVvRDE4d1RPNE45Z3V6aVNQU2Z2QlFrMWJrYV9jNW9sMw?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTUtR0kwa1dTOGVmUi1YaHBTNkNjNnJRWG91MFJmY0JfSXFuZ2hKbGZpNHp3bi0zdDlXWVZjSnlpN0dnMUUwVmluVFh1QzMwNm5IV3pmNkdrUm5MejlqSmxWNl9IOVU2LVY5WWVyekhYZDZPc0RnVFFWa0paT1JiMDlWX2poSUVHa2ZwQnVQRXF5SDY4dVlyWUZhdWVvRDE4d1RPNE45Z3V6aVNQU2Z2QlFrMWJrYV9jNW9sMw",
+    "published": "Thu, 03 Dec 2026 03:49:11 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTUtR0kwa1dTOGVmUi1YaHBTNkNjNnJRWG91MFJmY0JfSXFuZ2hKbGZpNHp3bi0zdDlXWVZjSnlpN0dnMUUwVmluVFh1QzMwNm5IV3pmNkdrUm5MejlqSmxWNl9IOVU2LVY5WWVyekhYZDZPc0RnVFFWa0paT1JiMDlWX2poSUVHa2ZwQnVQRXF5SDY4dVlyWUZhdWVvRDE4d1RPNE45Z3V6aVNQU2Z2QlFrMWJrYV9jNW9sMw?oc=5\" target=\"_blank\">Most countries set to miss wind targets despite record growth, says GlobalData</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cyprus Shipping News</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "778328e060bc9afa": {
+    "id": "778328e060bc9afa",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Bloom Energy Surges 18% to Retake $190 on Heavy Volume as SpaceX Plans 4.3GW Fuel Cell Deployment - TradingKey",
+    "title_norm": "bloom energy surges 18 to retake 190 on heavy volume as spacex plans 4 3gw fuel cell deployment tradingkey",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUVNdUx3bkZfVk5WLTQyUng4RnF1LUhiWGlQU3Z1OGhvR1BGaUlFeVJIMzU4eFlySTE0WXZGazd5WGxwWUhhTVM2c1oyQ2YzX1d4cGgwQWFoNTU0Skd3Ulg4TlYzdlVkMVRLdTBSUy1DY2VhY05EOVotY3R1VDZ3ZFVsNm9Cb1phQUVCSWxyc1RncGl6TnAyeHZmVUtoM2NxTUJ1ZGZaNjhOREhGZWcwS1prMEQtaFI0QWFoWi0xa2F5azcyTWMwRXRDbGFxRWRxUWFDblZB?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUVNdUx3bkZfVk5WLTQyUng4RnF1LUhiWGlQU3Z1OGhvR1BGaUlFeVJIMzU4eFlySTE0WXZGazd5WGxwWUhhTVM2c1oyQ2YzX1d4cGgwQWFoNTU0Skd3Ulg4TlYzdlVkMVRLdTBSUy1DY2VhY05EOVotY3R1VDZ3ZFVsNm9Cb1phQUVCSWxyc1RncGl6TnAyeHZmVUtoM2NxTUJ1ZGZaNjhOREhGZWcwS1prMEQtaFI0QWFoWi0xa2F5azcyTWMwRXRDbGFxRWRxUWFDblZB",
+    "published": "Tue, 01 Dec 2026 06:26:29 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUVNdUx3bkZfVk5WLTQyUng4RnF1LUhiWGlQU3Z1OGhvR1BGaUlFeVJIMzU4eFlySTE0WXZGazd5WGxwWUhhTVM2c1oyQ2YzX1d4cGgwQWFoNTU0Skd3Ulg4TlYzdlVkMVRLdTBSUy1DY2VhY05EOVotY3R1VDZ3ZFVsNm9Cb1phQUVCSWxyc1RncGl6TnAyeHZmVUtoM2NxTUJ1ZGZaNjhOREhGZWcwS1prMEQtaFI0QWFoWi0xa2F5azcyTWMwRXRDbGFxRWRxUWFDblZB?oc=5\" target=\"_blank\">Bloom Energy Surges 18% to Retake $190 on Heavy Volume as SpaceX Plans 4.3GW Fuel Cell Deployment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingKey</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "ba0d12d456c0949e": {
+    "id": "ba0d12d456c0949e",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Bloom Energy (NYSE:BE) Stock Forecast & Analyst Predictions - Simply Wall St",
+    "title_norm": "bloom energy stock forecast analyst predictions simply wall st",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tajJ3ZTRlSGpTS0dleG5CR2ZyS2tDeWticDhOSVd3alExdmh3MUlCNm8tV09fOE9HemdHeVU3eUF6aDRuS2xiVkcybUxOVUJvekwtRWlvQ0ZCLTdfdS1hSkFnMllYVTd1SzlJVGFhVmNWa2U3bWtUSzRnMWhmUQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tajJ3ZTRlSGpTS0dleG5CR2ZyS2tDeWticDhOSVd3alExdmh3MUlCNm8tV09fOE9HemdHeVU3eUF6aDRuS2xiVkcybUxOVUJvekwtRWlvQ0ZCLTdfdS1hSkFnMllYVTd1SzlJVGFhVmNWa2U3bWtUSzRnMWhmUQ",
+    "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1tajJ3ZTRlSGpTS0dleG5CR2ZyS2tDeWticDhOSVd3alExdmh3MUlCNm8tV09fOE9HemdHeVU3eUF6aDRuS2xiVkcybUxOVUJvekwtRWlvQ0ZCLTdfdS1hSkFnMllYVTd1SzlJVGFhVmNWa2U3bWtUSzRnMWhmUQ?oc=5\" target=\"_blank\">Bloom Energy (NYSE:BE) Stock Forecast & Analyst Predictions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Simply Wall St</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "3d736e89b0943106": {
+    "id": "3d736e89b0943106",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "AI Infrastructure Demand Holds Strong Into 2027 as Bottlenecks Persist - www.tokenpost.com",
+    "title_norm": "ai infrastructure demand holds strong into 2027 as bottlenecks persist www tokenpost com",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYdTRIemJ3QlVEOG15V3pXMm5YVGptMzdyQi1LTV9QYm42RVZ3MnFIWXVEZU9mUFVLMGVVd0xnTEFkMkNiQTZhVk0zWExnQjBXUTZtcFBTcFNlOTQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYdTRIemJ3QlVEOG15V3pXMm5YVGptMzdyQi1LTV9QYm42RVZ3MnFIWXVEZU9mUFVLMGVVd0xnTEFkMkNiQTZhVk0zWExnQjBXUTZtcFBTcFNlOTQ",
+    "published": "Mon, 30 Nov 2026 23:58:08 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYdTRIemJ3QlVEOG15V3pXMm5YVGptMzdyQi1LTV9QYm42RVZ3MnFIWXVEZU9mUFVLMGVVd0xnTEFkMkNiQTZhVk0zWExnQjBXUTZtcFBTcFNlOTQ?oc=5\" target=\"_blank\">AI Infrastructure Demand Holds Strong Into 2027 as Bottlenecks Persist</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.tokenpost.com</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "28e1926e829be16f": {
+    "id": "28e1926e829be16f",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "These AI tools could help get clean power onto the grid faster - Canary Media",
+    "title_norm": "these ai tools could help get clean power onto the grid faster canary media",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUtSSHZvZmxObkpNRkFDdlUxbUZtTWstQXUzYUxTMXNhQ1dfLXJwck9LWXlIWnd0LXlqV3UzSGtwMkV3eVVLeUk4SXdGelo2ZnI3T2t3bURuWHB3b3BUR3VrWnFGZTlrSklOZGlhMlEta3hZVjlJYnFfVFh0RFktQw?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUtSSHZvZmxObkpNRkFDdlUxbUZtTWstQXUzYUxTMXNhQ1dfLXJwck9LWXlIWnd0LXlqV3UzSGtwMkV3eVVLeUk4SXdGelo2ZnI3T2t3bURuWHB3b3BUR3VrWnFGZTlrSklOZGlhMlEta3hZVjlJYnFfVFh0RFktQw",
+    "published": "Wed, 02 Dec 2026 08:30:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUtSSHZvZmxObkpNRkFDdlUxbUZtTWstQXUzYUxTMXNhQ1dfLXJwck9LWXlIWnd0LXlqV3UzSGtwMkV3eVVLeUk4SXdGelo2ZnI3T2t3bURuWHB3b3BUR3VrWnFGZTlrSklOZGlhMlEta3hZVjlJYnFfVFh0RFktQw?oc=5\" target=\"_blank\">These AI tools could help get clean power onto the grid faster</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Canary Media</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 85,
+      "reason": "Headline states AI tools could accelerate getting clean power onto the grid (a potential solution), not a clear signal of risk to AI infrastructure or hyperscalers. No explicit mention of permit delays causing supply risk to AI ops; information is tangential and does not establish a risk.",
+      "signals": []
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:46:28.914502+09:00"
+  },
+  "0f6b970f6073b55b": {
+    "id": "0f6b970f6073b55b",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Do data centers drive up energy prices? Well, it depends - Factor This",
+    "title_norm": "do data centers drive up energy prices well it depends factor this",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw",
+    "published": "Wed, 02 Dec 2026 19:54:30 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw?oc=5\" target=\"_blank\">Do data centers drive up energy prices? Well, it depends</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Factor This</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "0e1b1db44dd9878e": {
+    "id": "0e1b1db44dd9878e",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Data Centers Building Their Own Gas Plants All Chose to Limit Their Grid Draw, ERCOT Board Data Show - The Texas Dispatch",
+    "title_norm": "data centers building their own gas plants all chose to limit their grid draw ercot board data show the texas dispatch",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRkdBWktRWnlMQmpNeU82Tkhod2xMQml5TVFRdUo2aE1XUUIwR1VzX3c5bzU2b1poR3R5VHktTk94eGdDaXZTbU1CeE1ndVZ0eXhUUkFyUlBlek41QXZmSVNXb1dZU2VINFBQUkdoM1pBYzZUc1dWZGZIVWRsMERVSUpRUjkyX0tvZkVoRWdfd3RaNXpC?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRkdBWktRWnlMQmpNeU82Tkhod2xMQml5TVFRdUo2aE1XUUIwR1VzX3c5bzU2b1poR3R5VHktTk94eGdDaXZTbU1CeE1ndVZ0eXhUUkFyUlBlek41QXZmSVNXb1dZU2VINFBQUkdoM1pBYzZUc1dWZGZIVWRsMERVSUpRUjkyX0tvZkVoRWdfd3RaNXpC",
+    "published": "Wed, 02 Dec 2026 13:17:12 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNRkdBWktRWnlMQmpNeU82Tkhod2xMQml5TVFRdUo2aE1XUUIwR1VzX3c5bzU2b1poR3R5VHktTk94eGdDaXZTbU1CeE1ndVZ0eXhUUkFyUlBlek41QXZmSVNXb1dZU2VINFBQUkdoM1pBYzZUc1dWZGZIVWRsMERVSUpRUjkyX0tvZkVoRWdfd3RaNXpC?oc=5\" target=\"_blank\">Data Centers Building Their Own Gas Plants All Chose to Limit Their Grid Draw, ERCOT Board Data Show</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Texas Dispatch</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 90,
+      "reason": "Headline indicates data centers are building on-site gas plants and electing to limit their grid draw per ERCOT board data, but contains no information about permitting processes, permit applications, delays, denials, or regulatory backlogs. The item is tangential to 'power_permit_delays' and does not constitute a signal of permit delays.",
+      "signals": [
+        "data centers building on-site gas plants",
+        "those plants chose to limit grid draw",
+        "source: ERCOT board data",
+        "no explicit mention of permitting or permit delays"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:47:03.038241+09:00"
+  },
+  "2f2ccda02b22b96e": {
+    "id": "2f2ccda02b22b96e",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "BAAJA Passes Congress: Hyperscalers Face Billions in New Grid Costs, Power Hurdles - EnergyTech",
+    "title_norm": "baaja passes congress hyperscalers face billions in new grid costs power hurdles energytech",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON3pmVV9BaVQteXpqM2xtWndPRmxXSkc5OXVoS0ZSczJ4RlVDN3pGOS1EbHRMSzdFdDE4OHFuS0M4X0xtel9YNFR0aDJnNzgwamZMVDdqaXl6a0ctRUZZVVltLTZ3VkI3MlVTUzBQN19fX2t2QTJEb2ZhRms1dVBtTWdsOFBWdU42X1JOWDdVdXNsTVBEWVAxSzZtT3IxOGNXcGUyT1owTDhJZDI2Y1VXUC1oRGI3VnBsQjBSTnN5RzJmVm16ckpTY192U2lNX2p3SHE5UFZn?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON3pmVV9BaVQteXpqM2xtWndPRmxXSkc5OXVoS0ZSczJ4RlVDN3pGOS1EbHRMSzdFdDE4OHFuS0M4X0xtel9YNFR0aDJnNzgwamZMVDdqaXl6a0ctRUZZVVltLTZ3VkI3MlVTUzBQN19fX2t2QTJEb2ZhRms1dVBtTWdsOFBWdU42X1JOWDdVdXNsTVBEWVAxSzZtT3IxOGNXcGUyT1owTDhJZDI2Y1VXUC1oRGI3VnBsQjBSTnN5RzJmVm16ckpTY192U2lNX2p3SHE5UFZn",
+    "published": "Wed, 02 Dec 2026 21:19:16 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxON3pmVV9BaVQteXpqM2xtWndPRmxXSkc5OXVoS0ZSczJ4RlVDN3pGOS1EbHRMSzdFdDE4OHFuS0M4X0xtel9YNFR0aDJnNzgwamZMVDdqaXl6a0ctRUZZVVltLTZ3VkI3MlVTUzBQN19fX2t2QTJEb2ZhRms1dVBtTWdsOFBWdU42X1JOWDdVdXNsTVBEWVAxSzZtT3IxOGNXcGUyT1owTDhJZDI2Y1VXUC1oRGI3VnBsQjBSTnN5RzJmVm16ckpTY192U2lNX2p3SHE5UFZn?oc=5\" target=\"_blank\">BAAJA Passes Congress: Hyperscalers Face Billions in New Grid Costs, Power Hurdles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EnergyTech</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": true,
+      "strength": 4,
+      "confidence": 90,
+      "reason": "The headline explicitly states BAAJA passed Congress and that hyperscalers face \"billions in new grid costs\" and \"power hurdles,\" which directly signals increased costs and constraints affecting hyperscaler power procurement and grid connections.",
+      "signals": [
+        "BAAJA legislation passed by Congress",
+        "Hyperscalers face billions in new grid costs",
+        "Power hurdles for hyperscalers",
+        "Increased costs/constraints for grid connections to hyperscaler data centers"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:47:12.936374+09:00"
+  },
+  "c4ce3d71b1511eb4": {
+    "id": "c4ce3d71b1511eb4",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos. - Utility Dive",
+    "title_norm": "the mid atlantic region needs energy solutions pjm s proposed mega queue would inject chaos utility dive",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3VkNG9ESXpia0JjbWItaC10SU9GTUNoRTZsSzFGYm9od2tzM3Zuck5LNGdfZWRsMnV0UWlUQXJXRDB2ZzVkd0F5WE1vNUdyaXhlQnNXSlJyZUZBNllmR3JHUDBoU2M5eVlXSmZVdGV3dHhMLU1ueEFnTWdpSUtwYm9nS2x1OS11dTRvOEl1RDVqWXJ2MXRwbVpCLUlnQnBNbjUycjA5RWZfS3lRbUVyMjNlcXE?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3VkNG9ESXpia0JjbWItaC10SU9GTUNoRTZsSzFGYm9od2tzM3Zuck5LNGdfZWRsMnV0UWlUQXJXRDB2ZzVkd0F5WE1vNUdyaXhlQnNXSlJyZUZBNllmR3JHUDBoU2M5eVlXSmZVdGV3dHhMLU1ueEFnTWdpSUtwYm9nS2x1OS11dTRvOEl1RDVqWXJ2MXRwbVpCLUlnQnBNbjUycjA5RWZfS3lRbUVyMjNlcXE",
+    "published": "Tue, 01 Dec 2026 18:10:17 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3VkNG9ESXpia0JjbWItaC10SU9GTUNoRTZsSzFGYm9od2tzM3Zuck5LNGdfZWRsMnV0UWlUQXJXRDB2ZzVkd0F5WE1vNUdyaXhlQnNXSlJyZUZBNllmR3JHUDBoU2M5eVlXSmZVdGV3dHhMLU1ueEFnTWdpSUtwYm9nS2x1OS11dTRvOEl1RDVqWXJ2MXRwbVpCLUlnQnBNbjUycjA5RWZfS3lRbUVyMjNlcXE?oc=5\" target=\"_blank\">The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utility Dive</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 90,
+      "reason": "The headline/summary references PJM’s proposed 'mega queue' causing 'chaos' in energy planning, but it does not explicitly mention permitting, regulatory approvals, or permit delays. There is no clear text indicating power permit delays, so this is tangential and not a direct signal for that risk.",
+      "signals": []
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:47:20.038799+09:00"
+  },
+  "10edd66444de2138": {
+    "id": "10edd66444de2138",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Sky Data Centers moots 80 MW off-grid AI campus in Honduras - BNamericas",
+    "title_norm": "sky data centers moots 80 mw off grid ai campus in honduras bnamericas",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS25YMnMzc2N6T0E4UlllNWhoZmVTdkp6UF81S29CbjRLX3NsQUR6WWg1ajhCblVzb0xCbWlaQ1dmb21zanlweTR2emk2bGRaY1BSYWNHa25JQUNWZW9YM2lBQXhkNENHMVlrMVVSaThuaWNuZ2lRbUxqN3h5QjZNTHZzczNmb056d0ktUTcxUkhIdFJ0NkprV2RCaWJuVFE?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS25YMnMzc2N6T0E4UlllNWhoZmVTdkp6UF81S29CbjRLX3NsQUR6WWg1ajhCblVzb0xCbWlaQ1dmb21zanlweTR2emk2bGRaY1BSYWNHa25JQUNWZW9YM2lBQXhkNENHMVlrMVVSaThuaWNuZ2lRbUxqN3h5QjZNTHZzczNmb056d0ktUTcxUkhIdFJ0NkprV2RCaWJuVFE",
+    "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPS25YMnMzc2N6T0E4UlllNWhoZmVTdkp6UF81S29CbjRLX3NsQUR6WWg1ajhCblVzb0xCbWlaQ1dmb21zanlweTR2emk2bGRaY1BSYWNHa25JQUNWZW9YM2lBQXhkNENHMVlrMVVSaThuaWNuZ2lRbUxqN3h5QjZNTHZzczNmb056d0ktUTcxUkhIdFJ0NkprV2RCaWJuVFE?oc=5\" target=\"_blank\">Sky Data Centers moots 80 MW off-grid AI campus in Honduras</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BNamericas</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": false,
+      "strength": 0,
+      "confidence": 90,
+      "reason": "Title only indicates Sky Data Centers is proposing an 80 MW off-grid AI campus in Honduras. There is no mention of power permitting, permit delays, or related regulatory issues; cannot infer permit delays from an off-grid proposal.",
+      "signals": []
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:47:24.874281+09:00"
+  },
+  "cc06de873ed8dee6": {
+    "id": "cc06de873ed8dee6",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Texas AI Data Center Plan: 486 MW Gas Plant Skips Grid Queue; 800 MW Link Faces Collateral Rule - Tech Times",
+    "title_norm": "texas ai data center plan 486 mw gas plant skips grid queue 800 mw link faces collateral rule tech times",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPalo2cU03LUg0X0ZNYjBCSDVIdGVRNnJzN1ZpNTZsM1BtTVNTVnhOUm1oSFhvNUtJQ0JqeS1HYTRBdXNTODhJbHA2NXRURFQ2MEV6R054V1BKbEJsUER5T2pPTlFWamxES3lzQWIzeTU0YkQ3YVoyQVhzeklIUVFBMjRoSnVXaUhBNkxNdGFZRG5MUXBJc1Q5b3dJb2F0M3NPcXpLSzBBQUFyVDYzNUhNWFg4Ym5CNTFXUTcwZ3l3dkZYRm1qU0xnZ0FEcTZ2RGxtUXpLcEhKaVctTFlKTjByLWVB?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPalo2cU03LUg0X0ZNYjBCSDVIdGVRNnJzN1ZpNTZsM1BtTVNTVnhOUm1oSFhvNUtJQ0JqeS1HYTRBdXNTODhJbHA2NXRURFQ2MEV6R054V1BKbEJsUER5T2pPTlFWamxES3lzQWIzeTU0YkQ3YVoyQVhzeklIUVFBMjRoSnVXaUhBNkxNdGFZRG5MUXBJc1Q5b3dJb2F0M3NPcXpLSzBBQUFyVDYzNUhNWFg4Ym5CNTFXUTcwZ3l3dkZYRm1qU0xnZ0FEcTZ2RGxtUXpLcEhKaVctTFlKTjByLWVB",
+    "published": "Thu, 03 Dec 2026 09:30:08 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPalo2cU03LUg0X0ZNYjBCSDVIdGVRNnJzN1ZpNTZsM1BtTVNTVnhOUm1oSFhvNUtJQ0JqeS1HYTRBdXNTODhJbHA2NXRURFQ2MEV6R054V1BKbEJsUER5T2pPTlFWamxES3lzQWIzeTU0YkQ3YVoyQVhzeklIUVFBMjRoSnVXaUhBNkxNdGFZRG5MUXBJc1Q5b3dJb2F0M3NPcXpLSzBBQUFyVDYzNUhNWFg4Ym5CNTFXUTcwZ3l3dkZYRm1qU0xnZ0FEcTZ2RGxtUXpLcEhKaVctTFlKTjByLWVB?oc=5\" target=\"_blank\">Texas AI Data Center Plan: 486 MW Gas Plant Skips Grid Queue; 800 MW Link Faces Collateral Rule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech Times</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm": {
+      "relevant": true,
+      "strength": 3,
+      "confidence": 85,
+      "reason": "The article title explicitly links a Texas AI data center plan to power/infrastructure actions: a 486 MW gas plant skipping the grid queue and an 800 MW transmission link facing collateral rules. These are direct indicators of interconnection/permit and collateral-related risks to AI data center deployments in the region.",
+      "signals": [
+        "486 MW gas plant reportedly skipping the grid interconnection queue",
+        "800 MW transmission link subject to collateral rule",
+        "Direct mention of Texas AI data center plan tied to these power/interconnection issues",
+        "Indicates potential permitting/interconnection and collateral-related risks to hyperscaler/data center buildouts"
+      ]
+    },
+    "llm_model": "gpt-5-mini",
+    "llm_classified_at": "2026-12-03T18:47:32.114150+09:00"
+  },
+  "978267041d67f788": {
+    "id": "978267041d67f788",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Data centres: planning policy, sustainability, and resilience - The House of Commons Library",
+    "title_norm": "data centres planning policy sustainability and resilience the house of commons library",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oSklYeG1aT25EN1VyaWhISlNDbmdRSzRxLVJSZkdPNl9USnFqaHh1Z21YNC11eEM3ZTJvaG5GSjFpN1ZmbzVXYTNsaU9QX1ZUVVJVanh2alpEczV6UnkwRC1JR2V3UFh1NTdEV3B5TTlCTTlO?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oSklYeG1aT25EN1VyaWhISlNDbmdRSzRxLVJSZkdPNl9USnFqaHh1Z21YNC11eEM3ZTJvaG5GSjFpN1ZmbzVXYTNsaU9QX1ZUVVJVanh2alpEczV6UnkwRC1JR2V3UFh1NTdEV3B5TTlCTTlO",
+    "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5oSklYeG1aT25EN1VyaWhISlNDbmdRSzRxLVJSZkdPNl9USnFqaHh1Z21YNC11eEM3ZTJvaG5GSjFpN1ZmbzVXYTNsaU9QX1ZUVVJVanh2alpEczV6UnkwRC1JR2V3UFh1NTdEV3B5TTlCTTlO?oc=5\" target=\"_blank\">Data centres: planning policy, sustainability, and resilience</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The House of Commons Library</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "9f05e430ac50f2ce": {
+    "id": "9f05e430ac50f2ce",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "How to Size AI Data Center Power: IT Load, PUE, Load Factor - MLQ.ai",
+    "title_norm": "how to size ai data center power it load pue load factor mlq ai",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0h0bzRxNTRVblpkaUltMUdLX2VBYlJwZnJtUDZtZDIzc19vZzVDNmQ3c2VuXzMxa3B4ZTVnVHB3WThwbmhCSUdpSkxBaVhjWEV2RmxDaXpiVzJTblF1TnNJR0d1My1Ha3dIVTdCVWgwS1laT0tsSGxnMjhKcG5UeQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0h0bzRxNTRVblpkaUltMUdLX2VBYlJwZnJtUDZtZDIzc19vZzVDNmQ3c2VuXzMxa3B4ZTVnVHB3WThwbmhCSUdpSkxBaVhjWEV2RmxDaXpiVzJTblF1TnNJR0d1My1Ha3dIVTdCVWgwS1laT0tsSGxnMjhKcG5UeQ",
+    "published": "Sun, 29 Nov 2026 15:40:51 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0h0bzRxNTRVblpkaUltMUdLX2VBYlJwZnJtUDZtZDIzc19vZzVDNmQ3c2VuXzMxa3B4ZTVnVHB3WThwbmhCSUdpSkxBaVhjWEV2RmxDaXpiVzJTblF1TnNJR0d1My1Ha3dIVTdCVWgwS1laT0tsSGxnMjhKcG5UeQ?oc=5\" target=\"_blank\">How to Size AI Data Center Power: IT Load, PUE, Load Factor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MLQ.ai</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "733b0597423c4381": {
+    "id": "733b0597423c4381",
+    "group": "OVERALL",
+    "item": "power_permit_delays",
+    "title": "Cerebras at UBS tech conference: speed, demand and data center delays - Investing.com UK",
+    "title_norm": "cerebras at ubs tech conference speed demand and data center delays investing com uk",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHUtZ3FCMll2RGEzZ2dvMEZLMkxFQURKX0hlYk45d1Y5bk5ERFpYQTN0NERTbHpKVmt3SHhJQXJLSGVGajFiN2k5M1pwOUVSdk5ObWpWdlV3UDZKS3dCSlNKUzl4RmpuMVlYZnhlXzR6X2x4VmF4Y1dWTGtrUjJqcTl4WHhWU1ptcUpyaU9TZkUtOEVXWjZpWkpXS3ByQlVpeFNsam1PbENlSFNLaGpJLWFyNUlKS29HSkV5aWpjdjFlUTdFRUJN?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHUtZ3FCMll2RGEzZ2dvMEZLMkxFQURKX0hlYk45d1Y5bk5ERFpYQTN0NERTbHpKVmt3SHhJQXJLSGVGajFiN2k5M1pwOUVSdk5ObWpWdlV3UDZKS3dCSlNKUzl4RmpuMVlYZnhlXzR6X2x4VmF4Y1dWTGtrUjJqcTl4WHhWU1ptcUpyaU9TZkUtOEVXWjZpWkpXS3ByQlVpeFNsam1PbENlSFNLaGpJLWFyNUlKS29HSkV5aWpjdjFlUTdFRUJN",
+    "published": "Wed, 02 Dec 2026 21:12:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHUtZ3FCMll2RGEzZ2dvMEZLMkxFQURKX0hlYk45d1Y5bk5ERFpYQTN0NERTbHpKVmt3SHhJQXJLSGVGajFiN2k5M1pwOUVSdk5ObWpWdlV3UDZKS3dCSlNKUzl4RmpuMVlYZnhlXzR6X2x4VmF4Y1dWTGtrUjJqcTl4WHhWU1ptcUpyaU9TZkUtOEVXWjZpWkpXS3ByQlVpeFNsam1PbENlSFNLaGpJLWFyNUlKS29HSkV5aWpjdjFlUTdFRUJN?oc=5\" target=\"_blank\">Cerebras at UBS tech conference: speed, demand and data center delays</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com UK</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "e36f315081669fcf": {
+    "id": "e36f315081669fcf",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "IREN (NasdaqGS:IREN) Stock Sees Modest Fair Value Cut After AI Cloud Sentiment Swings - Yahoo Finance",
+    "title_norm": "iren stock sees modest fair value cut after ai cloud sentiment swings yahoo finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWEzSUJsZmp5SS1lN3R2TDBfMXRfMU9oTGZvNUNQLWtMQkJCT3dMenF6cWJobzJmMGExT2pIbDhUVUllUmhsdHBIUHhxUE51VVpHWEhaRG1UNmJLN3g3bzgtMTBNSkhjRmhOMWNDblRybTVNQmtsMGpmZnZ1bmk5Tl81U1NMS2RKRkhCRUdFVF9zejJZa19oa0hB?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWEzSUJsZmp5SS1lN3R2TDBfMXRfMU9oTGZvNUNQLWtMQkJCT3dMenF6cWJobzJmMGExT2pIbDhUVUllUmhsdHBIUHhxUE51VVpHWEhaRG1UNmJLN3g3bzgtMTBNSkhjRmhOMWNDblRybTVNQmtsMGpmZnZ1bmk5Tl81U1NMS2RKRkhCRUdFVF9zejJZa19oa0hB",
+    "published": "Fri, 27 Nov 2026 19:09:22 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWEzSUJsZmp5SS1lN3R2TDBfMXRfMU9oTGZvNUNQLWtMQkJCT3dMenF6cWJobzJmMGExT2pIbDhUVUllUmhsdHBIUHhxUE51VVpHWEhaRG1UNmJLN3g3bzgtMTBNSkhjRmhOMWNDblRybTVNQmtsMGpmZnZ1bmk5Tl81U1NMS2RKRkhCRUdFVF9zejJZa19oa0hB?oc=5\" target=\"_blank\">IREN (NasdaqGS:IREN) Stock Sees Modest Fair Value Cut After AI Cloud Sentiment Swings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "1150f016b32c5352": {
+    "id": "1150f016b32c5352",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "The nearly daylong outage in November that took down Microsoft’s Outlook and other services could cost ne - The Times of India",
+    "title_norm": "the nearly daylong outage in november that took down microsoft s outlook and other services could cost ne the times of india",
+    "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNcl9rSlVOZngxR2hsQnd6YUhfV1hESkxNNXpWbnktYURfOGdzWjYwMDFrTjc0OFgzRUVhQnJKU2lTOTZsc1IzRkNtekJkQWZUZjZ2V3ZOLXNPYTJIdkxPaTZuaG1aWHQ5YzJobUhUM3gyODE1TEJ5UWl1UHhBYmpEY3Y2c1ZXNE93c1pqdGpfQXRRR2J2NFhTbUs1OTNmQlhSRDZ2OFVmcktTUmdaWnVvM3lvNkl6V0NmYkthNjFSYmhqaVFpSWJWSG1uUjJJWFB1OHRwYzVadXQteU96YzhGSWxPZFp4d1JJMURPSUdpeXNKSzRXTHFOd1paR3pIdmVYTEJDTWFFTUNtS0lvaGpUT09lckFmUTdLdmdaZWMyT1oxZ21namx5OUZxcVBmYXlPVVBfM01lajZHYS0yQ3lVNlp2TnB5RF9tbTBXdzBKRkVCZmctb08tZndGV2lCb25zWHFKd21yTVc0d2ZuMGsxQVFydDB2UWlsbkNGaUtzNjJJTU3SAYgDQVVfeXFMUDRKQnk5WlpnTzd6cklzYTVZOG5XaGdkbmg3QjIyUUJ2MVVfMjBsZ0hRbWtOLVBkSG5wSUszTHdoX1IxSk1qTWJZUElwQUp6U1RTV3dCZGlMNmtJZjl4MzlaWGNQSlIzbExjeFprRUlweHNaeGx1a2JLOVBiN0FnNTFfOC1pVnNIRmQwR3Z6ZlZub0ViZEtCR2ZLeDdkczhoOE1na0dvRFNWZmpiRF9CdHpsRjVuU2JLSlo0UUlDSVJQWnRON2JjUjZueExqTXdKRHh6LWNVSE94dnEzcnVOZk5UdUtWUXRtZi1wWTRPQ2tiRFJJNW9UaGQwZDRBTGdJSTRhcjJ2UGh2VGNwMjN5LWtHRF9OZlBST29SM1M3VTlfeTNyUWpXTW5lMWp0a1BMSVg2SWVVZnpBcnpVTU8yRmpmSk9rejkyZkxsNGJNU0lIdWluazlNcmtkREtqeFdGVWgxdXZldWo5NFNHSkNDZldHZzREX0IyVkxoQXVpbkNBdnA3RGdiZW0?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNcl9rSlVOZngxR2hsQnd6YUhfV1hESkxNNXpWbnktYURfOGdzWjYwMDFrTjc0OFgzRUVhQnJKU2lTOTZsc1IzRkNtekJkQWZUZjZ2V3ZOLXNPYTJIdkxPaTZuaG1aWHQ5YzJobUhUM3gyODE1TEJ5UWl1UHhBYmpEY3Y2c1ZXNE93c1pqdGpfQXRRR2J2NFhTbUs1OTNmQlhSRDZ2OFVmcktTUmdaWnVvM3lvNkl6V0NmYkthNjFSYmhqaVFpSWJWSG1uUjJJWFB1OHRwYzVadXQteU96YzhGSWxPZFp4d1JJMURPSUdpeXNKSzRXTHFOd1paR3pIdmVYTEJDTWFFTUNtS0lvaGpUT09lckFmUTdLdmdaZWMyT1oxZ21namx5OUZxcVBmYXlPVVBfM01lajZHYS0yQ3lVNlp2TnB5RF9tbTBXdzBKRkVCZmctb08tZndGV2lCb25zWHFKd21yTVc0d2ZuMGsxQVFydDB2UWlsbkNGaUtzNjJJTU3SAYgDQVVfeXFMUDRKQnk5WlpnTzd6cklzYTVZOG5XaGdkbmg3QjIyUUJ2MVVfMjBsZ0hRbWtOLVBkSG5wSUszTHdoX1IxSk1qTWJZUElwQUp6U1RTV3dCZGlMNmtJZjl4MzlaWGNQSlIzbExjeFprRUlweHNaeGx1a2JLOVBiN0FnNTFfOC1pVnNIRmQwR3Z6ZlZub0ViZEtCR2ZLeDdkczhoOE1na0dvRFNWZmpiRF9CdHpsRjVuU2JLSlo0UUlDSVJQWnRON2JjUjZueExqTXdKRHh6LWNVSE94dnEzcnVOZk5UdUtWUXRtZi1wWTRPQ2tiRFJJNW9UaGQwZDRBTGdJSTRhcjJ2UGh2VGNwMjN5LWtHRF9OZlBST29SM1M3VTlfeTNyUWpXTW5lMWp0a1BMSVg2SWVVZnpBcnpVTU8yRmpmSk9rejkyZkxsNGJNU0lIdWluazlNcmtkREtqeFdGVWgxdXZldWo5NFNHSkNDZldHZzREX0IyVkxoQXVpbkNBdnA3RGdiZW0",
+    "published": "Wed, 02 Dec 2026 09:41:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwNBVV95cUxNcl9rSlVOZngxR2hsQnd6YUhfV1hESkxNNXpWbnktYURfOGdzWjYwMDFrTjc0OFgzRUVhQnJKU2lTOTZsc1IzRkNtekJkQWZUZjZ2V3ZOLXNPYTJIdkxPaTZuaG1aWHQ5YzJobUhUM3gyODE1TEJ5UWl1UHhBYmpEY3Y2c1ZXNE93c1pqdGpfQXRRR2J2NFhTbUs1OTNmQlhSRDZ2OFVmcktTUmdaWnVvM3lvNkl6V0NmYkthNjFSYmhqaVFpSWJWSG1uUjJJWFB1OHRwYzVadXQteU96YzhGSWxPZFp4d1JJMURPSUdpeXNKSzRXTHFOd1paR3pIdmVYTEJDTWFFTUNtS0lvaGpUT09lckFmUTdLdmdaZWMyT1oxZ21namx5OUZxcVBmYXlPVVBfM01lajZHYS0yQ3lVNlp2TnB5RF9tbTBXdzBKRkVCZmctb08tZndGV2lCb25zWHFKd21yTVc0d2ZuMGsxQVFydDB2UWlsbkNGaUtzNjJJTU3SAYgDQVVfeXFMUDRKQnk5WlpnTzd6cklzYTVZOG5XaGdkbmg3QjIyUUJ2MVVfMjBsZ0hRbWtOLVBkSG5wSUszTHdoX1IxSk1qTWJZUElwQUp6U1RTV3dCZGlMNmtJZjl4MzlaWGNQSlIzbExjeFprRUlweHNaeGx1a2JLOVBiN0FnNTFfOC1pVnNIRmQwR3Z6ZlZub0ViZEtCR2ZLeDdkczhoOE1na0dvRFNWZmpiRF9CdHpsRjVuU2JLSlo0UUlDSVJQWnRON2JjUjZueExqTXdKRHh6LWNVSE94dnEzcnVOZk5UdUtWUXRtZi1wWTRPQ2tiRFJJNW9UaGQwZDRBTGdJSTRhcjJ2UGh2VGNwMjN5LWtHRF9OZlBST29SM1M3VTlfeTNyUWpXTW5lMWp0a1BMSVg2SWVVZnpBcnpVTU8yRmpmSk9rejkyZkxsNGJNU0lIdWluazlNcmtkREtqeFdGVWgxdXZldWo5NFNHSkNDZldHZzREX0IyVkxoQXVpbkNBdnA3RGdiZW0?oc=5\" target=\"_blank\">The nearly daylong outage in November that took down Microsoft’s Outlook and other services could cost ne</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of India</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "22e93d1bbc7e5998": {
+    "id": "22e93d1bbc7e5998",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "China’s Homegrown AI Chips Finally Have Their Moment as US Cloud Compute Restrictions Tighten - Geopolitechs",
+    "title_norm": "china s homegrown ai chips finally have their moment as us cloud compute restrictions tighten geopolitechs",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHVU1xb2dXREFabkx4bk9kSS1tb01OclNLc2RpTmtaTEZhN3FVSkdQNXBwSVlsdVdLeFJRSW5QbG9sY210d3pEZUc0elU5cWVsaUQ5SDFFRVFxSHFGdmxxX1BvR1JGektRbTZsVm9sZWp6QQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHVU1xb2dXREFabkx4bk9kSS1tb01OclNLc2RpTmtaTEZhN3FVSkdQNXBwSVlsdVdLeFJRSW5QbG9sY210d3pEZUc0elU5cWVsaUQ5SDFFRVFxSHFGdmxxX1BvR1JGektRbTZsVm9sZWp6QQ",
+    "published": "Wed, 02 Dec 2026 22:08:50 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBHVU1xb2dXREFabkx4bk9kSS1tb01OclNLc2RpTmtaTEZhN3FVSkdQNXBwSVlsdVdLeFJRSW5QbG9sY210d3pEZUc0elU5cWVsaUQ5SDFFRVFxSHFGdmxxX1BvR1JGektRbTZsVm9sZWp6QQ?oc=5\" target=\"_blank\">China’s Homegrown AI Chips Finally Have Their Moment as US Cloud Compute Restrictions Tighten</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Geopolitechs</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "d73fe17d907a6bc1": {
+    "id": "d73fe17d907a6bc1",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "AI compute contract prices drop 10%-20% for early next year - Crypto Briefing",
+    "title_norm": "ai compute contract prices drop 10 20 for early next year crypto briefing",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlBCbWN6M0dDYVBSWF8tdF9lZmtCOW1vZTFnakJza0RpalVmVVJ2T2l5cTF6N05zSGRpT1Nlclp0VEF1Ukl6VVozdksxdnMtYzd5czZUemMySTRYdWFURDMyU2tTbk5tcFFyTk9sQmJZdDFHeHpyTEd0TVNkM2FsRTgyaGE0RE05X1RqdVB3?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlBCbWN6M0dDYVBSWF8tdF9lZmtCOW1vZTFnakJza0RpalVmVVJ2T2l5cTF6N05zSGRpT1Nlclp0VEF1Ukl6VVozdksxdnMtYzd5czZUemMySTRYdWFURDMyU2tTbk5tcFFyTk9sQmJZdDFHeHpyTEd0TVNkM2FsRTgyaGE0RE05X1RqdVB3",
+    "published": "Wed, 02 Dec 2026 19:07:50 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlBCbWN6M0dDYVBSWF8tdF9lZmtCOW1vZTFnakJza0RpalVmVVJ2T2l5cTF6N05zSGRpT1Nlclp0VEF1Ukl6VVozdksxdnMtYzd5czZUemMySTRYdWFURDMyU2tTbk5tcFFyTk9sQmJZdDFHeHpyTEd0TVNkM2FsRTgyaGE0RE05X1RqdVB3?oc=5\" target=\"_blank\">AI compute contract prices drop 10%-20% for early next year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "50221e0742e838be": {
+    "id": "50221e0742e838be",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "Beyond the Pilot: How to Scale AI for Real Impact in Government - NTT Data",
+    "title_norm": "beyond the pilot how to scale ai for real impact in government ntt data",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlZ5dUxYWERicWlwT1BBWGRxOWRKbjZJR1lRbWM4OG1GMktnSVlYUzMwQU5pLUNkZF8tb3JHS1VQRWcydWg4aFRqR0ZqdDVLNWJUTkdxNFo2c0VlZFJIeWs1Q0lDM0ExYzUxOTNpVVJqX0VETFVnMnRWanpIRDF4SWkzMXR4VUQ3WmtDV0k0ZjFaODFkeG90MUVIVDFzODdsZWdmdnhLQ0hsQQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlZ5dUxYWERicWlwT1BBWGRxOWRKbjZJR1lRbWM4OG1GMktnSVlYUzMwQU5pLUNkZF8tb3JHS1VQRWcydWg4aFRqR0ZqdDVLNWJUTkdxNFo2c0VlZFJIeWs1Q0lDM0ExYzUxOTNpVVJqX0VETFVnMnRWanpIRDF4SWkzMXR4VUQ3WmtDV0k0ZjFaODFkeG90MUVIVDFzODdsZWdmdnhLQ0hsQQ",
+    "published": "Tue, 01 Dec 2026 19:04:16 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlZ5dUxYWERicWlwT1BBWGRxOWRKbjZJR1lRbWM4OG1GMktnSVlYUzMwQU5pLUNkZF8tb3JHS1VQRWcydWg4aFRqR0ZqdDVLNWJUTkdxNFo2c0VlZFJIeWs1Q0lDM0ExYzUxOTNpVVJqX0VETFVnMnRWanpIRDF4SWkzMXR4VUQ3WmtDV0k0ZjFaODFkeG90MUVIVDFzODdsZWdmdnhLQ0hsQQ?oc=5\" target=\"_blank\">Beyond the Pilot: How to Scale AI for Real Impact in Government</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NTT Data</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "571e1c0e8381f939": {
+    "id": "571e1c0e8381f939",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "HPE Takes Aim At AI Tokenomics - The Next Platform",
+    "title_norm": "hpe takes aim at ai tokenomics the next platform",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWklFSEo0aGs4T2ktNWRXWHczX1UwNmRSaUhMVU96VWpJZ1VEQWxwdHJxN2V1Znp4bTNuR1d5aHVJaGtuaThHeHU5SXBmeVpHOXB0T01YNzdCV2tDdmJOdTMyMkx6ckJZR2JzVGMzcjljUGZNRVEtVHhYTWpodUlVem1aeVlrMkhtX2tPd3FlWQ?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWklFSEo0aGs4T2ktNWRXWHczX1UwNmRSaUhMVU96VWpJZ1VEQWxwdHJxN2V1Znp4bTNuR1d5aHVJaGtuaThHeHU5SXBmeVpHOXB0T01YNzdCV2tDdmJOdTMyMkx6ckJZR2JzVGMzcjljUGZNRVEtVHhYTWpodUlVem1aeVlrMkhtX2tPd3FlWQ",
+    "published": "Thu, 03 Dec 2026 00:34:57 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNWklFSEo0aGs4T2ktNWRXWHczX1UwNmRSaUhMVU96VWpJZ1VEQWxwdHJxN2V1Znp4bTNuR1d5aHVJaGtuaThHeHU5SXBmeVpHOXB0T01YNzdCV2tDdmJOdTMyMkx6ckJZR2JzVGMzcjljUGZNRVEtVHhYTWpodUlVem1aeVlrMkhtX2tPd3FlWQ?oc=5\" target=\"_blank\">HPE Takes Aim At AI Tokenomics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Next Platform</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "5751682f4b1aa991": {
+    "id": "5751682f4b1aa991",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "Nvidia Puts 72 Rubin GPUs in SpaceX’s 2027 Orbit Plan - shattered.io",
+    "title_norm": "nvidia puts 72 rubin gpus in spacex s 2027 orbit plan shattered io",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXNyeC1SUTZDNTNqYUZVRTROcDZUN2pKbS1DVDhVa3NPbWR5SzBNSThFcU9ya1lsUXdVQUdsWlgzNVM0eHllSl9DNzhTNXo4OXBNcjF4clY4Vk5KSW1MSG01R3A1Qm1rWWRYRUstYlQtRDR1LWdnWHVsWTRqS3dzUlNEbUpzUGZHTVIzX2N3?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXNyeC1SUTZDNTNqYUZVRTROcDZUN2pKbS1DVDhVa3NPbWR5SzBNSThFcU9ya1lsUXdVQUdsWlgzNVM0eHllSl9DNzhTNXo4OXBNcjF4clY4Vk5KSW1MSG01R3A1Qm1rWWRYRUstYlQtRDR1LWdnWHVsWTRqS3dzUlNEbUpzUGZHTVIzX2N3",
+    "published": "Wed, 02 Dec 2026 16:00:37 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXNyeC1SUTZDNTNqYUZVRTROcDZUN2pKbS1DVDhVa3NPbWR5SzBNSThFcU9ya1lsUXdVQUdsWlgzNVM0eHllSl9DNzhTNXo4OXBNcjF4clY4Vk5KSW1MSG01R3A1Qm1rWWRYRUstYlQtRDR1LWdnWHVsWTRqS3dzUlNEbUpzUGZHTVIzX2N3?oc=5\" target=\"_blank\">Nvidia Puts 72 Rubin GPUs in SpaceX’s 2027 Orbit Plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "2a485e2f2ea3989a": {
+    "id": "2a485e2f2ea3989a",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "Cracks Reportedly Appear In Nvidia Chip Sales As Unsold Servers Pile Up And Rental Rates Drop - TradingView",
+    "title_norm": "cracks reportedly appear in nvidia chip sales as unsold servers pile up and rental rates drop tradingview",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGFYX1lRX1dIeVNxcFpZVVZVc0dLekZaWnItRm5ldWs2N0UzVjkzWktKV0Qyb1Frb3pDTlJtZDhMMEtkWF94Q1JFcjNjOTdZMzNHNG9mSnI4ZXcwVTYweHl0akhzTDg4T3BRUldlbHpyWkN4T2JzdG03OW9IOG1rMDlhSTRfdHdBeUlKSlI2UE9xcDdnRUFPMGV4OXNYbDhJM1B5XzBHSEFVNno5VFhfNmVYYkk2VXZwOTBhbzQ3SkgxSnNoNkFtdHUtNFFtbUltSG4zSGczX0dCYkM2UzBmMnZQT1QwX01hWXc?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGFYX1lRX1dIeVNxcFpZVVZVc0dLekZaWnItRm5ldWs2N0UzVjkzWktKV0Qyb1Frb3pDTlJtZDhMMEtkWF94Q1JFcjNjOTdZMzNHNG9mSnI4ZXcwVTYweHl0akhzTDg4T3BRUldlbHpyWkN4T2JzdG03OW9IOG1rMDlhSTRfdHdBeUlKSlI2UE9xcDdnRUFPMGV4OXNYbDhJM1B5XzBHSEFVNno5VFhfNmVYYkk2VXZwOTBhbzQ3SkgxSnNoNkFtdHUtNFFtbUltSG4zSGczX0dCYkM2UzBmMnZQT1QwX01hWXc",
+    "published": "Mon, 30 Nov 2026 22:27:15 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGFYX1lRX1dIeVNxcFpZVVZVc0dLekZaWnItRm5ldWs2N0UzVjkzWktKV0Qyb1Frb3pDTlJtZDhMMEtkWF94Q1JFcjNjOTdZMzNHNG9mSnI4ZXcwVTYweHl0akhzTDg4T3BRUldlbHpyWkN4T2JzdG03OW9IOG1rMDlhSTRfdHdBeUlKSlI2UE9xcDdnRUFPMGV4OXNYbDhJM1B5XzBHSEFVNno5VFhfNmVYYkk2VXZwOTBhbzQ3SkgxSnNoNkFtdHUtNFFtbUltSG4zSGczX0dCYkM2UzBmMnZQT1QwX01hWXc?oc=5\" target=\"_blank\">Cracks Reportedly Appear In Nvidia Chip Sales As Unsold Servers Pile Up And Rental Rates Drop</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "831f2e3f4561eee5": {
+    "id": "831f2e3f4561eee5",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "Anthropic's Bear Case: A Massive Compute Mortgage - TradingView",
+    "title_norm": "anthropic s bear case a massive compute mortgage tradingview",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUo2RzZ1bXpDSDM2dTY1cy1TSzZEU1EwSHBzeU1SbHNLNVl2VmNxMkl2QkdINmtEdUk0eVBuX295ZjEzNExGTnJORC1hTkJqUi1mRzlVQm5PeGtaUnRfdUVjZzBCYy1VbXlNbmIxUzFQcF9pMWVOSWVJaWhtem13anV2ZGFhV0thTHJoWWlSdmRtSy1jU09ob3ktR0puam9XVHlLQzR3QW8yT2lKNkdwTkowUEc?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUo2RzZ1bXpDSDM2dTY1cy1TSzZEU1EwSHBzeU1SbHNLNVl2VmNxMkl2QkdINmtEdUk0eVBuX295ZjEzNExGTnJORC1hTkJqUi1mRzlVQm5PeGtaUnRfdUVjZzBCYy1VbXlNbmIxUzFQcF9pMWVOSWVJaWhtem13anV2ZGFhV0thTHJoWWlSdmRtSy1jU09ob3ktR0puam9XVHlLQzR3QW8yT2lKNkdwTkowUEc",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUo2RzZ1bXpDSDM2dTY1cy1TSzZEU1EwSHBzeU1SbHNLNVl2VmNxMkl2QkdINmtEdUk0eVBuX295ZjEzNExGTnJORC1hTkJqUi1mRzlVQm5PeGtaUnRfdUVjZzBCYy1VbXlNbmIxUzFQcF9pMWVOSWVJaWhtem13anV2ZGFhV0thTHJoWWlSdmRtSy1jU09ob3ktR0puam9XVHlLQzR3QW8yT2lKNkdwTkowUEc?oc=5\" target=\"_blank\">Anthropic's Bear Case: A Massive Compute Mortgage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "93aec70725152b24": {
+    "id": "93aec70725152b24",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "Everpure Gains From Enterprise Modernization: More Upside Ahead? - TradingView",
+    "title_norm": "everpure gains from enterprise modernization more upside ahead tradingview",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2k3THJVMnI4dy1jWno4cUNzTnFLSF8waVhRTVhmSkp5bmhERzNiRDJOUFdMZmpwcE4wc0RZY0pjWHpSVUx1WVpyRVdLZ0RxNXV0X3UtZ2xNVndWRGM4bU1HZG45eWhSb2MyMzVwb04yN0xJRkQwMHNubjFzVktCcUVzYlN3RC1DeFh3NnZkNUdJX1ozZF9SR3dwR3R4UjJ0VVBaUFVVYU80TFI3UGdRbC1ST0JDZWtsd1E?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2k3THJVMnI4dy1jWno4cUNzTnFLSF8waVhRTVhmSkp5bmhERzNiRDJOUFdMZmpwcE4wc0RZY0pjWHpSVUx1WVpyRVdLZ0RxNXV0X3UtZ2xNVndWRGM4bU1HZG45eWhSb2MyMzVwb04yN0xJRkQwMHNubjFzVktCcUVzYlN3RC1DeFh3NnZkNUdJX1ozZF9SR3dwR3R4UjJ0VVBaUFVVYU80TFI3UGdRbC1ST0JDZWtsd1E",
+    "published": "Mon, 30 Nov 2026 14:27:00 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2k3THJVMnI4dy1jWno4cUNzTnFLSF8waVhRTVhmSkp5bmhERzNiRDJOUFdMZmpwcE4wc0RZY0pjWHpSVUx1WVpyRVdLZ0RxNXV0X3UtZ2xNVndWRGM4bU1HZG45eWhSb2MyMzVwb04yN0xJRkQwMHNubjFzVktCcUVzYlN3RC1DeFh3NnZkNUdJX1ozZF9SR3dwR3R4UjJ0VVBaUFVVYU80TFI3UGdRbC1ST0JDZWtsd1E?oc=5\" target=\"_blank\">Everpure Gains From Enterprise Modernization: More Upside Ahead?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
+    "llm_skipped": "prefilter_no_strong_keywords"
+  },
+  "d2b895c033c21ced": {
+    "id": "d2b895c033c21ced",
+    "group": "OVERALL",
+    "item": "ai_price_cuts",
+    "title": "Anthropic’s Margins Are Being Squeezed | Tomasz Tunguz｜MTS - finance.biggo.com",
+    "title_norm": "anthropic s margins are being squeezed tomasz tunguz mts finance biggo com",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03b2RCSUxSOVg1dTdwUWt2SHZNbnpyVVRGaG51WG5YLWRvdzBvT1hLbDJQTXZQbWJhUWZwTnRySk84RlNRaks5c0cxTEpzQkxjZVRWNWtUajRZOFRsbG9J?oc=5",
+    "link_norm": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03b2RCSUxSOVg1dTdwUWt2SHZNbnpyVVRGaG51WG5YLWRvdzBvT1hLbDJQTXZQbWJhUWZwTnRySk84RlNRaks5c0cxTEpzQkxjZVRWNWtUajRZOFRsbG9J",
+    "published": "Wed, 25 Nov 2026 15:59:10 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE03b2RCSUxSOVg1dTdwUWt2SHZNbnpyVVRGaG51WG5YLWRvdzBvT1hLbDJQTXZQbWJhUWZwTnRySk84RlNRaks5c0cxTEpzQkxjZVRWNWtUajRZOFRsbG9J?oc=5\" target=\"_blank\">Anthropic’s Margins Are Being Squeezed | Tomasz Tunguz｜MTS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">finance.biggo.com</font>",
+    "fetched_at": "2026-12-03T18:45:08.077442+09:00",
     "llm_skipped": "prefilter_no_strong_keywords"
   }
 }
