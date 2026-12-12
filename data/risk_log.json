@@ -78647,5 +78647,341 @@
         "market_positioning": 0
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "overall": {
+      "scores": {
+        "ai_price_cuts": 1,
+        "mgmt_tone_softening": 2,
+        "capex_up_revenue_down": 1,
+        "dc_vacancy": 0,
+        "power_permit_delays": 4,
+        "market_positioning": 0
+      },
+      "score": 27.5,
+      "bucket": "보통",
+      "meta": {
+        "ai_price_cuts": {
+          "recent3_count": 0,
+          "recent14_count": 2,
+          "fresh_sum": 0.0,
+          "decay_sum": 1.72,
+          "raw_score": 0.69,
+          "strong_hits14": 2,
+          "evidence": [
+            {
+              "title": "The Daily Close: CoreWeave's $3B Jane Street Warrants, Bloomberg's 40% Capex Cut, and BIS's AI Credit Split - Howl.Link",
+              "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JY3JKd21ZS0ZzYlhRRlFUUktzdDRib2hXUjlOeTE2b2hQalREVFRvOTJUTV9hVWdkQ3Ew?oc=5",
+              "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+              "strength": 3,
+              "confidence": 80,
+              "reason": "The title explicitly references three financial/industry items tied to AI infrastructure: CoreWeave’s $3B Jane Street warrants, a reported 40% capex cut, and a BIS AI credit split. These are direct financial signals related to infrastructure financing and spending that are relevant to hyperscaler/AI-infrastructure risk monitoring.",
+              "signals": [
+                "CoreWeave $3B Jane Street warrants (financing event)",
+                "Bloomberg-reported 40% capex cut (large reduction in capital spending)",
+                "BIS AI credit split (changes in AI-related credit/financing)"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost - MarkTechPost",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlWjZoT0pDZ0JnaVc1bnZFVWJkcE1EQnpNd3otaEcxekh5eU9fX2RsWXhwWHAwVnpIamNaanhaZ0FJb21DUWMyXy03NWVVOGdXaF9kSzE3OERwSEJZenBUUDVxMVlYR0NBWjk3d1d4RjMyUFnSAXNBVV95cUxQZVo2aE9KQ2dCZ2lXNW52RVViZHBNREJ6TXd6LWhHMXpIeXlPX19kbFl4cFhwMFZ6SGpjWmp4WmdBSW9tQ1FjMl8tNzVlVThnV2hfZEsxNzhEcEhCWXpwVFA1cTFZWEdDQVo5N3dXeEYzMlBZ?oc=5",
+              "published": "Wed, 02 Dec 2026 14:24:20 GMT",
+              "strength": 2,
+              "confidence": 70,
+              "reason": "The title explicitly compares AWS alternatives and ranks 10 cheaper clouds by real cost, which directly signals the presence of lower-cost competitors and pricing competition relevant to hyperscaler risk. No article body provided, so magnitude and specifics are unknown — hence a moderate/limited signal.",
+              "signals": [
+                "Existence of lower-cost cloud alternatives to AWS",
+                "Comparative ranking of cloud providers by real cost (pricing competition)",
+                "Potential pricing pressure on AWS/hyperscalers"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "mgmt_tone_softening": {
+          "recent3_count": 0,
+          "recent14_count": 5,
+          "fresh_sum": 0.0,
+          "decay_sum": 4.99,
+          "raw_score": 2.49,
+          "strong_hits14": 5,
+          "evidence": [
+            {
+              "title": "GPU Lead Times Ease: TrendForce Radar 013 Read - explainx.ai",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1FfUkpZMjhyZzJsMGFPQlpCQ3VFNW5FR1ZELXNjckVMSVlQcmtjY3lVeEw5Tng5aUJSZE9Hd1E3b3UtUDVIVEJJUkozUWtNdGxjd084Z1VVV2VTcTE4akc5d2VHSWhRYUhZMHZTV3BDVGhoaWh2LTZOVGpfSkJfSklscC1KbGJfRUZ4T1Y5aVAzSFNQVHhvbURfcVpRSTNMNEN5eW5Tbmd0dWc?oc=5",
+              "published": "Mon, 07 Dec 2026 00:00:00 GMT",
+              "strength": 3,
+              "confidence": 80,
+              "reason": "Headline from TrendForce (via explainx.ai) explicitly states GPU lead times are easing, which is a direct signal about GPU supply/availability relevant to AI infrastructure and hyperscalers.",
+              "signals": [
+                "GPU lead times easing",
+                "improved GPU availability",
+                "TrendForce Radar 013 report"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Altman Sees Data Center Supply Easing as CoreWeave Faces Risk - Limapagi",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1feDRRRm0wUFhsVGZZWTBITWhnOGdvQkxlYW9rX0dJSTZ2T3BZWVREaXlEVEljeVJIdERZemMtdGE2ekRiejMwd2Y4N3Zacm91aElxSmZxS0ExVS1UYVZGYzBmbUR5MTVka0Z1RnlKbEF4RXR5?oc=5",
+              "published": "Tue, 08 Dec 2026 12:59:26 GMT",
+              "strength": 2,
+              "confidence": 70,
+              "reason": "Headline explicitly states Altman sees data center supply easing and that CoreWeave faces risk, which is directly related to AI infrastructure/hyperscaler supply dynamics. Assessment is conservative because only the headline is available and no further details are provided.",
+              "signals": [
+                "Altman: data center supply easing",
+                "CoreWeave faces risk",
+                "Altman’s public tone suggests softening concern about supply constraints"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Altman Signals Easing Data Center Demand and Government Crypto Oversight - cwibc.co.id",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3N0hLZzJVb3hfajVndGpNTjAxdnZXSm9mZWhhSFJ4ODlhSmlHSkk3a3R1WGtIMUgyal9fYkNNU2VqNUJ4VklQY1oycXJfOXVKdlJNNU9jTjdxMHBJN1pHUlJCRk94dEdIdlFPX2FOZXRtUQ?oc=5",
+              "published": "Tue, 08 Dec 2026 12:37:35 GMT",
+              "strength": 2,
+              "confidence": 65,
+              "reason": "The headline explicitly reports Altman signaling easing data center demand and government crypto oversight, which directly relates to hyperscaler demand and regulatory risk. However, only a headline is provided without supporting detail, so the signal is present but limited in strength.",
+              "signals": [
+                "Altman signals easing data center demand",
+                "Altman signals government crypto oversight"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Altman Signals Easing AI Capacity and Calls for Crypto Oversight - Peradaban.id",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5YVJrUncxbjBKRDFmZ2EtVi1YYzFYQVNTbEt3VDluUFdJZlNuYjRrcXhaTnZMWk9uUFBuRXhVVXJkVlhXUkJOMXU5UmpiZkUwZnBSckFWWDFGc1NGNkdKRlltajMwOUs0SDhZ?oc=5",
+              "published": "Tue, 08 Dec 2026 12:36:08 GMT",
+              "strength": 2,
+              "confidence": 60,
+              "reason": "The headline explicitly states Sam Altman is signaling easing AI capacity, which is a direct management-tone softening relevant to AI infrastructure and scaling decisions. Assessment is limited because only the headline/summary is provided and details are lacking.",
+              "signals": [
+                "Altman signals easing AI capacity",
+                "Management tone softening regarding AI scaling",
+                "Altman calls for crypto oversight (secondary signal)"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Altman Signals Easing Data Center Demand and Crypto Oversight - Demokratis.co.id",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GajFGd1VOTXZETGRNS2dHVDNHY1ozWm1TUDdvSk9mdk1JWEdRZVp6Mmp6dURqcGhZUWk1aTVnR3RvOElXRlo0amcybS1SWGxieTh5NVFFYlJYVlQxOGdHb1dTVExrR0UybkpuV3RuN1k?oc=5",
+              "published": "Tue, 08 Dec 2026 12:35:14 GMT",
+              "strength": 1,
+              "confidence": 60,
+              "reason": "Headline indicates management (Altman) signaled easing data center demand and crypto oversight, which is directly relevant to hyperscaler/infrastructure demand. However, only the title is provided with no supporting details or context, so the signal is weak and uncertain.",
+              "signals": [
+                "management_tone:softening (Altman)",
+                "data_center_demand:easing (reported)",
+                "crypto_oversight:easing (reported)",
+                "source:Demokratis.co.id"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "capex_up_revenue_down": {
+          "recent3_count": 0,
+          "recent14_count": 2,
+          "fresh_sum": 0.0,
+          "decay_sum": 2.82,
+          "raw_score": 1.13,
+          "strong_hits14": 2,
+          "evidence": [
+            {
+              "title": "AI infrastructure spending surge hits a snag; New Cloud slashes capital expenditure forecast by 40% - 富途牛牛",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHg2NGJjTW1aSlRlaVE1YVlHbzVtMkdZbnFlNVB3ZnptNEZEaWtiMXUtMUtZVTUtVXdyM3RKSFNFQkhRV09idjdIU1ZZTDZ0LU1RMEVHMzd5RVlUQ0E1MlJWcU5FZnlfV3lEUUcwb3ZuSFI0dllyU1dLbkptMHR0dmF1WWx5dkdBTTJ3TFBrNHJOTTFvZzE5enBlVU1ieXBFUzJkVldZSGU?oc=5",
+              "published": "Mon, 07 Dec 2026 10:54:46 GMT",
+              "strength": 4,
+              "confidence": 80,
+              "reason": "Headline states New Cloud slashed its capital expenditure forecast by 40%, directly indicating a significant cut to cloud/AI infrastructure investment and a material headwind to the AI infrastructure spending surge. No revenue information is provided, so classification only reflects capex risk.",
+              "signals": [
+                "capex_cut_40_percent",
+                "cloud_provider_capex_reduction",
+                "AI_infrastructure_spending_headwind"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron｜Bloomberg Businessweek - finance.biggo.com",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kRkRxZzRoN3FkaVg3UVE3dTZLaXdodV9hVnhOQ0d6cndreExtcExyQ3B2N3NRTVIzM2VmZmxoU0ZPSGRzOTZjZC1CU3RUR1h2VXhvSS0xRDJDX0l4UUU4?oc=5",
+              "published": "Tue, 08 Dec 2026 12:20:57 GMT",
+              "strength": 2,
+              "confidence": 60,
+              "reason": "Headline explicitly reports an AI capex slowdown (Morgan Stanley) that could negatively affect US GDP, which is a direct signal of reduced AI infrastructure investment; however, only the headline/source is provided so details and scope are unknown.",
+              "signals": [
+                "AI capex slowdown",
+                "potential negative impact on US GDP",
+                "source: Morgan Stanley / Bloomberg"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "dc_vacancy": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "power_permit_delays": {
+          "recent3_count": 4,
+          "recent14_count": 41,
+          "fresh_sum": 7.9,
+          "decay_sum": 40.56,
+          "raw_score": 21.46,
+          "strong_hits14": 41,
+          "evidence": [
+            {
+              "title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction - Data Center Dynamics",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjE4dlhQTHplZC1BYzNQN3UtMmhidkpjdjJ1Z3hmZVFiNEI1WkxaWko5QTF0Q21kVkQ3T3lla0pDSTJUcUp3YjJKMnZ1eTJMbVVCaXoxVy1NanZpR2JzM0ZmY1BXVkFYUVgxVkZsV0FGNWNTNXFjNjBzcFAyT2tXQ3BWWjBwZ0hnVEh3ZVczeDJmeWlUSHQ3elBHVUQ5TUFONmRXQ01IWnVRZVJoSlpBMlRIRi1DeUt2?oc=5",
+              "published": "Thu, 10 Dec 2026 11:06:03 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Ofgem data shows a 75.8GW queue for UK data center connections while only 1.7GW is under construction, a clear indicator of a major backlog in grid connection/permit processing constraining new data center buildouts.",
+              "signals": [
+                "75.8GW queue for UK data center grid connections",
+                "Only 1.7GW under construction",
+                "Major backlog in data center grid connection/permit processing",
+                "UK data center buildout constrained by connection/permit queue"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Ofgem data shows UK data center grid queue at 75.8GW, with only 8 projects under construction - Crypto Briefing",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRnhmd1pLSGpSOTMyWmI2b2Z4SXpMR29hZUU1Y29VZ2M1VkhTU1hGcV9lNm9NRHh0VzJnZlJ2MXJSRmVtN3ZfaU9FYWZJVkg1T19HT3N1c202NkFoYUs0THR3VEFrY1pPTG4wSw?oc=5",
+              "published": "Thu, 10 Dec 2026 11:11:42 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Ofgem data explicitly reports a large UK data center grid queue (75.8GW) while only eight projects are under construction, directly indicating constrained grid capacity/queueing that is a clear signal of power/permit-related delays or bottlenecks.",
+              "signals": [
+                "Ofgem: 75.8GW data center grid queue",
+                "Only 8 data center projects under construction"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Google's first Swedish data center at risk as country's power grid operator halts large load connection decisions - TechRadar",
+              "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0dSZmktMlZLYlVnUWhENDNXcWt1eHFTR0lDZzE5SVZCc2J1Yng1d21LdEhFOGZOVEl2b0lGTXFzMGg3eDFobnVqMG9KY1FTUnlCTFhwbWI1MjJjSU5Xc3ptU0poTVk5WHVDVmd4a1Zsd2JYRzd3ZDJpOTR3RTZKbHBVUWVQOVQ1ZjJOUGtWVHZYVUxWYVRNVmZsZXFxSlpNUGVWY2RreHF5LXR4Z3V6QW1iZUxZLVloNEpzdzNOLXFuMWhQM1NhN3VxZzJLV2ZpX0tXcEtyN3QwS0ZzUmhVNUF0NXdWM0p5NFRkNnlnRTczQkU?oc=5",
+              "published": "Tue, 08 Dec 2026 18:20:00 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "The article headline explicitly states Sweden's power grid operator has halted large load connection decisions and that this puts Google's first Swedish data center at risk — a direct permitting/power-supply risk to hyperscaler infrastructure.",
+              "signals": [
+                "Power grid operator halted large load connection decisions",
+                "Google's first Swedish data center described as \"at risk\"",
+                "Power-permit/connection delays threatening data center deployment"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "European Data Centers Face 6.1-Year Grid Wait, AVK Says - shattered.io",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2djZWxFWHFYU1JCRDd1MUpTUmQ3T0tIR3RRZWdYNkRlVVNVWTlVc0Q4clN3dDJyT2xWNWZQY1ZUQmp5RFFtelNpN2t1ZDhLa0t5UlM3SXd5QnpYOGRBM0ZWSWV6RkVaV2E0b3l3MmVuczhmS1h5d3RpSU41TWNVcEt2Q3JGSUZ1Ynptdmp3SWJRdw?oc=5",
+              "published": "Sun, 06 Dec 2026 02:03:56 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Headline explicitly reports a 6.1-year grid wait for European data centers per AVK, directly indicating significant grid/connection (power/permit) delays affecting data center infrastructure.",
+              "signals": [
+                "6.1-year grid wait",
+                "European data centers",
+                "AVK report",
+                "source: shattered.io"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges - Data Center Dynamics",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1FsajRlTXY1cFd5dU05VGdNNGp5Ui12SHlLTFIwb1cxVUI4Z3lKWXRVemRLSlprb0dDM3lPV1J3eTZQOE1EcElRVThEOEpleC1adDF0MmcyOEd5cTZEYnEtQnZkbm1sU2JJempacWFDN0lQLXlLN2swTVdrN1VGcm9NWG9NSG9zS0YtMWtCX0s5ZVZoNFlucGpHajhyLXhidU85Qk5BYUk3bDdIRENFb1lSQVdLODlMYjdpbk1RczdPR1RvNmFteGFfUzZMdw?oc=5",
+              "published": "Fri, 04 Dec 2026 10:42:21 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Sweden's grid operator has explicitly paused decisions on large-load connections while data center demand surges, constituting a clear, direct power-availability/connection risk for data center/hyperscaler deployments in the region.",
+              "signals": [
+                "Grid operator paused decisions on large-load connection requests",
+                "Surging demand from data centers in Sweden"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "EU data centres face average 6-year wait for grid, AVK finds - Enlit World",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3JYUXQzZ0N0SEpJLUZqbW5fOU5OdnVTRmxDa3RoTlUzUHhCM0FiYlluUzRTaW5FeldKd0dNOUxnekV1bFRNMEZGb2JhOHppQnRkNHlST2haSjA5T21HRzRYTWIwdXJIQWlrV2phTnR5RHU4TzdJeHdPQjE4RnF6SDZheXpWYzMzc3dmV2dDQQ?oc=5",
+              "published": "Fri, 04 Dec 2026 09:09:14 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "AVK/Enlit World headline reports EU data centres face an average 6-year wait for grid connection, directly indicating substantial delays in power permits/connections that would affect data centre deployment timelines.",
+              "signals": [
+                "average_6-year_wait_for_grid",
+                "grid_connection_delays",
+                "power_permit_delays",
+                "data_center_deployment_delay"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Sweden pauses grid approvals for big data centers until June 2027 - MLQ.ai",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjR4Mk9HcHFISllPZ1dTdjRYT2hfdFRFcC0tNGNrZnU4LTNmWmx0eTM5OHZnS184bTljZ2g2aTlCdTU5R1V4SFNnRVlWYXBkLTljNTJ2d3ZQZk5mbzRDUDNQVmlJM3NlLUh1MDJLU3NhUFVBSExXblh3aDBoT09BNUd2c0RzckM2NkNEQ3R2UQ?oc=5",
+              "published": "Fri, 04 Dec 2026 09:31:59 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "The report states Sweden has paused grid approvals for large data centers until June 2027, which is a direct regulatory-imposed delay on power permitting for data center projects in the country.",
+              "signals": [
+                "power_permit_delays",
+                "grid_approval_pause",
+                "regulatory_restriction",
+                "data_center_deployment_risk",
+                "region:Sweden"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "BAAJA Passes Congress: Hyperscalers Face Billions in New Grid Costs, Power Hurdles - EnergyTech",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON3pmVV9BaVQteXpqM2xtWndPRmxXSkc5OXVoS0ZSczJ4RlVDN3pGOS1EbHRMSzdFdDE4OHFuS0M4X0xtel9YNFR0aDJnNzgwamZMVDdqaXl6a0ctRUZZVVltLTZ3VkI3MlVTUzBQN19fX2t2QTJEb2ZhRms1dVBtTWdsOFBWdU42X1JOWDdVdXNsTVBEWVAxSzZtT3IxOGNXcGUyT1owTDhJZDI2Y1VXUC1oRGI3VnBsQjBSTnN5RzJmVm16ckpTY192U2lNX2p3SHE5UFZn?oc=5",
+              "published": "Wed, 02 Dec 2026 21:19:16 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "The headline explicitly states BAAJA passed Congress and that hyperscalers face \"billions in new grid costs\" and \"power hurdles,\" which directly signals increased costs and constraints affecting hyperscaler power procurement and grid connections.",
+              "signals": [
+                "BAAJA legislation passed by Congress",
+                "Hyperscalers face billions in new grid costs",
+                "Power hurdles for hyperscalers",
+                "Increased costs/constraints for grid connections to hyperscaler data centers"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "market_positioning": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        }
+      }
+    },
+    "run_stats": {
+      "store_pruned_removed": 44,
+      "new_articles": 40,
+      "dedup_skips": 96,
+      "prefilter_skips": 30,
+      "llm_calls": 0,
+      "llm_errors": 10,
+      "urls_total": 13,
+      "urls_ok": 13,
+      "urls_fail": 0,
+      "per_item_llm_calls": {
+        "power_permit_delays": 0,
+        "dc_vacancy": 0,
+        "ai_price_cuts": 0,
+        "capex_up_revenue_down": 0,
+        "mgmt_tone_softening": 0,
+        "market_positioning": 0
+      }
+    }
   }
 ]
