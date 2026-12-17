@@ -80631,12 +80631,12 @@
       }
     },
     "run_stats": {
-      "store_pruned_removed": 7,
-      "new_articles": 34,
-      "dedup_skips": 182,
-      "prefilter_skips": 27,
+      "store_pruned_removed": 0,
+      "new_articles": 56,
+      "dedup_skips": 174,
+      "prefilter_skips": 41,
       "llm_calls": 0,
-      "llm_errors": 7,
+      "llm_errors": 15,
       "urls_total": 13,
       "urls_ok": 13,
       "urls_fail": 0,

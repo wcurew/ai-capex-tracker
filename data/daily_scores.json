@@ -18560,7 +18560,7 @@
   },
   {
     "date": "2026-12-17",
-    "run_at": "2026-12-17T03:37:32.547398+09:00",
+    "run_at": "2026-12-17T23:51:05.019095+09:00",
     "overall_score": 13.8,
     "risk_level": "낮음",
     "item_scores": {
@@ -18621,8 +18621,8 @@
         "strong_hits14": 0
       }
     },
-    "article_count_total": 1381,
-    "article_count_14d": 427,
-    "new_articles_today": 34
+    "article_count_total": 1437,
+    "article_count_14d": 483,
+    "new_articles_today": 56
   }
 ]
