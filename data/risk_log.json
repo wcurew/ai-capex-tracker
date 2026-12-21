@@ -81606,5 +81606,265 @@
         "market_positioning": 0
       }
     }
+  },
+  {
+    "date": "2026-12-22",
+    "overall": {
+      "scores": {
+        "ai_price_cuts": 0,
+        "mgmt_tone_softening": 1,
+        "capex_up_revenue_down": 0,
+        "dc_vacancy": 0,
+        "power_permit_delays": 2,
+        "market_positioning": 0
+      },
+      "score": 8.8,
+      "bucket": "낮음",
+      "meta": {
+        "ai_price_cuts": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "mgmt_tone_softening": {
+          "recent3_count": 0,
+          "recent14_count": 4,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.72,
+          "raw_score": 0.79,
+          "strong_hits14": 4,
+          "evidence": [
+            {
+              "title": "Altman Sees Data Center Supply Easing as CoreWeave Faces Risk - Limapagi",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1feDRRRm0wUFhsVGZZWTBITWhnOGdvQkxlYW9rX0dJSTZ2T3BZWVREaXlEVEljeVJIdERZemMtdGE2ekRiejMwd2Y4N3Zacm91aElxSmZxS0ExVS1UYVZGYzBmbUR5MTVka0Z1RnlKbEF4RXR5?oc=5",
+              "published": "Tue, 08 Dec 2026 12:59:26 GMT",
+              "strength": 2,
+              "confidence": 70,
+              "reason": "Headline explicitly states Altman sees data center supply easing and that CoreWeave faces risk, which is directly related to AI infrastructure/hyperscaler supply dynamics. Assessment is conservative because only the headline is available and no further details are provided.",
+              "signals": [
+                "Altman: data center supply easing",
+                "CoreWeave faces risk",
+                "Altman’s public tone suggests softening concern about supply constraints"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Altman Signals Easing Data Center Demand and Government Crypto Oversight - cwibc.co.id",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3N0hLZzJVb3hfajVndGpNTjAxdnZXSm9mZWhhSFJ4ODlhSmlHSkk3a3R1WGtIMUgyal9fYkNNU2VqNUJ4VklQY1oycXJfOXVKdlJNNU9jTjdxMHBJN1pHUlJCRk94dEdIdlFPX2FOZXRtUQ?oc=5",
+              "published": "Tue, 08 Dec 2026 12:37:35 GMT",
+              "strength": 2,
+              "confidence": 65,
+              "reason": "The headline explicitly reports Altman signaling easing data center demand and government crypto oversight, which directly relates to hyperscaler demand and regulatory risk. However, only a headline is provided without supporting detail, so the signal is present but limited in strength.",
+              "signals": [
+                "Altman signals easing data center demand",
+                "Altman signals government crypto oversight"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Altman Signals Easing AI Capacity and Calls for Crypto Oversight - Peradaban.id",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5YVJrUncxbjBKRDFmZ2EtVi1YYzFYQVNTbEt3VDluUFdJZlNuYjRrcXhaTnZMWk9uUFBuRXhVVXJkVlhXUkJOMXU5UmpiZkUwZnBSckFWWDFGc1NGNkdKRlltajMwOUs0SDhZ?oc=5",
+              "published": "Tue, 08 Dec 2026 12:36:08 GMT",
+              "strength": 2,
+              "confidence": 60,
+              "reason": "The headline explicitly states Sam Altman is signaling easing AI capacity, which is a direct management-tone softening relevant to AI infrastructure and scaling decisions. Assessment is limited because only the headline/summary is provided and details are lacking.",
+              "signals": [
+                "Altman signals easing AI capacity",
+                "Management tone softening regarding AI scaling",
+                "Altman calls for crypto oversight (secondary signal)"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Altman Signals Easing Data Center Demand and Crypto Oversight - Demokratis.co.id",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GajFGd1VOTXZETGRNS2dHVDNHY1ozWm1TUDdvSk9mdk1JWEdRZVp6Mmp6dURqcGhZUWk1aTVnR3RvOElXRlo0amcybS1SWGxieTh5NVFFYlJYVlQxOGdHb1dTVExrR0UybkpuV3RuN1k?oc=5",
+              "published": "Tue, 08 Dec 2026 12:35:14 GMT",
+              "strength": 1,
+              "confidence": 60,
+              "reason": "Headline indicates management (Altman) signaled easing data center demand and crypto oversight, which is directly relevant to hyperscaler/infrastructure demand. However, only the title is provided with no supporting details or context, so the signal is weak and uncertain.",
+              "signals": [
+                "management_tone:softening (Altman)",
+                "data_center_demand:easing (reported)",
+                "crypto_oversight:easing (reported)",
+                "source:Demokratis.co.id"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "capex_up_revenue_down": {
+          "recent3_count": 0,
+          "recent14_count": 1,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.21,
+          "raw_score": 0.08,
+          "strong_hits14": 1,
+          "evidence": [
+            {
+              "title": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron｜Bloomberg Businessweek - finance.biggo.com",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kRkRxZzRoN3FkaVg3UVE3dTZLaXdodV9hVnhOQ0d6cndreExtcExyQ3B2N3NRTVIzM2VmZmxoU0ZPSGRzOTZjZC1CU3RUR1h2VXhvSS0xRDJDX0l4UUU4?oc=5",
+              "published": "Tue, 08 Dec 2026 12:20:57 GMT",
+              "strength": 2,
+              "confidence": 60,
+              "reason": "Headline explicitly reports an AI capex slowdown (Morgan Stanley) that could negatively affect US GDP, which is a direct signal of reduced AI infrastructure investment; however, only the headline/source is provided so details and scope are unknown.",
+              "signals": [
+                "AI capex slowdown",
+                "potential negative impact on US GDP",
+                "source: Morgan Stanley / Bloomberg"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "dc_vacancy": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "power_permit_delays": {
+          "recent3_count": 0,
+          "recent14_count": 7,
+          "fresh_sum": 0.0,
+          "decay_sum": 3.1,
+          "raw_score": 1.74,
+          "strong_hits14": 7,
+          "evidence": [
+            {
+              "title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction - Data Center Dynamics",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjE4dlhQTHplZC1BYzNQN3UtMmhidkpjdjJ1Z3hmZVFiNEI1WkxaWko5QTF0Q21kVkQ3T3lla0pDSTJUcUp3YjJKMnZ1eTJMbVVCaXoxVy1NanZpR2JzM0ZmY1BXVkFYUVgxVkZsV0FGNWNTNXFjNjBzcFAyT2tXQ3BWWjBwZ0hnVEh3ZVczeDJmeWlUSHQ3elBHVUQ5TUFONmRXQ01IWnVRZVJoSlpBMlRIRi1DeUt2?oc=5",
+              "published": "Thu, 10 Dec 2026 11:06:03 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Ofgem data shows a 75.8GW queue for UK data center connections while only 1.7GW is under construction, a clear indicator of a major backlog in grid connection/permit processing constraining new data center buildouts.",
+              "signals": [
+                "75.8GW queue for UK data center grid connections",
+                "Only 1.7GW under construction",
+                "Major backlog in data center grid connection/permit processing",
+                "UK data center buildout constrained by connection/permit queue"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Ofgem data shows UK data center grid queue at 75.8GW, with only 8 projects under construction - Crypto Briefing",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRnhmd1pLSGpSOTMyWmI2b2Z4SXpMR29hZUU1Y29VZ2M1VkhTU1hGcV9lNm9NRHh0VzJnZlJ2MXJSRmVtN3ZfaU9FYWZJVkg1T19HT3N1c202NkFoYUs0THR3VEFrY1pPTG4wSw?oc=5",
+              "published": "Thu, 10 Dec 2026 11:11:42 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Ofgem data explicitly reports a large UK data center grid queue (75.8GW) while only eight projects are under construction, directly indicating constrained grid capacity/queueing that is a clear signal of power/permit-related delays or bottlenecks.",
+              "signals": [
+                "Ofgem: 75.8GW data center grid queue",
+                "Only 8 data center projects under construction"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Google's first Swedish data center at risk as country's power grid operator halts large load connection decisions - TechRadar",
+              "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0dSZmktMlZLYlVnUWhENDNXcWt1eHFTR0lDZzE5SVZCc2J1Yng1d21LdEhFOGZOVEl2b0lGTXFzMGg3eDFobnVqMG9KY1FTUnlCTFhwbWI1MjJjSU5Xc3ptU0poTVk5WHVDVmd4a1Zsd2JYRzd3ZDJpOTR3RTZKbHBVUWVQOVQ1ZjJOUGtWVHZYVUxWYVRNVmZsZXFxSlpNUGVWY2RreHF5LXR4Z3V6QW1iZUxZLVloNEpzdzNOLXFuMWhQM1NhN3VxZzJLV2ZpX0tXcEtyN3QwS0ZzUmhVNUF0NXdWM0p5NFRkNnlnRTczQkU?oc=5",
+              "published": "Tue, 08 Dec 2026 18:20:00 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "The article headline explicitly states Sweden's power grid operator has halted large load connection decisions and that this puts Google's first Swedish data center at risk — a direct permitting/power-supply risk to hyperscaler infrastructure.",
+              "signals": [
+                "Power grid operator halted large load connection decisions",
+                "Google's first Swedish data center described as \"at risk\"",
+                "Power-permit/connection delays threatening data center deployment"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Power Grid Constraints Could Delay the $1.4 Trillion AI Infrastructure Boom - Investing.com",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQU1Pa05IRHBrTXA5VHFjRS05NXFYWkpicXhabnczdm1iS0tHT0tZWDV4cHpxRElXZ3Q4YVpBTHdIRnNIQmFUdlEyQmNMMWRSb0VBcU5wUEI0MGJaSTZBbnNQdmk3TUV6cFRscThteDlxT3d5cF9sV0ZfbW9pR2NENTFFZHpVSWV4LXNlZ3liWjZ5ejlpb1hqVEJJVUJVVk1TQ0h5STI5MHpPbUpaenNpbGptLU10R3dHS2c?oc=5",
+              "published": "Thu, 10 Dec 2026 19:48:55 GMT",
+              "strength": 3,
+              "confidence": 90,
+              "reason": "Title explicitly states power grid constraints could delay the AI infrastructure boom, indicating a clear risk to AI deployment timelines and capacity.",
+              "signals": [
+                "power_grid_constraints",
+                "delay_to_AI_infrastructure_buildout",
+                "grid_capacity_limits"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Data Centre Connection Requests in Great Britain Grid Queue Reach 75.8GW, With 1.7GW Under Construction - Wisevoter",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hTko3ZUpiVEVQWEhGM3MzSFA3OHhicEM2YlpoV3VldjFYU25Rd0ZtQnlXYXRQNVlSc3c2b3o1M2pVcS1JM2pVOE1ZSU1yRVBfaXpKQ21jT3d0dWdqc05MSFN1V0tCVnBYSnZTQjN2V2c3TzlqYjVybEF6UzJVS0U?oc=5",
+              "published": "Thu, 10 Dec 2026 11:42:00 GMT",
+              "strength": 3,
+              "confidence": 85,
+              "reason": "The headline explicitly reports a large backlog of data centre grid connection requests in Great Britain (75.8 GW) while only 1.7 GW is under construction. This is a direct indicator of potential grid-connection/permit bottlenecks affecting data centres and hyperscalers, though the headline alone does not quantify ensuing delays or outcomes.",
+              "signals": [
+                "75.8 GW of data centre grid connection requests in queue (Great Britain)",
+                "Only 1.7 GW currently under construction",
+                "Large imbalance between requests and active construction implies potential grid-connection/permit bottlenecks for data centres"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Texas Large Loads: Only Half The Freeze Was Lifted, And The New Standard Interconnection Agreement Is Open For Comment - Legal 500",
+              "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNV1N5TTE0bkY4ZllLY2k4RVJwMlhyVEVXSFFUczhlcnlnWmZJRzZ6aHFRQXo1RXVXVmkwX1dCdHJmdWFzSUtIV3V1YWtvNEJEaFZkbmZjeTd1WXVhWkxseXRwV1RkWHg5VU10NDB1VWF0ZEhIdEJOYkdYQU9xcXZVaHRKMzBjdEZhOVFES002c2NBM1l5eVRUaUE5LTE5NjI0ZHR1ZnBBTFRlYVhueDNrd244YUtiMHFqd2xwUVJwUjViS1lQNTBvZDBBQkVGVGlFMFluYW5WOEtUcmFfamx0ZEhSX19MZHZIUlA3U1VDcHhhSE9XWDc4QTh4a3BtVzl4WFh4R01OWW5NRWN3VkhyeVRGV3YxZTRNUmxxUHJQaW11UzA?oc=5",
+              "published": "Tue, 08 Dec 2026 11:15:33 GMT",
+              "strength": 3,
+              "confidence": 75,
+              "reason": "Title explicitly references a partial lift of a freeze affecting large loads in Texas and a new standard interconnection agreement being open for comment — both directly relate to interconnection/permit processes and potential impacts on power onboarding. The summary link text is the only content provided, so assessment is conservative.",
+              "signals": [
+                "Only half of the freeze on Texas large loads was lifted",
+                "A new standard interconnection agreement is open for comment"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "U.S. Digital Infrastructure Lending Hits Record $222.8 Billion as Power and Permitting Reshape 2027 Outlook, TMT Finance Finds - ACCESS Newswire",
+              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRmZXNjN0Z1lGdGloN0g5LXRyUXF5a1oyNEFTMjRLZ242bk9naXBXT0VUV2pXSldTQXhyTk1XZjVfY1k2WmNlTVRiVk8zQWM3WE83aWhZMUhiZTRGeVltYXVPTDJjRXpzS3ZVSUlTeTlsN1VjTEFtZWhGY3F3SjMzOHhUdHpxN0V0ZFVQR2hoejh1VWd2REM0UllNUUxvOTg0TUZuT1paVWxnRTlLalQ3WUJXMHFqVzBkLWVPVzdIYWRSNjIwQTVzYnlpbmFKa3dkZ1VBZ1VSakR3ejAxRURDVlU4TQ?oc=5",
+              "published": "Wed, 09 Dec 2026 09:59:00 GMT",
+              "strength": 2,
+              "confidence": 70,
+              "reason": "The article title explicitly cites 'Power and Permitting Reshape 2027 Outlook,' indicating permitting and power issues are influencing the sector outlook. However, the provided text does not explicitly state permitting 'delays' or detail specific incidents, so strength is moderate and conclusions are conservative.",
+              "signals": [
+                "Title: 'Power and Permitting Reshape 2027 Outlook'",
+                "Permitting cited as a factor affecting sector outlook",
+                "Power cited as a factor affecting sector outlook"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "market_positioning": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        }
+      }
+    },
+    "run_stats": {
+      "store_pruned_removed": 74,
+      "new_articles": 24,
+      "dedup_skips": 98,
+      "prefilter_skips": 19,
+      "llm_calls": 0,
+      "llm_errors": 5,
+      "urls_total": 13,
+      "urls_ok": 5,
+      "urls_fail": 8,
+      "per_item_llm_calls": {
+        "power_permit_delays": 0,
+        "dc_vacancy": 0,
+        "ai_price_cuts": 0,
+        "capex_up_revenue_down": 0,
+        "mgmt_tone_softening": 0,
+        "market_positioning": 0
+      }
+    }
   }
 ]

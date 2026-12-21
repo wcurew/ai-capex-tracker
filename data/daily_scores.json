@@ -18825,5 +18825,72 @@
     "article_count_total": 1458,
     "article_count_14d": 467,
     "new_articles_today": 24
+  },
+  {
+    "date": "2026-12-22",
+    "run_at": "2026-12-22T02:31:09.018709+09:00",
+    "overall_score": 8.8,
+    "risk_level": "낮음",
+    "item_scores": {
+      "ai_price_cuts": 0,
+      "mgmt_tone_softening": 1,
+      "capex_up_revenue_down": 0,
+      "dc_vacancy": 0,
+      "power_permit_delays": 2,
+      "market_positioning": 0
+    },
+    "item_meta": {
+      "ai_price_cuts": {
+        "recent3_count": 0,
+        "recent14_count": 0,
+        "fresh_sum": 0.0,
+        "decay_sum": 0.0,
+        "raw_score": 0.0,
+        "strong_hits14": 0
+      },
+      "mgmt_tone_softening": {
+        "recent3_count": 0,
+        "recent14_count": 4,
+        "fresh_sum": 0.0,
+        "decay_sum": 0.72,
+        "raw_score": 0.79,
+        "strong_hits14": 4
+      },
+      "capex_up_revenue_down": {
+        "recent3_count": 0,
+        "recent14_count": 1,
+        "fresh_sum": 0.0,
+        "decay_sum": 0.21,
+        "raw_score": 0.08,
+        "strong_hits14": 1
+      },
+      "dc_vacancy": {
+        "recent3_count": 0,
+        "recent14_count": 0,
+        "fresh_sum": 0.0,
+        "decay_sum": 0.0,
+        "raw_score": 0.0,
+        "strong_hits14": 0
+      },
+      "power_permit_delays": {
+        "recent3_count": 0,
+        "recent14_count": 7,
+        "fresh_sum": 0.0,
+        "decay_sum": 3.1,
+        "raw_score": 1.74,
+        "strong_hits14": 7
+      },
+      "market_positioning": {
+        "recent3_count": 0,
+        "recent14_count": 0,
+        "fresh_sum": 0.0,
+        "decay_sum": 0.0,
+        "raw_score": 0.0,
+        "strong_hits14": 0
+      }
+    },
+    "article_count_total": 1408,
+    "article_count_14d": 444,
+    "new_articles_today": 24
   }
 ]
