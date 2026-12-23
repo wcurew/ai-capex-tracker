@@ -82041,5 +82041,152 @@
         "market_positioning": 0
       }
     }
+  },
+  {
+    "date": "2026-12-24",
+    "overall": {
+      "scores": {
+        "ai_price_cuts": 0,
+        "mgmt_tone_softening": 0,
+        "capex_up_revenue_down": 0,
+        "dc_vacancy": 0,
+        "power_permit_delays": 1,
+        "market_positioning": 0
+      },
+      "score": 2.5,
+      "bucket": "낮음",
+      "meta": {
+        "ai_price_cuts": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "mgmt_tone_softening": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "capex_up_revenue_down": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "dc_vacancy": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        },
+        "power_permit_delays": {
+          "recent3_count": 0,
+          "recent14_count": 4,
+          "fresh_sum": 0.0,
+          "decay_sum": 1.49,
+          "raw_score": 1.1,
+          "strong_hits14": 4,
+          "evidence": [
+            {
+              "title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction - Data Center Dynamics",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjE4dlhQTHplZC1BYzNQN3UtMmhidkpjdjJ1Z3hmZVFiNEI1WkxaWko5QTF0Q21kVkQ3T3lla0pDSTJUcUp3YjJKMnZ1eTJMbVVCaXoxVy1NanZpR2JzM0ZmY1BXVkFYUVgxVkZsV0FGNWNTNXFjNjBzcFAyT2tXQ3BWWjBwZ0hnVEh3ZVczeDJmeWlUSHQ3elBHVUQ5TUFONmRXQ01IWnVRZVJoSlpBMlRIRi1DeUt2?oc=5",
+              "published": "Thu, 10 Dec 2026 11:06:03 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Ofgem data shows a 75.8GW queue for UK data center connections while only 1.7GW is under construction, a clear indicator of a major backlog in grid connection/permit processing constraining new data center buildouts.",
+              "signals": [
+                "75.8GW queue for UK data center grid connections",
+                "Only 1.7GW under construction",
+                "Major backlog in data center grid connection/permit processing",
+                "UK data center buildout constrained by connection/permit queue"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Ofgem data shows UK data center grid queue at 75.8GW, with only 8 projects under construction - Crypto Briefing",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRnhmd1pLSGpSOTMyWmI2b2Z4SXpMR29hZUU1Y29VZ2M1VkhTU1hGcV9lNm9NRHh0VzJnZlJ2MXJSRmVtN3ZfaU9FYWZJVkg1T19HT3N1c202NkFoYUs0THR3VEFrY1pPTG4wSw?oc=5",
+              "published": "Thu, 10 Dec 2026 11:11:42 GMT",
+              "strength": 4,
+              "confidence": 90,
+              "reason": "Ofgem data explicitly reports a large UK data center grid queue (75.8GW) while only eight projects are under construction, directly indicating constrained grid capacity/queueing that is a clear signal of power/permit-related delays or bottlenecks.",
+              "signals": [
+                "Ofgem: 75.8GW data center grid queue",
+                "Only 8 data center projects under construction"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Power Grid Constraints Could Delay the $1.4 Trillion AI Infrastructure Boom - Investing.com",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQU1Pa05IRHBrTXA5VHFjRS05NXFYWkpicXhabnczdm1iS0tHT0tZWDV4cHpxRElXZ3Q4YVpBTHdIRnNIQmFUdlEyQmNMMWRSb0VBcU5wUEI0MGJaSTZBbnNQdmk3TUV6cFRscThteDlxT3d5cF9sV0ZfbW9pR2NENTFFZHpVSWV4LXNlZ3liWjZ5ejlpb1hqVEJJVUJVVk1TQ0h5STI5MHpPbUpaenNpbGptLU10R3dHS2c?oc=5",
+              "published": "Thu, 10 Dec 2026 19:48:55 GMT",
+              "strength": 3,
+              "confidence": 90,
+              "reason": "Title explicitly states power grid constraints could delay the AI infrastructure boom, indicating a clear risk to AI deployment timelines and capacity.",
+              "signals": [
+                "power_grid_constraints",
+                "delay_to_AI_infrastructure_buildout",
+                "grid_capacity_limits"
+              ],
+              "llm_model": "gpt-5-mini"
+            },
+            {
+              "title": "Data Centre Connection Requests in Great Britain Grid Queue Reach 75.8GW, With 1.7GW Under Construction - Wisevoter",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hTko3ZUpiVEVQWEhGM3MzSFA3OHhicEM2YlpoV3VldjFYU25Rd0ZtQnlXYXRQNVlSc3c2b3o1M2pVcS1JM2pVOE1ZSU1yRVBfaXpKQ21jT3d0dWdqc05MSFN1V0tCVnBYSnZTQjN2V2c3TzlqYjVybEF6UzJVS0U?oc=5",
+              "published": "Thu, 10 Dec 2026 11:42:00 GMT",
+              "strength": 3,
+              "confidence": 85,
+              "reason": "The headline explicitly reports a large backlog of data centre grid connection requests in Great Britain (75.8 GW) while only 1.7 GW is under construction. This is a direct indicator of potential grid-connection/permit bottlenecks affecting data centres and hyperscalers, though the headline alone does not quantify ensuing delays or outcomes.",
+              "signals": [
+                "75.8 GW of data centre grid connection requests in queue (Great Britain)",
+                "Only 1.7 GW currently under construction",
+                "Large imbalance between requests and active construction implies potential grid-connection/permit bottlenecks for data centres"
+              ],
+              "llm_model": "gpt-5-mini"
+            }
+          ]
+        },
+        "market_positioning": {
+          "recent3_count": 0,
+          "recent14_count": 0,
+          "fresh_sum": 0.0,
+          "decay_sum": 0.0,
+          "raw_score": 0.0,
+          "strong_hits14": 0,
+          "evidence": []
+        }
+      }
+    },
+    "run_stats": {
+      "store_pruned_removed": 12,
+      "new_articles": 46,
+      "dedup_skips": 178,
+      "prefilter_skips": 35,
+      "llm_calls": 0,
+      "llm_errors": 11,
+      "urls_total": 13,
+      "urls_ok": 13,
+      "urls_fail": 0,
+      "per_item_llm_calls": {
+        "power_permit_delays": 0,
+        "dc_vacancy": 0,
+        "ai_price_cuts": 0,
+        "capex_up_revenue_down": 0,
+        "mgmt_tone_softening": 0,
+        "market_positioning": 0
+      }
+    }
   }
 ]
